@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70616186600",
+    "project_id": "concertix-ph",
+    "storage_bucket": "concertix-ph.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70616186600:android:6fbd80bbe7afdf5e39135d",
+        "android_client_info": {
+          "package_name": "com.example.concertixph"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzyGjxd-7oFCbf1vxysZtBbmDczskUaSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
