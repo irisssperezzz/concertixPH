@@ -1,0 +1,388 @@
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent" android:layout_height="wrap_content" >
+	<!-- 
+	/*
+	 *	This content is generated from the API File Info.
+	 *	(Alt+Shift+Ctrl+I).
+	 *
+	 *	@desc 		
+	 *	@file 		emergency
+	 *	@date 		Friday 29th of November 2024 12:46:22 PM
+	 *	@title 		Page 1
+	 *	@author 	
+	 *	@keywords 	
+	 *	@generator 	Export Kit v1.3.figma
+	 *
+	 */
+	-->
+	<ScrollView android:id="@+id/emergency" 
+		android:layout_width="wrap_content" 
+		android:layout_height="match_parent" >
+
+		<RelativeLayout android:id="@+id/content_container" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content" >
+
+			<View   android:id="@+id/_bg__emergency"
+				android:background="@drawable/_bg__emergency_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="917dp" />
+
+			<View   android:id="@+id/rectangle_1"
+				android:background="@drawable/rectangle_1_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="153dp" />
+
+			<View   android:id="@+id/rectangle_22"
+				android:background="@drawable/rectangle_22_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="96dp"
+				android:layout_width="412dp"
+				android:layout_height="842dp" />
+
+			<TextView android:id="@+id/emergency"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="30sp"
+				android:textColor="@color/_bg__emergency_color"
+				android:layout_marginLeft="36dp"
+				android:layout_marginTop="28dp"
+				android:layout_width="350dp"
+				android:layout_height="59.39dp"
+				android:text="@string/emergency_string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/mingcute_user_4_fill"
+				android:layout_marginTop="32dp"
+				android:layout_marginStart="351dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+
+				<RelativeLayout android:id="@+id/group"
+					android:layout_marginTop="3.33dp"
+					android:layout_marginStart="3.33dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector"
+						android:src="@drawable/vector"
+						android:contentDescription="vector"
+						 android:layout_marginStart="17dp"
+						android:layout_marginTop="35dp"
+						android:layout_width="1.39dp"
+						android:layout_height="1.12dp" />
+
+					<ImageView android:id="@+id/vector_ek1"
+						android:src="@drawable/vector_ek1"
+						android:contentDescription="vector_ek1"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="33.33dp"
+						android:layout_height="33.33dp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+			<ImageView android:id="@+id/rectangle_4__navigation_"
+				android:src="@drawable/rectangle_4__navigation_"
+				android:contentDescription="rectangle_4__navigation_"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="781dp"
+				android:layout_width="412dp"
+				android:layout_height="68dp" />
+
+
+			<RelativeLayout android:id="@+id/group_34"
+				android:layout_marginTop="855dp"
+				android:layout_marginStart="33dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+
+				<RelativeLayout android:id="@+id/group_31"
+					android:layout_marginTop="0dp"
+					android:layout_marginStart="0dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+
+					<RelativeLayout android:id="@+id/mingcute_menu_fill"
+						android:layout_marginTop="0dp"
+						android:layout_marginStart="37dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+
+						<RelativeLayout android:id="@+id/group_ek1"
+							android:layout_marginTop="5.83dp"
+							android:layout_marginStart="4.17dp"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							>
+
+							<ImageView android:id="@+id/vector_ek2"
+								android:src="@drawable/vector_ek2"
+								android:contentDescription="vector_ek2"
+								 android:layout_marginStart="16dp"
+								android:layout_marginTop="33dp"
+								android:layout_width="1.39dp"
+								android:layout_height="1.12dp" />
+
+							<ImageView android:id="@+id/vector_ek3"
+								android:src="@drawable/vector_ek3"
+								android:contentDescription="vector_ek3"
+								 android:layout_marginStart="0dp"
+								android:layout_marginTop="0dp"
+								android:layout_width="31.67dp"
+								android:layout_height="28.33dp" />
+
+						</RelativeLayout>
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/menu"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:layout_gravity="center_horizontal|center"
+						android:gravity="center"
+						android:textSize="11sp"
+						android:textColor="@color/menu_color"
+						android:layout_marginLeft="-2dp"
+						android:layout_marginTop="38dp"
+						android:layout_width="124dp"
+						android:layout_height="28.5dp"
+						android:text="@string/menu_string"
+						 />
+
+				</RelativeLayout>
+
+
+				<RelativeLayout android:id="@+id/group_32"
+					android:layout_marginTop="0dp"
+					android:layout_marginStart="233dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<TextView android:id="@+id/geolocation"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:layout_gravity="center_horizontal|center"
+						android:gravity="center"
+						android:textSize="11sp"
+						android:textColor="@color/menu_color"
+						android:layout_marginLeft="-2dp"
+						android:layout_marginTop="38dp"
+						android:layout_width="124dp"
+						android:layout_height="28.5dp"
+						android:text="@string/geolocation_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_location"
+						android:layout_marginTop="0dp"
+						android:layout_marginStart="37dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek4"
+							android:src="@drawable/vector_ek4"
+							android:contentDescription="vector_ek4"
+							 android:layout_marginStart="8.33dp"
+							android:layout_marginTop="3.33dp"
+							android:layout_width="23.33dp"
+							android:layout_height="33.33dp" />
+
+					</RelativeLayout>
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_33"
+				android:layout_marginTop="823dp"
+				android:layout_marginStart="146dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/rectangle_19"
+					android:src="@drawable/rectangle_19"
+					android:contentDescription="rectangle_19"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="35dp"
+					android:layout_width="121dp"
+					android:layout_height="66.39dp" />
+
+				<ImageView android:id="@+id/ellipse_9"
+					android:src="@drawable/ellipse_9"
+					android:contentDescription="ellipse_9"
+					 android:layout_marginStart="20dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="78.06dp"
+					android:layout_height="77.69dp" />
+
+				<TextView android:id="@+id/emergency_ek1"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:layout_gravity="center_horizontal|center"
+					android:gravity="center"
+					android:textSize="11sp"
+					android:textColor="@color/_bg__emergency_color"
+					android:layout_marginLeft="18dp"
+					android:layout_marginTop="70dp"
+					android:layout_width="91dp"
+					android:layout_height="22.33dp"
+					android:text="@string/emergency_ek1_string"
+					 />
+
+				<ImageView android:id="@+id/ellipse_10"
+					android:src="@drawable/ellipse_10"
+					android:contentDescription="ellipse_10"
+					 android:layout_marginStart="31dp"
+					android:layout_marginTop="11dp"
+					android:layout_width="56.77dp"
+					android:layout_height="56.5dp" />
+
+				<View   android:id="@+id/exclamation_mark_3"
+					android:background="@drawable/exclamation_mark_3_shape"
+					 android:layout_marginStart="53dp"
+					android:layout_marginTop="18dp"
+					android:layout_width="10.65dp"
+					android:layout_height="28.25dp" />
+
+				<View   android:id="@+id/exclamation_mark_4"
+					android:background="@drawable/exclamation_mark_4_shape"
+					 android:layout_marginStart="53dp"
+					android:layout_marginTop="49dp"
+					android:layout_width="10.65dp"
+					android:layout_height="10.59dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/settings"
+				android:layout_marginTop="32dp"
+				android:layout_marginStart="21dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/icon"
+					android:src="@drawable/icon"
+					android:contentDescription="icon"
+					 android:layout_marginStart="2.84dp"
+					android:layout_marginTop="2.92dp"
+					android:layout_width="29.31dp"
+					android:layout_height="29.17dp" />
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/emergency_help_needed_"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="35sp"
+				android:textColor="@color/emergency_help_needed__color"
+				android:layout_marginLeft="12dp"
+				android:layout_marginTop="177dp"
+				android:layout_width="398.35dp"
+				android:layout_height="108.27dp"
+				android:text="@string/emergency_help_needed__string"
+				 />
+
+			<TextView android:id="@+id/press_the_button_to_call_emergency_services"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="14.72sp"
+				android:textColor="@color/press_the_button_to_call_emergency_services_color"
+				android:layout_marginLeft="77dp"
+				android:layout_marginTop="271dp"
+				android:layout_width="266.35849046707dp"
+				android:layout_height="44.358490467072dp"
+				android:text="@string/press_the_button_to_call_emergency_services_string"
+				 />
+
+			<TextView android:id="@+id/please_note_that_your_personal_and_medical_information_will_be_accessed_by_the_emergency_services"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="14.72sp"
+				android:textColor="@color/press_the_button_to_call_emergency_services_color"
+				android:layout_marginLeft="59dp"
+				android:layout_marginTop="704dp"
+				android:layout_width="301.35849046707dp"
+				android:layout_height="69.358490467072dp"
+				android:text="@string/please_note_that_your_personal_and_medical_information_will_be_accessed_by_the_emergency_services_string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/group_51"
+				android:layout_marginTop="342dp"
+				android:layout_marginStart="57dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/ellipse_18"
+					android:background="@drawable/ellipse_18_shape"
+					 android:layout_marginStart="48dp"
+					android:layout_marginTop="50dp"
+					android:layout_width="198.67dp"
+					android:layout_height="198.67dp" />
+
+				<View   android:id="@+id/ellipse_19"
+					android:background="@drawable/ellipse_19_shape"
+					 android:alpha="0.20000000298023"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="298dp"
+					android:layout_height="298dp" />
+
+				<View   android:id="@+id/ellipse_17"
+					android:background="@drawable/ellipse_17_shape"
+					 android:alpha="0.44999998807907"
+					 android:layout_marginStart="25dp"
+					android:layout_marginTop="25dp"
+					android:layout_width="248.33dp"
+					android:layout_height="248.33dp" />
+
+				<TextView
+					android:id="@+id/sos"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center_horizontal|center"
+					android:layout_marginLeft="80dp"
+					android:layout_marginTop="90dp"
+					android:fontFamily="@font/robotoslab_black"
+					android:gravity="center"
+					android:text="@string/sos_string"
+					android:textColor="@color/_bg__emergency_color"
+					android:textSize="65sp" />
+
+			</RelativeLayout>
+
+		</RelativeLayout>
+
+	</ScrollView>
+</HorizontalScrollView>

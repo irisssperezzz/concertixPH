@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- get_started colors -->
+	<color name="colorPrimary">#008577</color>
+	<color name="colorPrimaryDark">#00574B</color>
+	<color name="colorAccent">#D81B60</color>
+	<color name="purple_200">#FFBB86FC</color>
+	<color name="purple_500">#FF6200EE</color>
+	<color name="purple_700">#FF3700B3</color>
+	<color name="teal_200">#FF03DAC5</color>
+	<color name="teal_700">#FF018786</color>
+	<color name="black">#FF000000</color>
+	<color name="white">#FFFFFFFF</color>
+	<color name="_bg__get_started_color">#FFFFFF</color>
+	<color name="rectangle_58_color">#ffffff</color>
+	<color name="sign_up_color">#000000</color>
+	<color name="rectangle_16_ek1_color">#0085C1</color>
+
+	<!--  log_in colors  -->
+	<color name="_bg__sign_up_color">#FFFFFF</color>
+	<color name="rectangle_1_color">#E24343</color>
+	<color name="already_have_an_account__color">#404040</color>
+	<color name="sign_in_color">#0085C1</color>
+	<color name="create_a_password_color">#000000</color>
+	<color name="rectangle_15_color">#EDEDED</color>
+	<color name="confirm_password_color">#5B5B5B</color>
+	<color name="welcome_to_our_app__color">#5F5F5F</color>
+
+	<!--  sign_up___personal_info colors  -->
+	<color name="_bg__sign_up___personal_info_color">#FFFFFF</color>
+	<color name="personal_information_color">#000000</color>
+	<color name="select_or_enter_medical_conditons_color">#5B5B5B</color>
+	<color name="rectangle_19_color">#EDEDED</color>
+	<color name="i_have_read_and_and_agree_to_the_color">#383838</color>
+	<color name="terms_and_conditions_color">#286FC5</color>
+
+	<!--  ai colors  -->
+	<color name="_bg__ai_color">#FFFFFF</color>
+	<color name="menu_color">#5B5B5B</color>
+	<color name="exclamation_mark_3_color">#C44040</color>
+	<color name="hello__john_doe_color">#232323</color>
+	<color name="rectangle_41_color">#99DFFF</color>
+	<color name="rectangle_43_color">#0085C1</color>
+
+	<!--  ai___chat colors  -->
+	<color name="_bg__ai___chat_color">#FFFFFF</color>
+	<color name="ellipse_23_color">#0085C1</color>
+	<color name="rectangle_20_color">#F1F1F1</color>
+	<color name="_1_43_pm_color">#8D8D8D</color>
+	<color name="i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today__color">#656565</color>
+	<color name="rectangle_20_ek1_color">#ffffff</color>
+	<color name="what_is_red_alert__and_how_does_it_work__color">#234469</color>
+
+	<!--  ai___voice_chat colors  -->
+	<color name="_bg__ai___voice_chat_color">#FFFFFF</color>
+	<color name="shadow_color">#081939</color>
+
+	<!--  emergency colors  -->
+	<color name="_bg__emergency_color">#FFFFFF</color>
+	<color name="emergency_help_needed__color">#232323</color>
+	<color name="press_the_button_to_call_emergency_services_color">#757575</color>
+	<color name="ellipse_18_color">#CC3939</color>
+
+	<!--  geolocation colors  -->
+	<color name="_bg__geolocation_color">#FFFFFF</color>
+	<color name="ellipse_24_color">#0085C1</color>
+
+</resources>

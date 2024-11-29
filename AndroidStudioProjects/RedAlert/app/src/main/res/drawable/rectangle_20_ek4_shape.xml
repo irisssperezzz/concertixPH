@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- rectangle_20_ek4 from your XD file. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle" >
+	<corners android:radius="20dp" />
+	<stroke android:color="#ffffff" android:width="2dp" />
+	<solid android:color="@color/rectangle_20_ek1_color" />
+</shape>
+
