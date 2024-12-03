@@ -1,0 +1,119 @@
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent" android:layout_height="wrap_content" >
+	<!-- 
+	/*
+	 *	This content is generated from the API File Info.
+	 *	(Alt+Shift+Ctrl+I).
+	 *
+	 *	@desc 		
+	 *	@file 		login
+	 *	@date 		Tuesday 03rd of December 2024 01:03:25 AM
+	 *	@title 		UI
+	 *	@author 	
+	 *	@keywords 	
+	 *	@generator 	Export Kit v1.3.figma
+	 *
+	 */
+	-->
+	<ScrollView android:id="@+id/login" 
+		android:layout_width="wrap_content" 
+		android:layout_height="match_parent" >
+
+		<RelativeLayout android:id="@+id/content_container" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content" >
+
+			<View   android:id="@+id/_bg__login"
+				android:background="@drawable/_bg__login_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="917dp" />
+
+			<ImageView android:id="@+id/login_background"
+				android:src="@drawable/login_background"
+				android:contentDescription="login_background"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="917dp" />
+
+			<TextView android:id="@+id/login_forgotpass"
+				android:fontFamily="Actor"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:shadowRadius="4"
+				android:shadowColor="#000000"
+				android:shadowDx="0"
+				android:shadowDy="4"
+				android:textColor="@color/_bg__login_color"
+				android:layout_marginLeft="127dp"
+				android:layout_marginTop="437dp"
+				android:layout_width="165dp"
+				android:layout_height="13dp"
+				android:text="@string/login_forgotpass_string"
+				 />
+
+			<TextView android:id="@+id/login_signup"
+				android:fontFamily="Actor"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:shadowRadius="4"
+				android:shadowColor="#000000"
+				android:shadowDx="0"
+				android:shadowDy="4"
+				android:textColor="@color/_bg__login_color"
+				android:layout_marginLeft="142dp"
+				android:layout_marginTop="449dp"
+				android:layout_width="135dp"
+				android:layout_height="16dp"
+				android:text="@string/login_signup_string"
+				 />
+
+			<View   android:id="@+id/_login_loginbtn"
+				android:background="@drawable/_login_loginbtn_shape"
+				 android:alpha="0.5"
+				 android:layout_marginStart="141dp"
+				android:layout_marginTop="398dp"
+				android:layout_width="131dp"
+				android:layout_height="23dp" />
+
+			<ImageView android:id="@+id/login_password"
+				android:src="@drawable/login_password"
+				android:contentDescription="login_password"
+				 android:alpha="0.40000000596046"
+				android:layout_marginStart="100dp"
+				android:layout_marginTop="359dp"
+				android:layout_width="212dp"
+				android:layout_height="31dp" />
+
+			<ImageView android:id="@+id/login_emailaddress"
+				android:src="@drawable/login_emailaddress"
+				android:contentDescription="login_emailaddress"
+				 android:alpha="0.40000000596046"
+				android:layout_marginStart="100dp"
+				android:layout_marginTop="318dp"
+				android:layout_width="212dp"
+				android:layout_height="31dp" />
+
+			<TextView android:id="@+id/login_title"
+				android:fontFamily="Days One"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="24sp"
+				android:shadowRadius="4"
+				android:shadowColor="#000000"
+				android:shadowDx="0"
+				android:shadowDy="4"
+				android:textColor="@color/_bg__login_color"
+				android:layout_marginLeft="88dp"
+				android:layout_marginTop="283dp"
+				android:layout_width="246dp"
+				android:layout_height="39dp"
+				android:text="@string/login_title_string"
+				 />
+
+		</RelativeLayout>
+
+	</ScrollView>
+</HorizontalScrollView>
