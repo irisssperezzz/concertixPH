@@ -90,10 +90,10 @@
             android:text="login" />
 
         <TextView
-            android:id="@+id/registerNow"
+            android:id="@+id/SignUpNow"
             android:textStyle="bold"
             android:layout_marginTop="20dp"
-            android:textSize="15sp"
+            android:textSize="17sp"
             android:textAlignment="center"
             android:text="@string/don_t_have_an_account_sign_up_now"
             android:layout_width="match_parent"
@@ -103,12 +103,11 @@
             android:id="@+id/forgotPassword"
             android:textStyle="bold"
             android:layout_marginTop="2dp"
-            android:textSize="15sp"
+            android:textSize="17sp"
             android:textAlignment="center"
             android:text="@string/forgot_your_password_click_here"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 
     </LinearLayout>
-
 </androidx.constraintlayout.widget.ConstraintLayout>

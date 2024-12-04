@@ -41,6 +41,8 @@ dependencies {
 
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)
+    implementation("com.google.firebase:firebase-firestore:24.7.1")
+
 
     implementation(libs.appcompat)
     implementation(libs.material)

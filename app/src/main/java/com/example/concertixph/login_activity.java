@@ -17,7 +17,8 @@
 
 	package com.example.concertixph;
 
-	import android.app.Activity;
+	import android.annotation.SuppressLint;
+    import android.app.Activity;
 	import android.content.Intent;
 	import android.os.Bundle;
 	import android.text.TextUtils;
@@ -28,6 +29,7 @@
 	import android.widget.Toast;
 
 	import androidx.annotation.NonNull;
+	import androidx.appcompat.app.AppCompatActivity;
 
 	import com.google.android.gms.tasks.OnCompleteListener;
 	import com.google.android.gms.tasks.Task;
@@ -36,12 +38,13 @@
 
 	public class login_activity extends Activity {
 
-		private FirebaseAuth mAuth;
-		private EditText editTextEmail, editTextPassword;
-		private Button loginButton;
-		private TextView registerNow, forgotPassword;
+		FirebaseAuth mAuth;
+		 EditText editTextEmail, editTextPassword; //Input
+		 Button loginButton;
+		 TextView registerNow, forgotPassword;
 
-		@Override
+		@SuppressLint("MissingInflatedId")
+        @Override
 		protected void onCreate(Bundle savedInstanceState) {
 			super.onCreate(savedInstanceState);
 			setContentView(R.layout.login);
@@ -49,8 +52,20 @@
 			editTextEmail = findViewById(R.id.login_email);
 			editTextPassword = findViewById(R.id.login_password);
 			loginButton = findViewById(R.id.login_button);
-			registerNow = findViewById(R.id.registerNow);
-			forgotPassword = findViewById(R.id.forgotPassword);
+
+			TextView signUpNow = findViewById(R.id.SignUpNow);
+			signUpNow.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					Intent intent = new Intent(getApplicationContext(), register_activity.class);
+					startActivity(intent);
+				}
+			});
+
+
+
+
+
 
 			loginButton.setOnClickListener(new View.OnClickListener() {
 				@Override
@@ -85,22 +100,8 @@
 				}
 			});
 
-			//For Register
-			registerNow.setOnClickListener(new View.OnClickListener() {
-				@Override
-				public void onClick(View v) {
-					startActivity(new Intent(login_activity.this, Register.class));
-					finish();
-				}
-			});
 
-			//For forgot password
-			forgotPassword.setOnClickListener(new View.OnClickListener() {
-				@Override
-				public void onClick(View v) {
-					Toast.makeText(login_activity.this, "Forgot Password clicked", Toast.LENGTH_SHORT).show();
-				}
-			});
+
 		}
 	}
 	

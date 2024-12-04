@@ -4,7 +4,8 @@
     android:id="@+id/horizontalScrollView"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/login_background">
+    android:background="@drawable/login_background"
+    tools:context=".register_activity">
 
     <LinearLayout
         android:layout_width="357dp"
@@ -24,7 +25,7 @@
 
 
         <TextView
-            android:id="@+id/register"
+            android:id="@+id/SignUpNow"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/daysone_regular"
@@ -210,7 +211,7 @@
             tools:ignore="TouchTargetSizeCheck" />
 
         <Button
-            android:id="@+id/register_button"
+            android:id="@+id/register_btn"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/design_default_color_error"
