@@ -13,63 +13,94 @@
 	 *	@generator 	Export Kit v1.3.figma
 	 *
 	 */
-	
-
-package exportkit.figma;
-
-import android.app.Activity;
-import android.os.Bundle;
 
 
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.TextView;
-import android.content.Intent;
+	package com.example.concertixph;
 
-public class login_activity extends Activity {
+	import android.app.Activity;
+	import android.content.Intent;
+	import android.os.Bundle;
+	import android.text.TextUtils;
+	import android.view.View;
+	import android.widget.Button;
+	import android.widget.EditText;
+	import android.widget.TextView;
+	import android.widget.Toast;
 
-	
-	private View _bg__login;
-	private ImageView login_background;
-	private TextView login_forgotpass;
-	private TextView login_signup;
-	private View _login_loginbtn;
-	private ImageView login_password;
-	private ImageView login_emailaddress;
-	private TextView login_title;
+	import androidx.annotation.NonNull;
 
-	@Override
-	public void onCreate(Bundle savedInstanceState) {
+	import com.google.android.gms.tasks.OnCompleteListener;
+	import com.google.android.gms.tasks.Task;
+	import com.google.firebase.auth.AuthResult;
+	import com.google.firebase.auth.FirebaseAuth;
 
-		super.onCreate(savedInstanceState);
-		setContentView(R.layout.login);
+	public class login_activity extends Activity {
 
-		
-		_bg__login = (View) findViewById(R.id._bg__login);
-		login_background = (ImageView) findViewById(R.id.login_background);
-		login_forgotpass = (TextView) findViewById(R.id.login_forgotpass);
-		login_signup = (TextView) findViewById(R.id.login_signup);
-		_login_loginbtn = (View) findViewById(R.id._login_loginbtn);
-		login_password = (ImageView) findViewById(R.id.login_password);
-		login_emailaddress = (ImageView) findViewById(R.id.login_emailaddress);
-		login_title = (TextView) findViewById(R.id.login_title);
-	
-		
-		_login_loginbtn.setOnClickListener(new View.OnClickListener() {
-		
-			public void onClick(View v) {
-				
-				Intent nextScreen = new Intent(getApplicationContext(), homepage_activity.class);
-				startActivity(nextScreen);
-			
-		
-			}
-		});
-		
-		
-		//custom code goes here
-	
+		private FirebaseAuth mAuth;
+		private EditText editTextEmail, editTextPassword;
+		private Button loginButton;
+		private TextView registerNow, forgotPassword;
+
+		@Override
+		protected void onCreate(Bundle savedInstanceState) {
+			super.onCreate(savedInstanceState);
+			setContentView(R.layout.login);
+			mAuth = FirebaseAuth.getInstance();
+			editTextEmail = findViewById(R.id.login_email);
+			editTextPassword = findViewById(R.id.login_password);
+			loginButton = findViewById(R.id.login_button);
+			registerNow = findViewById(R.id.registerNow);
+			forgotPassword = findViewById(R.id.forgotPassword);
+
+			loginButton.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					String email = editTextEmail.getText().toString().trim();
+					String password = editTextPassword.getText().toString().trim();
+
+					if (TextUtils.isEmpty(email)) {
+						Toast.makeText(login_activity.this, "Please enter email", Toast.LENGTH_SHORT).show();
+						return;
+					}
+
+					if (TextUtils.isEmpty(password)) {
+						Toast.makeText(login_activity.this, "Please enter password", Toast.LENGTH_SHORT).show();
+						return;
+					}
+
+					mAuth.signInWithEmailAndPassword(email, password)
+							.addOnCompleteListener(new OnCompleteListener<AuthResult>() {
+								@Override
+								public void onComplete(@NonNull Task<AuthResult> task) {
+									if (task.isSuccessful()) {
+										Toast.makeText(login_activity.this, "Login Successful", Toast.LENGTH_SHORT).show();
+										// Redirect to the next activity after successful login
+										startActivity(new Intent(login_activity.this, NextActivity.class));
+										finish();
+									} else {
+										Toast.makeText(login_activity.this, "Authentication Failed", Toast.LENGTH_SHORT).show();
+									}
+								}
+							});
+				}
+			});
+
+			//For Register
+			registerNow.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					startActivity(new Intent(login_activity.this, Register.class));
+					finish();
+				}
+			});
+
+			//For forgot password
+			forgotPassword.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) {
+					Toast.makeText(login_activity.this, "Forgot Password clicked", Toast.LENGTH_SHORT).show();
+				}
+			});
+		}
 	}
-}
-	
 	
