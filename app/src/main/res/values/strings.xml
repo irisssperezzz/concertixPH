@@ -1,2 +1,17 @@
 <resources>
+    <string name="login_forgotpass_string">login_forgotpass_string</string>
+    <string name="login_signup_string">login_signup_string</string>
+    <string name="login_title_string">login_title_string</string>
+    <string name="email">email</string>
+    <string name="password">password</string>
+    <string name="don_t_have_an_account_sign_up_now">Don\'t have an account? Sign up now!</string>
+    <string name="forgot_your_password_click_here">Forgot your password? Click here</string>
+    <string name="concertix_ph">CONCERTIX PH</string>
+    <string name="registration">Registration</string>
+    <string name="personal_information">Personal Information:</string>
+    <string name="username_password"><![CDATA[Username & Password]]></string>
+    <string name="contact_information">Contact Information</string>
+    <string name="email_address">Email Address</string>
+    <string name="username_and_password">Username and Password:</string>
+    <string name="Contact_information">Contact Information:</string>
 </resources>
