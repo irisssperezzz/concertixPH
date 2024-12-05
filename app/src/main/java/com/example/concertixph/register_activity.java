@@ -5,6 +5,7 @@ import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
@@ -12,30 +13,31 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
-
 import com.google.android.gms.tasks.OnCompleteListener;
+import com.google.android.gms.tasks.OnSuccessListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.firestore.DocumentReference;
 import com.google.firebase.firestore.FirebaseFirestore;
 
 import java.util.HashMap;
 import java.util.Map;
 
 public class register_activity extends AppCompatActivity {
-     TextInputEditText editFirstName, editLastName, editPassword,
+    public static final String TAG = "TAG";
+    TextInputEditText editFirstName, editLastName, editPassword,
     editEmailAddress;
 
      Button buttonCreateAccount;
     FirebaseAuth mAuth;
      TextView textView;
+     String userId;
 
     FirebaseFirestore fstore;
+
 
     @Override
     public void onStart() {
@@ -119,28 +121,21 @@ public class register_activity extends AppCompatActivity {
                             public void onComplete(@NonNull Task<AuthResult> task) {
                                 if (task.isSuccessful()) {
                                     Toast.makeText(register_activity.this, "Account created successfully", Toast.LENGTH_SHORT).show();
+                                    userId = mAuth.getCurrentUser().getUid();
+                                    DocumentReference documentReference = fstore.collection("users").document(userId);
+                                    Map<String, Object> userInfo = new HashMap<>();
+                                    userInfo.put("First Name", firstName);
+                                    userInfo.put("Last Name", lastName);
+                                    userInfo.put("Email Address", emailAddress);
+                                    userInfo.put("Password", password );
+                                    documentReference.set(userInfo).addOnSuccessListener(new OnSuccessListener<Void>() {
+                                        @Override
+                                        public void onSuccess(Void unused) {
+                                            Log.d(TAG, "onSuccess: User profile is created for " + userId);
+                                        }
+                                    });
+                                    startActivity(new Intent(getApplicationContext(), NextActivity.class));
 
-                                    FirebaseUser user = mAuth.getCurrentUser();
-                                    String userId = user != null ? user.getUid() : null;
-
-                                    if (userId != null) {
-                                        Map<String, Object> userInfo = new HashMap<>();
-                                        userInfo.put("First Name", firstName);
-                                        userInfo.put("Last Name", lastName);
-                                        userInfo.put("Email Address", emailAddress);
-
-                                        fstore.collection("Users").document(userId)
-                                                .set(userInfo)
-                                                .addOnSuccessListener(aVoid -> {
-                                                    // Data saved successfully
-                                                    Toast.makeText(register_activity.this, "User data saved", Toast.LENGTH_SHORT).show();
-                                                    NextActivity();
-                                                })
-                                                .addOnFailureListener(e -> {
-                                                    // Handle Firestore error
-                                                    Toast.makeText(register_activity.this, "Failed to save user data: " + e.getMessage(), Toast.LENGTH_SHORT).show();
-                                                });
-                                    }
                                 } else {
                                     Toast.makeText(register_activity.this, "Authentication failed: " + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
                                 }
@@ -162,11 +157,6 @@ public class register_activity extends AppCompatActivity {
     }
 
 
-    private void NextActivity() {
-        Intent intent = new Intent(register_activity.this, NextActivity.class);
-        startActivity(intent);
-        finish();
-    }
 
 
 
