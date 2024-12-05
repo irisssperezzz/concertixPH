@@ -43,6 +43,10 @@ dependencies {
     implementation(libs.firebase.analytics)
     implementation("com.google.firebase:firebase-firestore:24.7.1")
 
+    implementation ("com.google.firebase:firebase-auth:21.0.8")
+    implementation ("com.google.firebase:firebase-firestore:24.2.2")
+
+
 
     implementation(libs.appcompat)
     implementation(libs.material)

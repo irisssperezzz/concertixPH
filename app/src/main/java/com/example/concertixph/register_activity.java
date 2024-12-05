@@ -113,37 +113,40 @@ public class register_activity extends AppCompatActivity {
                 }
 
 
-                mAuth.createUserWithEmailAndPassword(emailAddress, password).addOnCompleteListener( new OnCompleteListener<AuthResult>() {
-                    @Override
-                    public void onComplete(@NonNull Task<AuthResult> task) {
+                mAuth.createUserWithEmailAndPassword(emailAddress, password)
+                        .addOnCompleteListener(new OnCompleteListener<AuthResult>() {
+                            @Override
+                            public void onComplete(@NonNull Task<AuthResult> task) {
+                                if (task.isSuccessful()) {
+                                    Toast.makeText(register_activity.this, "Account created successfully", Toast.LENGTH_SHORT).show();
 
-                        if (task.isSuccessful()) {
-                            Toast.makeText(register_activity.this, "Account created successfully",
-                                    Toast.LENGTH_SHORT).show();
+                                    FirebaseUser user = mAuth.getCurrentUser();
+                                    String userId = user != null ? user.getUid() : null;
 
-                            FirebaseUser user = mAuth.getCurrentUser();
-                            String userId = user.getUid();
+                                    if (userId != null) {
+                                        Map<String, Object> userInfo = new HashMap<>();
+                                        userInfo.put("First Name", firstName);
+                                        userInfo.put("Last Name", lastName);
+                                        userInfo.put("Email Address", emailAddress);
 
-                            Map<String,Object> userInfo = new HashMap<>();
-                            userInfo.put("First Name" , firstName);
-                            userInfo.put("Last Name", lastName);
-                            userInfo.put("Email Address", emailAddress);
+                                        fstore.collection("Users").document(userId)
+                                                .set(userInfo)
+                                                .addOnSuccessListener(aVoid -> {
+                                                    // Data saved successfully
+                                                    Toast.makeText(register_activity.this, "User data saved", Toast.LENGTH_SHORT).show();
+                                                    NextActivity();
+                                                })
+                                                .addOnFailureListener(e -> {
+                                                    // Handle Firestore error
+                                                    Toast.makeText(register_activity.this, "Failed to save user data: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+                                                });
+                                    }
+                                } else {
+                                    Toast.makeText(register_activity.this, "Authentication failed: " + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
+                                }
+                            }
+                        });
 
-
-                            fstore.collection("Users").document(userId).set(userInfo).addOnSuccessListener(aVoid -> {
-                                // This block runs if the data is successfully written
-                                Toast.makeText(register_activity.this, "User data saved", Toast.LENGTH_SHORT).show();
-                                startActivity(new Intent(register_activity.this, NextActivity.class)); // Navigate to Homepage
-                                finish();
-                            });
-
-                        } else {
-                            Toast.makeText(register_activity.this, "Authentication failed.",
-                                    Toast.LENGTH_SHORT).show();
-
-                        }
-                    }
-                });
 
 
 
@@ -157,6 +160,14 @@ public class register_activity extends AppCompatActivity {
 
 
     }
+
+
+    private void NextActivity() {
+        Intent intent = new Intent(register_activity.this, NextActivity.class);
+        startActivity(intent);
+        finish();
+    }
+
 
 
 }
