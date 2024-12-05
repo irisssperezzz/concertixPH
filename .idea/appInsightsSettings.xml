@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.concertix" />
+                  <option name="mobileSdkAppId" value="1:70616186600:android:8ed01fa57ab51eae39135d" />
+                  <option name="projectId" value="concertix-ph" />
+                  <option name="projectNumber" value="70616186600" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
