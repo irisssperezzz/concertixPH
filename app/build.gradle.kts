@@ -37,12 +37,26 @@ android {
 
 dependencies {
 
+
+
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics)
+    implementation("com.google.firebase:firebase-firestore:24.7.1")
+
+    implementation ("com.google.firebase:firebase-auth:21.0.8")
+    implementation ("com.google.firebase:firebase-firestore:24.2.2")
+
+
+
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.constraintlayout)
     implementation(libs.navigation.fragment)
     implementation(libs.navigation.ui)
     implementation(libs.firebase.database)
+    implementation(libs.firebase.auth)
+    implementation(libs.activity)
+    implementation(libs.firebase.storage)
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
