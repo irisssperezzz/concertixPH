@@ -36,12 +36,12 @@
 	import com.google.firebase.auth.AuthResult;
 	import com.google.firebase.auth.FirebaseAuth;
 
-	public class login_activity extends Activity {
+	public class login_activity extends AppCompatActivity {
 
 		FirebaseAuth mAuth;
 		 EditText editTextEmail, editTextPassword; //Input
 		 Button loginButton;
-		 TextView registerNow, forgotPassword;
+		 TextView signUp;
 
 		@SuppressLint("MissingInflatedId")
         @Override
@@ -53,8 +53,8 @@
 			editTextPassword = findViewById(R.id.login_password);
 			loginButton = findViewById(R.id.login_button);
 
-			TextView signUpNow = findViewById(R.id.SignUpNow);
-			signUpNow.setOnClickListener(new View.OnClickListener() {
+			signUp = findViewById(R.id.SignUpNow);
+			signUp.setOnClickListener(new View.OnClickListener() {
 				@Override
 				public void onClick(View v) {
 					Intent intent = new Intent(getApplicationContext(), register_activity.class);

@@ -14,4 +14,6 @@
     <string name="email_address">Email Address</string>
     <string name="username_and_password">Username and Password:</string>
     <string name="Contact_information">Contact Information:</string>
+    <string name="logout">logout</string>
+    <string name="return_to_login">Return to login</string>
 </resources>

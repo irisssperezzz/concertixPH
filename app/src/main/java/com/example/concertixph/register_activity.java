@@ -28,8 +28,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class register_activity extends AppCompatActivity {
-    private TextInputEditText editFirstName, editLastName, editUsername, editPassword, editConfirmPassword,
-    editEmailAddress, editCountry, editPhoneNumber, editRegion, editCity;
+     TextInputEditText editFirstName, editLastName, editPassword,
+    editEmailAddress;
 
      Button buttonCreateAccount;
     FirebaseAuth mAuth;
@@ -63,19 +63,11 @@ public class register_activity extends AppCompatActivity {
         fstore = FirebaseFirestore.getInstance();
         editFirstName = findViewById(R.id.firstname); // initialize firstname
         editLastName = findViewById(R.id.lastname);// initialize lastname
-        editUsername = findViewById(R.id.username);
         editPassword = findViewById(R.id.password);
-        editConfirmPassword = findViewById(R.id.confirmPassword);
         editEmailAddress = findViewById(R.id.login_email);
-        editCountry = findViewById(R.id.country);
-        editPhoneNumber = findViewById(R.id.phoneNumber);
-        editRegion = findViewById(R.id.region);
-        editCity = findViewById(R.id.city);
         buttonCreateAccount = findViewById(R.id.register_btn);
 
-        /*
-        textView = findViewById(R.id.SignUpNow);
-
+        textView = findViewById(R.id.returnLogin);
         textView.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -84,23 +76,18 @@ public class register_activity extends AppCompatActivity {
                 finish();
             }
         });
-         */
+
+
 
 
         buttonCreateAccount.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String firstName, lastName, userName, password, confirmPassword, emailAddress, country, phoneNumber, region, city;
+                String firstName, lastName, password, emailAddress;
                 firstName = editFirstName.getText().toString();
                 lastName = editLastName.getText().toString();
-                userName = editUsername.getText().toString();
                 password = editPassword.getText().toString();
-                confirmPassword = editConfirmPassword.getText().toString();
                 emailAddress = editEmailAddress.getText().toString();
-                country = editCountry.getText().toString();
-                phoneNumber = editPhoneNumber.getText().toString();
-                region = editRegion.getText().toString();
-                city = editCity.getText().toString();
 
 
                 if (TextUtils.isEmpty(firstName)){
@@ -114,47 +101,14 @@ public class register_activity extends AppCompatActivity {
                     return;
                 }
 
-                if (TextUtils.isEmpty(userName)){
-                    Toast.makeText(register_activity.this, "Enter Username", Toast.LENGTH_SHORT).show();
-                    return;
-                }
 
                 if (TextUtils.isEmpty(password)){
                     Toast.makeText(register_activity.this, "Enter Password", Toast.LENGTH_SHORT).show();
                     return;
                 }
 
-                if (TextUtils.isEmpty(confirmPassword)){
-                    Toast.makeText(register_activity.this, "Enter Confirm Password", Toast.LENGTH_SHORT).show();
-                    return;
-                }
-
-                if (!password.equals(confirmPassword)){
-                    Toast.makeText(register_activity.this, "The password is incorrect", Toast.LENGTH_SHORT).show();
-                    return;
-                }
                 if (TextUtils.isEmpty(emailAddress)){
                     Toast.makeText(register_activity.this, "Enter Email Address", Toast.LENGTH_SHORT).show();
-                    return;
-                }
-
-                if (TextUtils.isEmpty(country)){
-                    Toast.makeText(register_activity.this, "Enter Country Name", Toast.LENGTH_SHORT).show();
-                    return;
-                }
-
-                if (TextUtils.isEmpty(phoneNumber)){
-                    Toast.makeText(register_activity.this, "Enter Phone Number", Toast.LENGTH_SHORT).show();
-                    return;
-                }
-
-                if (TextUtils.isEmpty(region)){
-                    Toast.makeText(register_activity.this, "Enter Region", Toast.LENGTH_SHORT).show();
-                    return;
-                }
-
-                if (TextUtils.isEmpty(city)){
-                    Toast.makeText(register_activity.this, "Enter City name", Toast.LENGTH_SHORT).show();
                     return;
                 }
 
@@ -173,17 +127,13 @@ public class register_activity extends AppCompatActivity {
                             Map<String,Object> userInfo = new HashMap<>();
                             userInfo.put("First Name" , firstName);
                             userInfo.put("Last Name", lastName);
-                            userInfo.put("Username" , userName);
                             userInfo.put("Email Address", emailAddress);
-                            userInfo.put("Country" , country);
-                            userInfo.put("Phone Number", phoneNumber);
-                            userInfo.put("Region" , region);
-                            userInfo.put("City", city);
+
 
                             fstore.collection("Users").document(userId).set(userInfo).addOnSuccessListener(aVoid -> {
                                 // This block runs if the data is successfully written
                                 Toast.makeText(register_activity.this, "User data saved", Toast.LENGTH_SHORT).show();
-                                startActivity(new Intent(register_activity.this, NextActivity.class)); // Replace with actual activity
+                                startActivity(new Intent(register_activity.this, NextActivity.class)); // Navigate to Homepage
                                 finish();
                             });
 
