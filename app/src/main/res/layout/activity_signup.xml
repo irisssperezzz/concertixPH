@@ -139,11 +139,9 @@
         app:layout_constraintTop_toBottomOf="@+id/signup_emailaddress"
         app:layout_constraintVertical_bias="0.065" />
 
-    <!-- Login Button -->
-
     <!-- Sign up Button -->
     <Button
-        android:id="@+id/login_login"
+        android:id="@+id/signup_btn"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
@@ -157,6 +155,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/signup_password" />
 
+    <!-- Login Button -->
     <Button
         android:id="@+id/signup_login"
         android:layout_width="wrap_content"
@@ -176,7 +175,7 @@
         app:layout_constraintBottom_toBottomOf="@+id/login_background"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/login_login"
+        app:layout_constraintTop_toBottomOf="@+id/signup_btn"
         app:layout_constraintVertical_bias="0.0" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

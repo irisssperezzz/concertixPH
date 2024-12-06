@@ -1,5 +1,6 @@
 package com.example.concertix;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowManager;
@@ -33,15 +34,17 @@ public class LoginActivity extends AppCompatActivity {
                 String email = emailEditText.getText().toString();
                 String password = passwordEditText.getText().toString();
 
-                if (email.isEmpty()) {
-                    emailEditText.setError("Email cannot be empty");
-                    return;
-                }
+                if (email.isEmpty()) { emailEditText.setError("Email cannot be empty");}
+                else if (password.isEmpty()) passwordEditText.setError("Password cannot be empty");
 
-                if (password.isEmpty()) {
-                    passwordEditText.setError("Password cannot be empty");
-                    return;
-                }
+            }
+        });
+
+        signUpButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(LoginActivity.this, SignupActivity.class);
+                startActivity(intent);
             }
         });
     }
