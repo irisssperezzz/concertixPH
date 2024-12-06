@@ -47,6 +47,7 @@ dependencies {
     implementation("com.google.firebase:firebase-database-ktx")
     implementation ("com.google.firebase:firebase-auth:22.1.1")
     implementation(libs.firebase.firestore)
+    implementation(libs.navigation.ui)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
