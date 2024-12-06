@@ -7,4 +7,6 @@
     <string name="login">LOG IN</string>
     <string name="pass">password</string>
     <string name="logout">LOGOUT</string>
+    <string name="image_acc_man">Account\nManagement</string>
+    <string name="image_eve_man">Event\nManagement</string>
 </resources>
