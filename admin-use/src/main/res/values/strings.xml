@@ -1,7 +1,7 @@
 <resources>
     <string name="title">ADMIN\nCONCERTIX PH</string>
     <string name="user">username/email</string>
-    <string name="app_name">Admin Login</string>
+    <string name="app_name">Concertix Admin</string>
     <string name="login">LOG IN</string>
     <string name="pass">password</string>
 </resources>
