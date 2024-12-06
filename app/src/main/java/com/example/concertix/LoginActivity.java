@@ -13,6 +13,11 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.firebase.auth.FirebaseAuth;
 
+/**
+ * francie@admin.com
+ * admin123
+ */
+
 public class LoginActivity extends AppCompatActivity {
 
     FirebaseAuth mAuth;
@@ -41,7 +46,7 @@ public class LoginActivity extends AppCompatActivity {
 
                 if (email.isEmpty()) { emailEditText.setError("Email cannot be empty");}
                 else if (password.isEmpty()) passwordEditText.setError("Password cannot be empty");
-
+                loginUser(email, password);
             }
         });
 
