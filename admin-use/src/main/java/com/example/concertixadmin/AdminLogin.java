@@ -38,7 +38,7 @@ public class AdminLogin extends AppCompatActivity {
         FirebaseUser currentUser = auth.getCurrentUser();
         if (currentUser != null) {
             currentUser.reload();
-            Intent intent = new Intent(getApplicationContext(), MainActivity.class);
+            Intent intent = new Intent(getApplicationContext(), MainDashboard.class);
             startActivity(intent);
             finish();
         }
@@ -77,7 +77,7 @@ public class AdminLogin extends AppCompatActivity {
                         if (task.isSuccessful()) {
                             // Sign in success, update UI with the signed-in user's information
                             Log.d(TAG, "Logged In");
-                            Intent intent = new Intent(getApplicationContext(), MainActivity.class);
+                            Intent intent = new Intent(getApplicationContext(), MainDashboard.class);
                             startActivity(intent);
                             finish();
                         } else {
