@@ -1,10 +1,49 @@
 {
   "project_info": {
     "project_number": "70616186600",
+    "firebase_url": "https://concertix-ph-default-rtdb.firebaseio.com",
     "project_id": "concertix-ph",
     "storage_bucket": "concertix-ph.firebasestorage.app"
   },
   "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70616186600:android:8ed01fa57ab51eae39135d",
+        "android_client_info": {
+          "package_name": "com.example.concertix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzyGjxd-7oFCbf1vxysZtBbmDczskUaSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70616186600:android:bcdcdb910a63b13c39135d",
+        "android_client_info": {
+          "package_name": "com.example.concertixadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzyGjxd-7oFCbf1vxysZtBbmDczskUaSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
     {
       "client_info": {
         "mobilesdk_app_id": "1:70616186600:android:6fbd80bbe7afdf5e39135d",

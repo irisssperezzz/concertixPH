@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ConcertixPH"
+rootProject.name = "Concertix"
 include(":app")
  

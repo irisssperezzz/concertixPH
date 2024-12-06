@@ -1,14 +1,14 @@
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
     id("com.google.gms.google-services")
 }
 
 android {
-    namespace = "com.example.concertixph"
+    namespace = "com.example.concertix"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.concertixph"
+        applicationId = "com.example.concertix"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -26,41 +26,29 @@ android {
             )
         }
     }
+
+    buildFeatures {
+        viewBinding = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    buildFeatures {
-        viewBinding = true
-    }
 }
 
 dependencies {
-
-
-
-    implementation(platform(libs.firebase.bom))
-    implementation(libs.firebase.analytics)
-    implementation("com.google.firebase:firebase-firestore:24.7.1")
-
-    implementation ("com.google.firebase:firebase-auth:21.0.8")
-    implementation ("com.google.firebase:firebase-firestore:24.2.2")
-
-
-
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.constraintlayout)
-    implementation(libs.navigation.fragment)
-    implementation(libs.navigation.ui)
-    implementation(libs.firebase.database)
-    implementation(libs.firebase.auth)
     implementation(libs.activity)
-    implementation(libs.firebase.storage)
+
+    implementation(platform("com.google.firebase:firebase-bom:33.6.0"))
+    implementation("com.google.firebase:firebase-analytics-ktx")
+    implementation("com.google.firebase:firebase-database-ktx")
+    implementation ("com.google.firebase:firebase-auth:22.1.1")
+    implementation(libs.firebase.firestore)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
-    implementation(libs.firebase.bom)
-    implementation(libs.firebase.analytics)
-
 }

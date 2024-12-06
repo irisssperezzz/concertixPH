@@ -1,19 +1,55 @@
 <resources>
-    <string name="login_forgotpass_string">login_forgotpass_string</string>
-    <string name="login_signup_string">login_signup_string</string>
-    <string name="login_title_string">login_title_string</string>
-    <string name="email">email</string>
-    <string name="password">password</string>
-    <string name="don_t_have_an_account_sign_up_now">Don\'t have an account? Sign up now!</string>
-    <string name="forgot_your_password_click_here">Forgot your password? Click here</string>
-    <string name="concertix_ph">CONCERTIX PH</string>
-    <string name="registration">Registration</string>
-    <string name="personal_information">Personal Information:</string>
-    <string name="username_password"><![CDATA[Username & Password]]></string>
-    <string name="contact_information">Contact Information</string>
-    <string name="email_address">Email Address</string>
-    <string name="username_and_password">Username and Password:</string>
-    <string name="Contact_information">Contact Information:</string>
-    <string name="logout">logout</string>
-    <string name="return_to_login">Return to login</string>
+    <string name="app_name">Concertix</string>
+
+    <!-- activity_login -->
+    <string name="login_signup">Don\'t have an account? Sign up here</string>
+    <string name="login_title">CONCERTIX PH</string>
+    <string name="login_password">Enter password</string>
+    <string name="login_email">Enter your email</string>
+    <string name="login_background">login_background</string>
+    <string name="login_btn">Log in</string>"
+
+    <!-- activity_signup -->
+    <string name="signup_login">Already have an account? Log in here</string>
+    <string name="signup_firstName">Enter first name</string>
+    <string name="signup_lastName">Enter last name</string>
+    <string name="signup_email">Enter email</string>
+    <string name="signup_password">Enter password</string>
+    <string name="signup_btn">Sign up</string>
+    <string name="signup_title">CONCERTIX PH</string>
+    <string name="signup_background">login_background</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="reservations">Reservations</string>
+    <string name="profile">Profile</string>
+    <string name="events">Events</string>
+
+    <!-- events -->
+    <string-array name="event_titles">
+        <item>Ben&amp;Ben: The Traveller Across Dimensions Concert</item>
+        <item>Fujii Kaze Asia Tour (Best of Fujii Kaze 2020–2024)</item>
+        <item>Air Supply Live in Davao</item>
+        <item>Last Dinosaurs Live in Manila</item>
+        <item>Maki Concert in Cebu</item>
+    </string-array>
+    
+    <string-array name="event_dates">
+        <item>December 14, 2024</item>
+        <item>December 10, 2024</item>
+        <item>December 11, 2024</item>
+        <item>December 8, 2024</item>
+        <item>December 9, 2024</item>
+    </string-array>
+
+    <string-array name="event_venues">
+        <item>SM Mall of Asia Arena</item>
+        <item>Mall of Asia Arena</item>
+        <item>SMX Convention Center, Davao</item>
+        <item>Skydome, SM City North EDSA</item>
+        <item>Waterfront Cebu City Hotel &amp; Casino</item>
+    </string-array>
+
+    <string name="upcoming_events">UPCOMING EVENTS</string>
 </resources>
