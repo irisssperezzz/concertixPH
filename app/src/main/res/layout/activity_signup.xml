@@ -75,7 +75,6 @@
         android:background="@color/white"
         android:fontFamily="@font/actor_regular"
         android:hint="@string/signup_lastName"
-        android:inputType="textPassword"
         android:padding="15dp"
         android:text=""
         android:textAlignment="viewStart"
