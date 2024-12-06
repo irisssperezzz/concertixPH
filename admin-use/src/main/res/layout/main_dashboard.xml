@@ -7,9 +7,13 @@
     android:layout_height="match_parent"
     android:layout_gravity="center"
     android:background="@drawable/concertbg"
+    android:backgroundTint="#390C0C"
+    android:backgroundTintMode="multiply"
+    android:foregroundTint="#FFFFFF"
     tools:context=".MainDashboard">
 
     <!-- Upper Rectangle View -->
+
     <View
         android:id="@+id/view_top"
         android:layout_width="0dp"
@@ -36,7 +40,7 @@
 
     <!-- LOG OUT button -->
     <Button
-        android:id="@+id/button"
+        android:id="@+id/out_button"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
@@ -66,10 +70,10 @@
 
     <!-- Account Image Button -->
     <FrameLayout
-        android:id="@+id/frameLayout"
+        android:id="@+id/frame1"
         android:layout_width="250dp"
         android:layout_height="250dp"
-        android:layout_marginTop="68dp"
+        android:layout_marginTop="50dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/view_top">
@@ -78,51 +82,52 @@
             android:id="@+id/account_manage"
             android:layout_width="match_parent"
             android:layout_height="249dp"
-            android:background="@drawable/rounded_corners_bigbuttons"
+            android:background="@drawable/statelist_rounded_fx"
             android:contentDescription="@string/image_acc_man"
             android:paddingBottom="30dp"
-            app:srcCompat="@drawable/boxed_person"/>
+            app:srcCompat="@drawable/boxed_person" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="49dp"
+            android:layout_gravity="bottom|center"
+            android:layout_marginBottom="10sp"
             android:text="@string/image_acc_man"
             android:textAlignment="center"
-            android:textSize="20sp"
-            android:layout_gravity="bottom|center"
             android:textColor="@color/black_hint"
-            android:layout_marginBottom="10sp"/>
+            android:textSize="20sp" />
 
     </FrameLayout>
 
     <!-- Event Image Button -->
     <FrameLayout
+        android:id="@+id/frame2"
         android:layout_width="250dp"
         android:layout_height="250dp"
         app:layout_constraintBottom_toTopOf="@+id/view_bottom"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.496"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/frameLayout">
+        app:layout_constraintTop_toBottomOf="@+id/frame1">
 
         <ImageButton
-            android:paddingBottom="30dp"
             android:id="@+id/event_manage"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@drawable/rounded_corners_bigbuttons"
+            android:background="@drawable/statelist_rounded_fx"
             android:contentDescription="@string/image_eve_man"
-            app:srcCompat="@drawable/event"/>
+            android:paddingBottom="30dp"
+            app:srcCompat="@drawable/event" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="49dp"
+            android:layout_gravity="bottom|center"
+            android:layout_marginBottom="10sp"
             android:text="@string/image_eve_man"
             android:textAlignment="center"
-            android:textSize="20sp"
-            android:layout_gravity="bottom|center"
             android:textColor="@color/black_hint"
-            android:layout_marginBottom="10sp"/>
+            android:textSize="20sp" />
 
     </FrameLayout>
 

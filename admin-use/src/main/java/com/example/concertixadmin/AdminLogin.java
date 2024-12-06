@@ -76,7 +76,9 @@ public class AdminLogin extends AppCompatActivity {
                     .addOnCompleteListener(AdminLogin.this, task -> {
                         if (task.isSuccessful()) {
                             // Sign in success, update UI with the signed-in user's information
-                            Log.d(TAG, "Logged In");
+                            Log.d(TAG, "successful login");
+                            Toast.makeText(AdminLogin.this, "Logged In.",
+                                    Toast.LENGTH_SHORT).show();
                             Intent intent = new Intent(getApplicationContext(), MainDashboard.class);
                             startActivity(intent);
                             finish();

@@ -1,6 +1,10 @@
 package com.example.concertixadmin;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.ImageButton;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -8,7 +12,12 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.google.firebase.auth.FirebaseAuth;
+
 public class MainDashboard extends AppCompatActivity {
+
+    public ImageButton acc_button, event_button;
+    public Button logout;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,5 +29,23 @@ public class MainDashboard extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        acc_button = findViewById(R.id.account_manage);
+        event_button = findViewById(R.id.event_manage);
+        logout = findViewById(R.id.out_button);
+
+        acc_button.setOnClickListener(v -> Toast.makeText(MainDashboard.this, "Acc", Toast.LENGTH_SHORT).show());
+
+        event_button.setOnClickListener(v -> Toast.makeText(MainDashboard.this, "Eve", Toast.LENGTH_SHORT).show());
+
+        logout.setOnClickListener(v -> {
+            FirebaseAuth.getInstance().signOut();
+            Toast.makeText(MainDashboard.this, "Logged out.",
+                    Toast.LENGTH_SHORT).show();
+            Intent intent = new Intent(getApplicationContext(), AdminLogin.class);
+            startActivity(intent);
+            finish();
+        });
+
     }
 }
