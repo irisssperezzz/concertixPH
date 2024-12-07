@@ -1,4 +1,4 @@
-package com.example.concertixadmin;
+package com.example.concertixadmin.for_event;
 
 import android.os.Bundle;
 
@@ -7,6 +7,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import com.example.concertixadmin.R;
 
 public class EventDashboard extends AppCompatActivity {
 

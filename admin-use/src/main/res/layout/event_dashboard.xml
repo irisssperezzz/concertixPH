@@ -9,7 +9,7 @@
     android:backgroundTint="#390C0C"
     android:backgroundTintMode="multiply"
     android:foregroundTint="#FFFFFF"
-    tools:context=".EventDashboard">
+    tools:context=".for_event.EventDashboard">
 
     <!-- Upper Rectangle View -->
     <View

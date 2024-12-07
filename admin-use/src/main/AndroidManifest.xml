@@ -15,19 +15,14 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
 
-        <!-- Event Dashboard -->
         <activity
-            android:name=".EventDashboard"
+            android:name=".for_event.EventDashboard"
             android:exported="false"
             android:launchMode="singleTask" />
-
-        <!-- Account Dashboard -->
         <activity
-            android:name=".AccountDashboard"
+            android:name=".for_account.AccountDashboard"
             android:exported="false"
             android:launchMode="singleTask" />
-
-        <!-- Main Login for ADMIN -->
         <activity
             android:name=".AdminLogin"
             android:exported="true"
@@ -38,8 +33,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- Main Dashboard -->
         <activity
             android:name=".MainDashboard"
             android:exported="true"

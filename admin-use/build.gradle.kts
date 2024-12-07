@@ -30,6 +30,9 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+    buildFeatures {
+        viewBinding = true
+    }
 }
 
 dependencies {
@@ -44,6 +47,7 @@ dependencies {
     implementation ("com.google.firebase:firebase-auth:22.1.1")
     implementation(libs.firebase.firestore)
     implementation(libs.navigation.ui)
+    implementation(libs.navigation.fragment)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
