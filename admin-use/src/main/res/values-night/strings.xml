@@ -9,4 +9,6 @@
     <string name="logout">LOGOUT</string>
     <string name="image_acc_man">Account\nManagement</string>
     <string name="image_eve_man">Event\nManagement</string>
+    <string name="acc">Account Management</string>
+    <string name="eve">Event Management</string>
 </resources>
