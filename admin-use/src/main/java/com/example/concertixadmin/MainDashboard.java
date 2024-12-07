@@ -34,9 +34,17 @@ public class MainDashboard extends AppCompatActivity {
         event_button = findViewById(R.id.event_manage);
         logout = findViewById(R.id.out_button);
 
-        acc_button.setOnClickListener(v -> Toast.makeText(MainDashboard.this, "Acc", Toast.LENGTH_SHORT).show());
+        acc_button.setOnClickListener(v -> {
+            Intent intent = new Intent(getApplicationContext(), AccountDashboard.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intent);
+        });
 
-        event_button.setOnClickListener(v -> Toast.makeText(MainDashboard.this, "Eve", Toast.LENGTH_SHORT).show());
+        event_button.setOnClickListener(v -> {
+            Intent intent = new Intent(getApplicationContext(), EventDashboard.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            startActivity(intent);
+        });
 
         logout.setOnClickListener(v -> {
             FirebaseAuth.getInstance().signOut();

@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:allowBackup="true"
@@ -15,10 +15,23 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
 
+        <!-- Event Dashboard -->
+        <activity
+            android:name=".EventDashboard"
+            android:exported="false"
+            android:launchMode="singleTask" />
+
+        <!-- Account Dashboard -->
+        <activity
+            android:name=".AccountDashboard"
+            android:exported="false"
+            android:launchMode="singleTask" />
+
         <!-- Main Login for ADMIN -->
         <activity
             android:name=".AdminLogin"
-            android:exported="true">
+            android:exported="true"
+            android:launchMode="singleTask">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -29,8 +42,8 @@
         <!-- Main Dashboard -->
         <activity
             android:name=".MainDashboard"
-            android:exported="true">
-        </activity>
+            android:exported="true"
+            android:launchMode="singleTask" />
     </application>
 
 </manifest>
