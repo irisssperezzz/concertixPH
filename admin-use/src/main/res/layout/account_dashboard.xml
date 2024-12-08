@@ -11,7 +11,25 @@
     android:foregroundTint="#FFFFFF"
     tools:context=".for_account.AccountDashboard">
 
+        <!-- RecyclerView -->
+
     <!-- Upper Rectangle View -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycle_users_viewer"
+        android:layout_width="374dp"
+        android:layout_height="0dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.486"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_top" />
+
     <View
         android:id="@+id/view_top"
         android:layout_width="0dp"
@@ -52,19 +70,5 @@
         app:layout_constraintHorizontal_bias="0.19"
         app:layout_constraintStart_toStartOf="@+id/view_top"
         app:layout_constraintTop_toTopOf="@+id/view_top" />
-
-    <LinearLayout
-        android:layout_width="409dp"
-        android:layout_height="738dp"
-        android:layout_marginStart="1dp"
-        android:layout_marginTop="1dp"
-        android:layout_marginEnd="1dp"
-        android:layout_marginBottom="1dp"
-        android:orientation="vertical"
-        app:layout_constraintBottom_toTopOf="@+id/view_bottom"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/view_top" >
-    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

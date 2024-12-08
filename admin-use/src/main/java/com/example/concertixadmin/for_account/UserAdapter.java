@@ -1,0 +1,53 @@
+package com.example.concertixadmin.for_account;
+
+import android.content.Context;
+import android.text.TextUtils;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.concertixadmin.R;
+
+import java.util.ArrayList;
+
+public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
+
+    private final ArrayList<UserReference> user_accounts;
+    private final Context context;
+
+    public UserAdapter(ArrayList<UserReference> user_accounts, Context context) {
+        this.user_accounts = user_accounts;
+        this.context = context;
+    }
+
+    @NonNull
+    @Override
+    public UserAdapter.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        return new ViewHolder(LayoutInflater.from(context).inflate(R.layout.cardview_users, parent, false));
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull UserAdapter.ViewHolder holder, int position) {
+        UserReference user_ref = user_accounts.get(position);
+        holder.fullname.setText(TextUtils.concat(user_ref.getFirstName(), " ", user_ref.getLastName()));
+    }
+
+    @Override
+    public int getItemCount() {
+        return user_accounts.size();
+    }
+
+    public static class ViewHolder extends RecyclerView.ViewHolder {
+
+        private final TextView fullname;
+
+        public ViewHolder(@NonNull View itemView) {
+            super(itemView);
+            fullname = itemView.findViewById(R.id.fullname);
+        }
+    }
+}

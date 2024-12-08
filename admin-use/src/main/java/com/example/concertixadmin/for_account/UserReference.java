@@ -1,39 +1,29 @@
 package com.example.concertixadmin.for_account;
 
 public class UserReference {
+    String firstName, lastName, email, password;
 
-    // variables
-    private String firstname, lastname, email, password;
-
-    // constructor complete
-    public UserReference(String firstname, String lastname, String email, String password) {
-        this.firstname = firstname;
-        this.lastname = lastname;
+    public UserReference(String firstName, String lastName, String email, String password) {
+        this.firstName = firstName;
+        this.lastName = lastName;
         this.email = email;
         this.password = password;
     }
 
-    // constructor name only
-    public UserReference(String firstname, String lastname) {
-        this.firstname = firstname;
-        this.lastname = lastname;
+    public String getFirstName() {
+        return firstName;
     }
 
-    // encapsulations
-    public String getFirstname() {
-        return firstname;
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
     }
 
-    public void setFirstname(String firstname) {
-        this.firstname = firstname;
+    public String getLastName() {
+        return lastName;
     }
 
-    public String getLastname() {
-        return lastname;
-    }
-
-    public void setLastname(String lastname) {
-        this.lastname = lastname;
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
     }
 
     public String getEmail() {
