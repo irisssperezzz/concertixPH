@@ -13,14 +13,18 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.concertixadmin.R;
-import com.google.android.material.bottomsheet.BottomSheetDialog;
 
 import java.util.ArrayList;
 
 public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
 
-    private final ArrayList<UserReference> user_accounts;
+    private ArrayList<UserReference> user_accounts;
     private final Context context;
+
+    public void setFilterSearch(ArrayList<UserReference> filteredSearch){
+        this.user_accounts = filteredSearch;
+        notifyDataSetChanged();
+    }
 
     public UserAdapter(ArrayList<UserReference> user_accounts, Context context) {
         this.user_accounts = user_accounts;
