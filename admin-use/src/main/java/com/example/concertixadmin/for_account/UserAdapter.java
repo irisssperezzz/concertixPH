@@ -1,16 +1,19 @@
 package com.example.concertixadmin.for_account;
 
 import android.content.Context;
+import android.content.Intent;
 import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.concertixadmin.R;
+import com.google.android.material.bottomsheet.BottomSheetDialog;
 
 import java.util.ArrayList;
 
@@ -34,6 +37,14 @@ public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
     public void onBindViewHolder(@NonNull UserAdapter.ViewHolder holder, int position) {
         UserReference user_ref = user_accounts.get(position);
         holder.fullname.setText(TextUtils.concat(user_ref.getFirstName(), " ", user_ref.getLastName()));
+
+        // add button action to the preview button
+        holder.prev.setOnClickListener(v -> {
+            UserReference userReference = user_accounts.get(holder.getAdapterPosition());
+            Intent intent = new Intent(context, UpdateDeleteUser.class);
+            intent.putExtra("users", userReference);
+            context.startActivity(intent);
+        });
     }
 
     @Override
@@ -44,10 +55,14 @@ public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
     public static class ViewHolder extends RecyclerView.ViewHolder {
 
         private final TextView fullname;
+        private Button prev;
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
+            // to hold the id of fullname
             fullname = itemView.findViewById(R.id.fullname);
+            // to hold the id of preview_button
+            prev = itemView.findViewById(R.id.button_preview);
         }
     }
 }

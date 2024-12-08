@@ -11,7 +11,6 @@
     android:foregroundTint="#FFFFFF"
     tools:context=".for_event.EventDashboard">
 
-    <!-- Upper Rectangle View -->
     <View
         android:id="@+id/view_top"
         android:layout_width="0dp"
@@ -23,7 +22,6 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.05" />
 
-    <!-- Lower Rectangle View -->
     <View
         android:id="@+id/view_bottom"
         android:layout_width="0dp"
@@ -37,7 +35,6 @@
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="1.0" />
 
-    <!-- Upper Title with Icon -->
     <TextView
         android:id="@+id/textView"
         android:layout_width="327dp"

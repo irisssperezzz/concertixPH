@@ -14,7 +14,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
-
+        <activity
+            android:name=".for_account.UpdateDeleteUser"
+            android:exported="false"
+            android:launchMode="singleTask"/>
         <activity
             android:name=".for_event.EventDashboard"
             android:exported="false"

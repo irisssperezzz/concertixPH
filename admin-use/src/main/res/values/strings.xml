@@ -10,6 +10,6 @@
     <string name="image_eve_man">Event\nManagement</string>
     <string name="acc">Account Management</string>
     <string name="eve">Event Management</string>
-    <string name="preview">Preview</string>
+    <string name="preview">Review</string>
     <string name="placeholder">First Name Last Name</string>
 </resources>

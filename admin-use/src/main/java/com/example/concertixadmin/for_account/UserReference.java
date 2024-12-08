@@ -1,7 +1,25 @@
 package com.example.concertixadmin.for_account;
 
-public class UserReference {
+import com.google.firebase.database.Exclude;
+
+import java.io.Serializable;
+
+public class UserReference implements Serializable {
+
+    public String getId(){
+        return id;
+    }
+
+    public void setId(String id){
+        this.id = id;
+    }
+
+    @Exclude
+    private  String id;
     String firstName, lastName, email, password;
+
+    // EMPTY CONSTRUCTOR, DO NOT DELETE for FireStore
+    public UserReference() {}
 
     public UserReference(String firstName, String lastName, String email, String password) {
         this.firstName = firstName;
