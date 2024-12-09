@@ -21,8 +21,6 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
     Context context;
     ArrayList<EventsModel> eventsModels;
 
-
-
     public EventsAdapter(Context context, ArrayList<EventsModel> eventsModels) {
         this.context = context;
         this.eventsModels = eventsModels;
@@ -44,7 +42,7 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
         holder.eventArtist.setText(eventsModels.get(position).getEventArtist());
 
         Glide.with(context)
-                .load(eventsModels.get(position).getEventImg()) // Assuming `getEventImg()` returns a URL.
+                .load(eventsModels.get(position).getEventImg())
                 .into(holder.eventImage);
     }
 
