@@ -48,13 +48,13 @@
                 android:textSize="14sp"
                 android:fontFamily="@font/actor_regular"/>
 
-            <!-- Event Venue -->
+            <!-- Event Artist -->
             <TextView
-                android:id="@+id/event_venue"
+                android:id="@+id/event_artist"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Venue: SM Mall of Asia Arena"
+                android:text="Artist: SM Mall of Asia Arena"
                 android:textColor="@android:color/darker_gray"
                 android:textSize="14sp"
                 android:fontFamily="@font/actor_regular"/>
