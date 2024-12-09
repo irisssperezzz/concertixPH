@@ -23,6 +23,9 @@ import com.google.firebase.auth.FirebaseUser;
  * Connected to Concert PH firebase -->
  * francie@admin.com
  * admin123
+ *
+ * no_db@admin.com
+ * nodb123
  * */
 
 public class AdminLogin extends AppCompatActivity {
