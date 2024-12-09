@@ -14,6 +14,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.concertixadmin.R;
 
+import java.lang.reflect.Array;
 import java.util.ArrayList;
 
 public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
@@ -21,14 +22,15 @@ public class UserAdapter extends RecyclerView.Adapter<UserAdapter.ViewHolder> {
     private ArrayList<UserReference> user_accounts;
     private final Context context;
 
-    public void setFilterSearch(ArrayList<UserReference> filteredSearch){
-        this.user_accounts = filteredSearch;
-        notifyDataSetChanged();
-    }
-
+    // constructor for the filter and user account
     public UserAdapter(ArrayList<UserReference> user_accounts, Context context) {
         this.user_accounts = user_accounts;
         this.context = context;
+    }
+
+    public void setFilteredSearch(ArrayList user_accounts){
+        this.user_accounts = user_accounts;
+        notifyDataSetChanged();
     }
 
     @NonNull

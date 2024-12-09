@@ -6,10 +6,12 @@ import java.io.Serializable;
 
 public class UserReference implements Serializable {
 
+    // for getting the id from the FireStore collection
     public String getId(){
         return id;
     }
 
+    // reference for ID from the FireStore collection for updating input fields
     public void setId(String id){
         this.id = id;
     }
