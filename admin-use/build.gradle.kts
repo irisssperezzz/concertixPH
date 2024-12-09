@@ -48,7 +48,9 @@ dependencies {
     implementation(libs.firebase.firestore)
     implementation(libs.navigation.ui)
     implementation(libs.navigation.fragment)
-    implementation (libs.glide)
+
+    implementation(libs.glide.v4151)
+    annotationProcessor(libs.compiler)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

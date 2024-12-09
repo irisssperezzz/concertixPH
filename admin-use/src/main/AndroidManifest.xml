@@ -15,19 +15,22 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
         <activity
+            android:name=".for_event.UpdateDeleteAddEvent"
+            android:exported="false" />
+        <activity
             android:name=".for_account.UpdateDeleteUser"
             android:exported="false"
-            android:launchMode="singleTask"/>
+            android:launchMode="singleTask" />
         <activity
             android:name=".for_event.EventDashboard"
             android:exported="false"
             android:launchMode="singleTask"
-            android:windowSoftInputMode="adjustPan"/>
+            android:windowSoftInputMode="adjustPan" />
         <activity
             android:name=".for_account.AccountDashboard"
             android:exported="false"
             android:launchMode="singleTask"
-            android:windowSoftInputMode="adjustPan"/>
+            android:windowSoftInputMode="adjustPan" />
         <activity
             android:name=".AdminLogin"
             android:exported="true"

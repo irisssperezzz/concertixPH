@@ -17,7 +17,7 @@ public class UserReference implements Serializable {
     }
 
     @Exclude
-    private  String id;
+    private String id;
     String firstName, lastName, email, password;
 
     // EMPTY CONSTRUCTOR, DO NOT DELETE for FireStore

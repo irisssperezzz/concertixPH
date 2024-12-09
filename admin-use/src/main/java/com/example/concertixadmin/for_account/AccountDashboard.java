@@ -72,7 +72,6 @@ public class AccountDashboard extends AppCompatActivity {
 
                             /*
                             * pass the document id inside the modal class (UserReference)
-                            * or known as a reference class
                             *
                             * sets the document id with the dsnaps.getId() method
                             * */

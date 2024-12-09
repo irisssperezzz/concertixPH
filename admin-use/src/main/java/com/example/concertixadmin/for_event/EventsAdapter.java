@@ -1,9 +1,11 @@
 package com.example.concertixadmin.for_event;
 
 import android.content.Context;
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
 
@@ -12,6 +14,8 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.example.concertixadmin.R;
+import com.example.concertixadmin.for_account.UpdateDeleteUser;
+import com.example.concertixadmin.for_account.UserReference;
 
 import java.util.ArrayList;
 
@@ -42,8 +46,17 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
         holder.eventArtist.setText(eventsModels.get(position).getEventArtist());
 
         Glide.with(holder.eventImage.getContext())
-                .load(event.getImg()) // Assuming `getEventImg()` returns a URL.
+                .load(event.getEventImg()) // Assuming `getEventImg()` returns a URL.
                 .into(holder.eventImage);
+
+        // add button action to the preview button
+        holder.view_details.setOnClickListener(v -> {
+            EventsReference eventsReference = eventsModels.get(holder.getAdapterPosition());
+            Intent intent = new Intent(context, UpdateDeleteAddEvent.class);
+            intent.putExtra("events", eventsReference);
+            context.startActivity(intent);
+        });
+
     }
 
     @Override
@@ -60,9 +73,12 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
 
         ImageView eventImage;
         TextView eventTitle, eventDate, eventArtist;
+        private Button view_details;
 
         public MyViewHolder(@NonNull View itemView) {
             super(itemView);
+
+            view_details = itemView.findViewById(R.id.view_details_button);
 
             eventImage = itemView.findViewById(R.id.event_image);
             eventTitle = itemView.findViewById(R.id.event_title);

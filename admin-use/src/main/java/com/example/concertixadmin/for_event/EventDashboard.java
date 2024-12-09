@@ -71,21 +71,20 @@ public class EventDashboard extends AppCompatActivity {
 
                         for (DocumentSnapshot dsnaps : list) {
                             // passing the list unto the object class
-                            EventsReference user_acc = dsnaps.toObject(EventsReference.class);
+                            EventsReference event_manage = dsnaps.toObject(EventsReference.class);
 
                             /*
-                             * pass the document id inside the modal class (UserReference)
-                             * or known as a reference class
+                             * pass the document id inside the modal class (EventsReference)
                              *
                              * sets the document id with the dsnaps.getId() method
                              * */
-                            user_acc.setId(dsnaps.getId());
+                            event_manage.setId(dsnaps.getId());
 
                             /*
                              * pass this object class inside the arraylist
                              * which is created for the recycler view
                              * */
-                            event_ref.add(user_acc);
+                            event_ref.add(event_manage);
                         }
                         eventsAdapter.notifyDataSetChanged();
                     } else {

@@ -17,19 +17,19 @@ public class EventsReference implements Serializable {
     }
 
     @Exclude
-    private  String id;
+    private String id;
 
     String eventTitle, eventDate, eventArtist;
-    String img;
+    String eventImg;
 
     public EventsReference() {
     }
 
-    public EventsReference(String eventTitle, String eventDate, String eventVenue, String img) {
+    public EventsReference(String eventTitle, String eventDate, String eventVenue, String eventImg) {
         this.eventTitle = eventTitle;
         this.eventDate = eventDate;
         this.eventArtist = eventVenue;
-        this.img = img;
+        this.eventImg = eventImg;
     }
 
     public String getEventTitle() {
@@ -44,7 +44,7 @@ public class EventsReference implements Serializable {
         return eventArtist;
     }
 
-    public String getImg() {
-        return img;
+    public String getEventImg() {
+        return eventImg;
     }
 }
