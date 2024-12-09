@@ -21,6 +21,8 @@
         tools:layout_editor_absoluteY="-230dp" />
 
     <!-- Title -->
+
+    <!-- First Name -->
     <TextView
         android:id="@+id/login_title"
         android:layout_width="wrap_content"
@@ -37,9 +39,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.3" />
+        app:layout_constraintVertical_bias="0.268" />
 
-    <!-- First Name -->
     <EditText
         android:id="@+id/signup_firstname"
         android:layout_width="0dp"
@@ -112,35 +113,49 @@
         app:layout_constraintVertical_bias="0.054" />
 
     <!-- Password -->
-    <EditText
-        android:id="@+id/signup_password"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginHorizontal="55dp"
-        android:autofillHints="password"
-        android:background="@color/white"
-        android:fontFamily="@font/actor_regular"
-        android:hint="@string/login_password"
-        android:inputType="textPassword"
-        android:padding="15dp"
-        android:text=""
-        android:textAlignment="viewStart"
-        android:textColor="@color/black"
-        android:textColorHint="@android:color/darker_gray"
-        android:textSize="15sp"
-        app:layout_constraintBottom_toBottomOf="@+id/login_background"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/signup_emailaddress"
-        app:layout_constraintVertical_bias="0.065" />
+
 
     <!-- Sign up Button -->
+
+    <!-- Login Button -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="55dp"
+        android:layout_marginTop="8dp"
+        app:endIconMode="password_toggle"
+        app:layout_constraintTop_toBottomOf="@+id/signup_emailaddress"
+        tools:layout_editor_absoluteX="55dp">  <!-- Adds the password toggle icon -->
+
+        <EditText
+            android:id="@+id/signup_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="password"
+            android:background="@color/white"
+            android:fontFamily="@font/actor_regular"
+            android:hint="@string/login_password"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:text=""
+            android:textAlignment="viewStart"
+            android:textColor="@color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="@+id/login_background"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.494"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/signup_emailaddress"
+            app:layout_constraintVertical_bias="0.065" />
+    </com.google.android.material.textfield.TextInputLayout>
+
     <Button
         android:id="@+id/signup_btn"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
+        android:layout_marginTop="28dp"
         android:background="@color/red"
         android:fontFamily="@font/actor_regular"
         android:text="@string/signup_btn"
@@ -149,9 +164,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/signup_password" />
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout2" />
 
-    <!-- Login Button -->
     <Button
         android:id="@+id/signup_login"
         android:layout_width="wrap_content"
