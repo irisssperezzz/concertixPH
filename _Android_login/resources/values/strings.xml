@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- login strings -->
+
+	<string name="app_name">UI</string>
+	<string name="ek_img_content">ExportKit Image</string>
+	<string name="login_forgotpass_string">Forgot your password? Click here</string>
+	<string name="login_signup_string">Dont have an account? Sign up now!</string>
+	<string name="login_title_string">CONCERTIX PH</string>
+</resources>

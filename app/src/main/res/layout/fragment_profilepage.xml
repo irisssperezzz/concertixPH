@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.Profilepage">
+
+    <!-- Red Rectangle -->
+    <View
+        android:id="@+id/profile_redRect"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/red" />
+
+    <!-- Black Rectangle -->
+    <View
+        android:id="@+id/profile_blackRect"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@+id/profile_redRect" />
+
+    <!-- Page Title -->
+
+    <!-- First Name -->
+
+    <!-- Last Name -->
+
+    <!-- Email Address -->
+
+    <!-- Password -->
+
+    <!-- Change Password Button 
+    <Button
+        android:id="@+id/change_pwBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@color/red"
+        android:fontFamily="@font/actor_regular"
+        android:text="Change Password"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.156"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_password" /> -->
+    
+    <!-- Sign Out Button -->
+    <TextView
+        android:id="@+id/profile_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:layout_marginTop="40dp"
+        android:fontFamily="@font/daysone_regular"
+        android:text="@string/profile"
+        android:textAlignment="center"
+        android:textColor="@color/brown"
+        android:textSize="30sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_blackRect" />
+
+    <TextView
+        android:id="@+id/profile_firstname"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="28dp"
+        android:alpha="0.5"
+        android:background="@color/white"
+        android:fontFamily="@font/actor_regular"
+        android:padding="15dp"
+        android:text="First Name"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_title" />
+
+    <TextView
+        android:id="@+id/profile_lastname"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="28dp"
+        android:alpha="0.5"
+        android:background="@color/white"
+        android:fontFamily="@font/actor_regular"
+        android:padding="15dp"
+        android:text="Last Name"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_firstname" />
+
+    <TextView
+        android:id="@+id/profile_emailadd"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="28dp"
+        android:alpha="0.5"
+        android:background="@color/white"
+        android:fontFamily="@font/actor_regular"
+        android:padding="15dp"
+        android:text="Email Address"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_lastname" />
+
+    <Button
+        android:id="@+id/signout_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/red"
+        android:fontFamily="@font/actor_regular"
+        android:text="Log out"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_emailadd"
+        app:layout_constraintVertical_bias="0.906" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

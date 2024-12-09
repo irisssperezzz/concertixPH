@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Concertix</string>
+
+    <!-- activity_login -->
+    <string name="login_signup">Don\'t have an account? Sign up here</string>
+    <string name="login_title">CONCERTIX PH</string>
+    <string name="login_password">Enter password</string>
+    <string name="login_email">Enter your email</string>
+    <string name="login_background">login_background</string>
+    <string name="login_btn">Log in</string>"
+
+    <!-- activity_signup -->
+    <string name="signup_login">Already have an account? Log in here</string>
+    <string name="signup_firstName">Enter first name</string>
+    <string name="signup_lastName">Enter last name</string>
+    <string name="signup_email">Enter email</string>
+    <string name="signup_password">Enter password</string>
+    <string name="signup_btn">Sign up</string>
+    <string name="signup_title">CONCERTIX PH</string>
+    <string name="signup_background">login_background</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="reservations">Reservations</string>
+    <string name="profile">Profile</string>
+    <string name="events">Events</string>
+
+    <string name="upcoming_events">UPCOMING EVENTS</string>
+</resources>
