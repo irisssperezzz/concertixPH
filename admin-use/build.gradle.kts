@@ -41,13 +41,14 @@ dependencies {
     implementation(libs.constraintlayout)
     implementation(libs.activity)
 
-    implementation(platform("com.google.firebase:firebase-bom:33.6.0"))
-    implementation("com.google.firebase:firebase-analytics-ktx")
-    implementation("com.google.firebase:firebase-database-ktx")
-    implementation ("com.google.firebase:firebase-auth:22.1.1")
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics.ktx)
+    implementation(libs.firebase.database.ktx)
+    implementation (libs.firebase.auth.v2211)
     implementation(libs.firebase.firestore)
     implementation(libs.navigation.ui)
     implementation(libs.navigation.fragment)
+    implementation (libs.glide)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)

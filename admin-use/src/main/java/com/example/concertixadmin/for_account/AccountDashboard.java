@@ -90,8 +90,6 @@ public class AccountDashboard extends AppCompatActivity {
                     }
                 })
                 .addOnFailureListener(e -> Toast.makeText(AccountDashboard.this, "Failed to fetch Data Online", Toast.LENGTH_SHORT).show());
-
-
     }
 
     /*

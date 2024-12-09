@@ -1,13 +1,13 @@
 package com.example.concertix;
 
 public class EventsModel {
-    String eventTitle, eventDate, eventVenue;
+    String eventTitle, eventDate, eventArtist;
     int img;
 
     public EventsModel(String eventTitle, String eventDate, String eventVenue, int img) {
         this.eventTitle = eventTitle;
         this.eventDate = eventDate;
-        this.eventVenue = eventVenue;
+        this.eventArtist = eventVenue;
         this.img = img;
     }
 
@@ -19,8 +19,8 @@ public class EventsModel {
         return eventDate;
     }
 
-    public String getEventVenue() {
-        return eventVenue;
+    public String getEventArtist() {
+        return eventArtist;
     }
 
     public int getImg() {

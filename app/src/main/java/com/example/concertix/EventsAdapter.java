@@ -34,7 +34,7 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
     public void onBindViewHolder(@NonNull EventsAdapter.MyViewHolder holder, int position) {
         holder.eventTitle.setText(eventsModels.get(position).getEventTitle());
         holder.eventDate.setText(eventsModels.get(position).getEventDate());
-        holder.eventVenue.setText(eventsModels.get(position).getEventVenue());
+        holder.eventArtist.setText(eventsModels.get(position).getEventArtist());
         holder.eventImage.setImageResource(eventsModels.get(position).getImg());
     }
 
@@ -46,7 +46,7 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
     public static class MyViewHolder extends RecyclerView.ViewHolder {
 
         ImageView eventImage;
-        TextView eventTitle, eventDate, eventVenue;
+        TextView eventTitle, eventDate, eventArtist;
 
         public MyViewHolder(@NonNull View itemView) {
             super(itemView);
@@ -54,7 +54,7 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
             eventImage = itemView.findViewById(R.id.event_image);
             eventTitle = itemView.findViewById(R.id.event_title);
             eventDate = itemView.findViewById(R.id.event_date);
-            eventVenue = itemView.findViewById(R.id.event_venue);
+            eventArtist = itemView.findViewById(R.id.event_artist);
         }
     }
 }

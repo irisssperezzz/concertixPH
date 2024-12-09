@@ -21,11 +21,13 @@
         <activity
             android:name=".for_event.EventDashboard"
             android:exported="false"
-            android:launchMode="singleTask" />
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustPan"/>
         <activity
             android:name=".for_account.AccountDashboard"
             android:exported="false"
-            android:launchMode="singleTask" />
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustPan"/>
         <activity
             android:name=".AdminLogin"
             android:exported="true"
