@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".SignupActivity">
+    tools:context=".activities.SignupActivity">
 
     <!-- Background -->
     <ImageView
@@ -50,7 +50,7 @@
         android:background="@color/white"
         android:fontFamily="@font/actor_regular"
         android:hint="@string/signup_firstName"
-        android:inputType="textEmailAddress"
+        android:inputType="text"
         android:padding="15dp"
         android:text=""
         android:textAlignment="viewStart"
@@ -75,6 +75,7 @@
         android:background="@color/white"
         android:fontFamily="@font/actor_regular"
         android:hint="@string/signup_lastName"
+        android:inputType="text"
         android:padding="15dp"
         android:text=""
         android:textAlignment="viewStart"

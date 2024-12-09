@@ -26,30 +26,5 @@
     <string name="profile">Profile</string>
     <string name="events">Events</string>
 
-    <!-- events -->
-    <string-array name="event_titles">
-        <item>Ben&amp;Ben: The Traveller Across Dimensions Concert</item>
-        <item>Fujii Kaze Asia Tour (Best of Fujii Kaze 2020–2024)</item>
-        <item>Air Supply Live in Davao</item>
-        <item>Last Dinosaurs Live in Manila</item>
-        <item>Maki Concert in Cebu</item>
-    </string-array>
-    
-    <string-array name="event_dates">
-        <item>December 14, 2024</item>
-        <item>December 10, 2024</item>
-        <item>December 11, 2024</item>
-        <item>December 8, 2024</item>
-        <item>December 9, 2024</item>
-    </string-array>
-
-    <string-array name="event_venues">
-        <item>SM Mall of Asia Arena</item>
-        <item>Mall of Asia Arena</item>
-        <item>SMX Convention Center, Davao</item>
-        <item>Skydome, SM City North EDSA</item>
-        <item>Waterfront Cebu City Hotel &amp; Casino</item>
-    </string-array>
-
     <string name="upcoming_events">UPCOMING EVENTS</string>
 </resources>
