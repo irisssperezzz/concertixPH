@@ -24,7 +24,7 @@
         app:layout_constraintTop_toBottomOf="@+id/profile_redRect" />
 
 
-    <!-- Sign Out Button -->
+    <!-- Title -->
     <TextView
         android:id="@+id/profile_title"
         android:layout_width="wrap_content"
@@ -45,7 +45,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="40dp"
-        android:layout_marginTop="72dp"
+        android:layout_marginTop="60dp"
         android:alpha="0.5"
         android:background="#00FFFFFF"
         android:fontFamily="@font/daysone_regular"
@@ -54,6 +54,7 @@
         android:textColor="@android:color/black"
         android:textSize="18sp"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.687"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/profile_title" />
 
@@ -128,6 +129,23 @@
         app:layout_constraintTop_toBottomOf="@+id/profile_lastname" />
 
     <TextView
+        android:id="@+id/profile_passwordlabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="20dp"
+        android:alpha="0.5"
+        android:background="#00FFFFFF"
+        android:fontFamily="@font/daysone_regular"
+        android:padding="15dp"
+        android:text="Password"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_emailadd" />
+
+    <TextView
         android:id="@+id/profile_emailadd"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -145,6 +163,23 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/profile_emaillabel" />
 
+    <TextView
+        android:id="@+id/profile_password"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:alpha="0.5"
+        android:background="@color/white"
+        android:fontFamily="@font/actor_regular"
+        android:inputType="text"
+        android:padding="15dp"
+        android:text="Password"
+        android:textColor="@android:color/black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profile_passwordlabel" />
+
     <Button
         android:id="@+id/signout_btn"
         android:layout_width="wrap_content"
@@ -157,7 +192,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/profile_emailadd"
+        app:layout_constraintTop_toBottomOf="@+id/profile_password"
         app:layout_constraintVertical_bias="0.729" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
