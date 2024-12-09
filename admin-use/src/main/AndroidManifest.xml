@@ -15,8 +15,9 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
         <activity
-            android:name=".for_event.UpdateDeleteAddEvent"
-            android:exported="false" />
+            android:name=".for_event.AddEvent"
+            android:exported="false"
+            android:launchMode="singleTask" />
         <activity
             android:name=".for_account.UpdateDeleteUser"
             android:exported="false"

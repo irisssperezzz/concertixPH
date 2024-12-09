@@ -25,10 +25,11 @@
         app:layout_constraintTop_toBottomOf="@+id/view_top"
         app:queryHint="search events" />
 
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycle_events_viewer"
-        android:layout_width="382dp"
-        android:layout_height="584dp"
+        android:layout_width="378dp"
+        android:layout_height="551dp"
         android:layout_alignParentStart="true"
         android:layout_alignParentTop="true"
         android:layout_alignParentEnd="true"
@@ -38,9 +39,10 @@
         android:paddingEnd="10dp"
         app:layout_constraintBottom_toTopOf="@+id/view_bottom"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.484"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/search_for_events" />
-
+        app:layout_constraintTop_toBottomOf="@+id/search_for_events"
+        app:layout_constraintVertical_bias="0.035" />
 
     <View
         android:id="@+id/view_top"
@@ -80,5 +82,19 @@
         app:layout_constraintHorizontal_bias="0.19"
         app:layout_constraintStart_toStartOf="@+id/view_top"
         app:layout_constraintTop_toTopOf="@+id/view_top" />
+
+    <Button
+        android:id="@+id/add_event"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:alpha="0.7"
+        android:foreground="@drawable/ripple_circ"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.953"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.923" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

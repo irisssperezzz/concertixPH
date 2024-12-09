@@ -11,10 +11,10 @@ public class EventsModel {
     private String eventImg;
 
     private final int eventGenMaxLim = 100;
-    private String eventGenPrice;
+    private double eventGenPrice;
 
     private final int eventVipMaxLim = 50;
-    private String eventVipPrice;
+    private double eventVipPrice;
 
     private int eventGenCount;
 
@@ -90,7 +90,7 @@ public class EventsModel {
         return eventGenMaxLim;
     }
 
-    public String getEventGenPrice() {
+    public double getEventGenPrice() {
         return eventGenPrice;
     }
 
@@ -98,7 +98,7 @@ public class EventsModel {
         return eventVipMaxLim;
     }
 
-    public String getEventVipPrice() {
+    public double getEventVipPrice() {
         return eventVipPrice;
     }
 

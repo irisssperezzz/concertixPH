@@ -50,7 +50,7 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
         // add button action to the preview button
         holder.view_details.setOnClickListener(v -> {
             EventsReference eventsReference = eventsModels.get(holder.getAdapterPosition());
-            Intent intent = new Intent(context, UpdateDeleteAddEvent.class);
+            Intent intent = new Intent(context, AddEvent.class);
             intent.putExtra("events", eventsReference);
             context.startActivity(intent);
         });
