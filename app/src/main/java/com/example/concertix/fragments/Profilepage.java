@@ -28,7 +28,7 @@ public class Profilepage extends Fragment {
 
     // Tag for logging purposes
     private static final String TAG = "Profilepage";
-    private TextView firstName, lastName, emailAddress;
+    private TextView firstName, lastName, emailAddress, password;
     Button logoutButton;
     private FirebaseFirestore db;
     private FirebaseAuth auth;
@@ -41,6 +41,7 @@ public class Profilepage extends Fragment {
         emailAddress = view.findViewById(R.id.profile_emailadd);
         firstName = view.findViewById(R.id.profile_firstname);
         lastName = view.findViewById(R.id.profile_lastname);
+        password = view.findViewById(R.id.profile_password);
         logoutButton = view.findViewById(R.id.signout_btn);
 
         // Initialize Firestore and FirebaseAuth instances
@@ -102,5 +103,6 @@ public class Profilepage extends Fragment {
         emailAddress.setText(user.getEmail() != null ? user.getEmail() : "N/A");
         firstName.setText(user.getFirstName() != null ? user.getFirstName() : "N/A");
         lastName.setText(user.getLastName() != null ? user.getLastName() : "N/A");
+        password.setText(user.getPassword() != null ? user.getPassword() : "N/A");
     }
 }
