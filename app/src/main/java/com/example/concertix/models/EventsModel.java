@@ -20,12 +20,7 @@ public class EventsModel {
 
     private int eventVipCount;
 
-
-
-
-
     public EventsModel() {}
-
 
     public EventsModel(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
         this.eventTitle = eventTitle;
@@ -36,7 +31,6 @@ public class EventsModel {
         this.eventVipCount = 0;
     }
 
-    // **Getters and Setters**
     public String getEventTitle() {
         return eventTitle;
     }
