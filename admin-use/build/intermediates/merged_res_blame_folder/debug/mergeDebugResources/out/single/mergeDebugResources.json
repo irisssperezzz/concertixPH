@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_account_dashboard.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/account_dashboard.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable-nodpi_concertbg.png.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable-nodpi/concertbg.png"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_search_design.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/search_design.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/xml_backup_rules.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_rounded_corners_clicked.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/rounded_corners_clicked.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_rounded_corners_opaque.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/rounded_corners_opaque.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_activity_update_delete_user.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/activity_update_delete_user.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_add_event.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/add_event.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_admin_login.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/admin_login.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_long_rectangular_shape.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/long_rectangular_shape.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_person.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/person.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/font_daysone_regular.ttf.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/font/daysone_regular.ttf"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_resized_person.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/resized_person.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_event_dashboard.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/event_dashboard.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_rounded_corners_not_clicked.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/rounded_corners_not_clicked.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_resized_event.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/resized_event.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_cardview_users.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/cardview_users.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_rounded_corners_edittext.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/rounded_corners_edittext.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/layout_main_dashboard.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/layout/main_dashboard.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_event.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/event.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_statelist_rounded_fx.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/statelist_rounded_fx.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-debug-55:/drawable_boxed_person.xml.flat",
+        "source": "com.example.concertixadmin.admin-use-main-57:/drawable/boxed_person.xml"
+    }
+]
