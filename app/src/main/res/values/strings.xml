@@ -30,10 +30,5 @@
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
 
-    <string-array name="quantity_array">
-        <ticket>1</ticket>
-        <ticket>2</ticket>
-        <ticket>3</ticket>
-        <ticket>4</ticket>
-    </string-array>
+
 </resources>
