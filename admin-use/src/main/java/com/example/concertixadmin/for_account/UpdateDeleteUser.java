@@ -89,6 +89,7 @@ public class UpdateDeleteUser extends AppCompatActivity {
                             Toast.makeText(UpdateDeleteUser.this, "User permanently deleted", Toast.LENGTH_SHORT).show();
                             Intent intent = new Intent(UpdateDeleteUser.this, MainDashboard.class);
                             startActivity(intent);
+                            finish();
                         }else{
                             Toast.makeText(UpdateDeleteUser.this, "Failed to delete user", Toast.LENGTH_SHORT).show();
                         }
@@ -103,6 +104,8 @@ public class UpdateDeleteUser extends AppCompatActivity {
         data.collection("users").document(users.getId()).set(updated_user)
                 .addOnSuccessListener(unused -> {
                     Toast.makeText(UpdateDeleteUser.this, "User updated", Toast.LENGTH_SHORT).show();
+                    Intent intent = new Intent(UpdateDeleteUser.this, MainDashboard.class);
+                    startActivity(intent);
                 }).addOnFailureListener(e -> {
                     Toast.makeText(UpdateDeleteUser.this, "Failed to update credentials", Toast.LENGTH_SHORT).show();
                 });
