@@ -69,6 +69,16 @@
                 android:layout_marginBottom="20dp"/>
 
             <EditText
+                android:id="@+id/edit_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Artist"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
                 android:id="@+id/edit_img"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -79,7 +89,7 @@
                 android:layout_marginBottom="20dp"/>
 
             <EditText
-                android:id="@+id/edit_Date"
+                android:id="@+id/edit_date"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:ems="10"
@@ -89,7 +99,17 @@
                 android:layout_marginBottom="20dp"/>
 
             <EditText
-                android:id="@+id/edit_time"
+                android:id="@+id/edit_reserve_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Reservation Date"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/edit_event_time"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:ems="10"
