@@ -139,7 +139,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="25dp"
                 android:fontFamily="@font/daysone_regular"
-                android:text="Available Tickets"
+                android:text="Tickets"
                 android:textColor="@color/brown"
                 android:textSize="22sp"
                 app:layout_constraintStart_toStartOf="parent"
@@ -150,76 +150,40 @@
                 android:id="@+id/ticket_card"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_margin="0dp"
+                android:layout_margin="16dp"
                 app:cardCornerRadius="8dp"
                 app:cardElevation="4dp"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/tickets_title">
 
-            </androidx.cardview.widget.CardView>
-
-            <!-- Ticket Details -->
-            <androidx.cardview.widget.CardView
-                android:id="@+id/ticket_card2"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_margin="16dp"
-                app:cardCornerRadius="8dp"
-                app:cardElevation="4dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/ticket_card">
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:padding="10dp">
+                    android:padding="16dp">
 
                     <!-- Concert Title -->
                     <TextView
-                        android:id="@+id/tvTitle"
+                        android:id="@+id/tvConcertTitle1"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Tickets will be available on"
+                        android:text="CONCERT NAME"
                         android:textColor="#000000"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
                     <!-- Date and Time -->
                     <TextView
-                        android:id="@+id/tvDate"
+                        android:id="@+id/tvDateAndTime1"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:fontFamily="@font/daysone_regular"
-                        android:text="Date"
-                        android:textColor="@color/red"
-                        android:textSize="15sp" />
+                        android:text="CONCERT DATE TIME"
+                        android:textColor="#555555"
+                        android:textSize="12sp" />
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
-
-            <Button
-                android:id="@+id/reserveBtn"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:layout_marginBottom="30dp"
-                android:background="@color/red"
-                android:fontFamily="@font/actor_regular"
-                android:text="Reserve Tickets"
-                android:textAllCaps="false"
-                android:textColor="@color/white"
-                android:enabled="false"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/ticket_card2" />
-            />
-
         </androidx.constraintlayout.widget.ConstraintLayout>
-
     </ScrollView>
-
-
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,25 +1,27 @@
 package com.example.concertix.models;
 
 public class ReservationsModel {
-    private String ticketEventId;
-    private String ticketEventTitle;
-    private String ticketEventArtist;
-    private String ticketEventDate;
-    private String ticketEventSection;
-    private String ticketUserId;
-    private String ticketPrice;
+    String ticketEventId;
+    String ticketEventTitle;
+    String ticketEventArtist;
+    String ticketEventDate;
+    String ticketEventSection;
+    String ticketUserId;
+    String ticketEventImgUrl;
+    String ticketPrice;
 
     public ReservationsModel(){}
 
     public ReservationsModel(String ticketEventId, String ticketEventTitle, String ticketEventArtist,
-                             String ticketEventDate, String ticketEventSection, String ticketUserId
-            , String ticketPrice) {
+                             String ticketEventDate, String ticketEventSection, String ticketUserId,
+                             String ticketEventImgUrl, String ticketPrice) {
         this.ticketEventId = ticketEventId;
         this.ticketEventTitle = ticketEventTitle;
         this.ticketEventArtist = ticketEventArtist;
         this.ticketEventDate = ticketEventDate;
         this.ticketEventSection = ticketEventSection;
         this.ticketUserId = ticketUserId;
+        this.ticketEventImgUrl = ticketEventImgUrl;
         this.ticketPrice = ticketPrice;
     }
 
@@ -71,6 +73,14 @@ public class ReservationsModel {
         this.ticketUserId = ticketUserId;
     }
 
+    public String getTicketEventImgUrl() {
+        return ticketEventImgUrl;
+    }
+
+    public void setTicketEventImgUrl(String ticketEventImgUrl) {
+        this.ticketEventImgUrl = ticketEventImgUrl;
+    }
+
     public String getTicketPrice() {
         return ticketPrice;
     }
@@ -78,4 +88,6 @@ public class ReservationsModel {
     public void setTicketPrice(String ticketPrice) {
         this.ticketPrice = ticketPrice;
     }
+
+
 }
