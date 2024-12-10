@@ -7,4 +7,121 @@
     android:layout_height="match_parent"
     tools:context=".for_event.UpdateEvent">
 
+    <View
+        android:id="@+id/view_top"
+        android:layout_width="0dp"
+        android:layout_height="59dp"
+        android:background="@drawable/long_rectangular_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.05" />
+
+    <View
+        android:id="@+id/view_bottom"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:alpha="0.5"
+        android:background="@drawable/long_rectangular_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="209dp"
+        android:layout_height="28dp"
+        android:text="Editing Event"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/view_top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.079"
+        app:layout_constraintStart_toStartOf="@+id/view_top"
+        app:layout_constraintTop_toTopOf="@+id/view_top"
+        app:layout_constraintVertical_bias="0.548" />
+
+    <ScrollView
+        android:layout_width="348dp"
+        android:layout_height="571dp"
+        app:layout_constraintBottom_toTopOf="@+id/view_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_top">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <EditText
+                android:id="@+id/update_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Title"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/update_img"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Image url"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/update_Date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Date"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/update_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="text"
+                android:hint="Time"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/update_description"
+                android:layout_width="match_parent"
+                android:layout_height="357dp"
+                android:ems="10"
+                android:gravity="start|top"
+                android:hint="Description"
+                android:inputType="textMultiLine"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/save_update_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/red"
+                android:text="Save Changes"
+                android:layout_marginBottom="20dp"/>
+
+            <View
+                android:id="@+id/view"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                />
+        </LinearLayout>
+    </ScrollView>
+
 </androidx.constraintlayout.widget.ConstraintLayout>
