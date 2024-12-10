@@ -39,13 +39,14 @@ public class EventsAdapter extends RecyclerView.Adapter<EventsAdapter.MyViewHold
     @Override
     public void onBindViewHolder(@NonNull MyViewHolder holder, int position) {
         EventsReference event = eventsModels.get(position);
-        holder.eventTitle.setText(eventsModels.get(position).getEventTitle());
-        holder.eventDate.setText(eventsModels.get(position).getEventDate());
-        holder.eventArtist.setText(eventsModels.get(position).getEventArtist());
 
         Glide.with(holder.eventImage.getContext())
                 .load(event.getEventImg()) // Assuming `getEventImg()` returns a URL.
                 .into(holder.eventImage);
+
+        holder.eventTitle.setText(eventsModels.get(position).getEventTitle());
+        holder.eventDate.setText(eventsModels.get(position).getEventDate());
+        holder.eventArtist.setText(eventsModels.get(position).getEventArtist());
 
         // add button action to the preview button
         holder.view_details.setOnClickListener(v -> {

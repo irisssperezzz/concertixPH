@@ -37,6 +37,7 @@
         app:layout_constraintTop_toTopOf="@+id/view_top" />
 
     <ScrollView
+        android:id="@+id/scroll_add"
         android:layout_width="415dp"
         android:layout_height="0dp"
         android:layout_marginStart="1dp"
@@ -55,16 +56,6 @@
             android:orientation="vertical">
 
             <EditText
-                android:id="@+id/title_add"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_margin="10dp"
-                android:ems="10"
-                android:hint="Title"
-                android:inputType="text"
-                android:textColor="@color/black" />
-
-            <EditText
                 android:id="@+id/artist_add"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -74,6 +65,7 @@
                 android:inputType="text"
                 android:textColor="@color/black" />
 
+
             <EditText
                 android:id="@+id/date_add"
                 android:layout_width="match_parent"
@@ -82,26 +74,6 @@
                 android:ems="10"
                 android:hint="Date"
                 android:inputType="date"
-                android:textColor="@color/black" />
-
-            <EditText
-                android:id="@+id/time_add"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_margin="10dp"
-                android:ems="10"
-                android:hint="Time"
-                android:inputType="time"
-                android:textColor="@color/black" />
-
-            <EditText
-                android:id="@+id/img_add"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_margin="10dp"
-                android:ems="10"
-                android:hint="Image Link"
-                android:inputType="text"
                 android:textColor="@color/black" />
 
             <EditText
@@ -116,13 +88,23 @@
                 android:textColor="@color/black" />
 
             <EditText
-                android:id="@+id/reserve_date_add"
+                android:id="@+id/gen_count_add"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:ems="10"
-                android:hint="Reservation Date"
-                android:inputType="date"
+                android:hint="GEN count"
+                android:inputType="number"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/gen_max_add"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:ems="10"
+                android:hint="GEN limit"
+                android:inputType="number"
                 android:textColor="@color/black" />
 
             <EditText
@@ -136,22 +118,52 @@
                 android:textColor="@color/black" />
 
             <EditText
-                android:id="@+id/gen_price_add"
+                android:id="@+id/img_add"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:ems="10"
-                android:hint="GEN Price"
-                android:inputType="numberDecimal"
+                android:hint="Image Link"
+                android:inputType="text"
                 android:textColor="@color/black" />
 
             <EditText
-                android:id="@+id/gen_max_add"
+                android:id="@+id/reserve_date_add"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:ems="10"
-                android:hint="GEN limit"
+                android:hint="Reservation Date"
+                android:inputType="date"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/time_add"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:ems="10"
+                android:hint="Time"
+                android:inputType="time"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/title_add"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:ems="10"
+                android:hint="Title"
+                android:inputType="text"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/vip_count_add"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="10dp"
+                android:ems="10"
+                android:hint="VIP count"
                 android:inputType="number"
                 android:textColor="@color/black" />
 
@@ -166,23 +178,13 @@
                 android:textColor="@color/black" />
 
             <EditText
-                android:id="@+id/gen_count_add"
+                android:id="@+id/gen_price_add"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:ems="10"
-                android:hint="GEN count"
-                android:inputType="number"
-                android:textColor="@color/black" />
-
-            <EditText
-                android:id="@+id/vip_count_add"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_margin="10dp"
-                android:ems="10"
-                android:hint="VIP count"
-                android:inputType="number"
+                android:hint="GEN Price"
+                android:inputType="numberDecimal"
                 android:textColor="@color/black" />
 
             <Button

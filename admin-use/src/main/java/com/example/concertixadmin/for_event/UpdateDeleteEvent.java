@@ -14,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.concertixadmin.MainDashboard;
 import com.example.concertixadmin.R;
@@ -23,14 +24,15 @@ import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.firebase.firestore.FirebaseFirestore;
 
+import java.util.ArrayList;
+
 public class UpdateDeleteEvent extends AppCompatActivity {
 
-    private Button upEve, delEve;
     private FirebaseFirestore data;
     private EditText edttitle, edtartist, edtdate, edttime, edtimg, edtdesc, edtreserve, edtvip_price, edtgen_price, edtgen_max, edtvip_max, edtgencount, edtvipcount;
     private String eventArtist, eventDate, eventDescription, eventImg, eventReserveDate, eventTime, eventTitle;
-    private double eventGenPrice, eventVipPrice, eventGenCount, eventGenMaxLim, eventVipCount, eventVipMaxLim;
-    ;
+    private double eventGenPrice, eventVipPrice;
+    private int eventGenCount, eventGenMaxLim, eventVipCount, eventVipMaxLim;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -42,8 +44,8 @@ public class UpdateDeleteEvent extends AppCompatActivity {
 
         data = FirebaseFirestore.getInstance();
 
-        upEve = findViewById(R.id.button_event_update);
-        delEve = findViewById(R.id.button_event_delete);
+        Button upEve = findViewById(R.id.button_event_update);
+        Button delEve = findViewById(R.id.button_event_delete);
 
         ScrollView scroll = findViewById(R.id.scrolls);
 
@@ -62,6 +64,7 @@ public class UpdateDeleteEvent extends AppCompatActivity {
         edtvipcount = scroll.findViewById(R.id.vip_count_up);
 
         // IN ACCORDANCE TO THE XLM STRUCTURE
+        assert events != null;
         edtartist.setText(events.getEventArtist());
         edtdate.setText(events.getEventDate());
         edtdesc.setText(events.getEventDescription());
@@ -99,34 +102,34 @@ public class UpdateDeleteEvent extends AppCompatActivity {
                 edtdate.setError("Event date is required");
             } else if (TextUtils.isEmpty(eventDescription)) {
                 edtdesc.setError("Event description is required");
+            } else if (eventGenCount < 0) {
+                edtgencount.setError("Event Gen Count is required");
+            } else if (eventGenMaxLim < 0) {
+                edtgen_max.setError("Event Gen Limit is required");
+            } else if (eventGenPrice == 0.0) {
+                edtgen_max.setError("Event Gen Price is required");
             } else if (TextUtils.isEmpty(eventImg)) {
-                edtimg.setError("Event image is required");
+                edtimg.setError("Image required");
             } else if (TextUtils.isEmpty(eventReserveDate)) {
                 edtreserve.setError("Event reserve date is required");
             } else if (TextUtils.isEmpty(eventTime)) {
                 edttime.setError("Event time is required");
             } else if (TextUtils.isEmpty(eventTitle)) {
                 edttitle.setError("Event title is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventGenCount))) {
-                edtgencount.setError("Event general ticket count is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventGenMaxLim))) {
-                edtgen_max.setError("Event general ticket max limit is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventGenPrice))) {
-                edtgen_price.setError("Event general ticket price is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventVipCount))) {
-                edtvipcount.setError("Event vip ticket count is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventVipMaxLim))) {
-                edtvip_max.setError("Event vip ticket max limit is required");
-            } else if (TextUtils.isEmpty(String.valueOf(eventVipPrice))) {
-                edtvip_price.setError("Event vip ticket price is required");
+            } else if (eventVipCount < 0) {
+                edtvipcount.setError("Event Vip Count is required");
+            } else if (eventGenMaxLim < 0) {
+                edtvip_max.setError("Event Vip Limit is required");
+            } else if (eventVipPrice == 0.0) {
+                edtvip_price.setError("Event Vip Price is required");
             } else {
                 updateEvent(events, eventArtist, eventDate, eventDescription, eventGenCount, eventGenMaxLim, eventGenPrice, eventImg, eventReserveDate, eventTime, eventTitle, eventVipCount, eventVipMaxLim, eventVipPrice);
             }
         });
 
-        delEve.setOnClickListener(view -> {
+        delEve.setOnClickListener(view ->
+        {
             deleteEvent(events);
-
         });
     }
 
@@ -144,7 +147,7 @@ public class UpdateDeleteEvent extends AppCompatActivity {
                 });
     }
 
-    private void updateEvent(EventsReference events, String eventArtist, String eventDate, String eventDescription, double eventGenCount, double eventGenMaxLim, double eventGenPrice, String eventImg, String eventReserveDate, String eventTime, String eventTitle, double eventVipCount, double eventVipMaxLim, double eventVipPrice) {
+    private void updateEvent(EventsReference events, String eventArtist, String eventDate, String eventDescription, int eventGenCount, int eventGenMaxLim, double eventGenPrice, String eventImg, String eventReserveDate, String eventTime, String eventTitle, int eventVipCount, int eventVipMaxLim, double eventVipPrice) {
         EventsReference updated_event = new EventsReference(eventArtist, eventDate, eventDescription, eventGenCount, eventGenMaxLim, eventGenPrice, eventImg, eventReserveDate, eventTime, eventTitle, eventVipCount, eventVipMaxLim, eventVipPrice);
 
         data.collection("events").document(events.getId()).set(updated_event)
