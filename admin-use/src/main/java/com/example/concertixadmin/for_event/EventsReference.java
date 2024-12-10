@@ -1,6 +1,8 @@
 package com.example.concertixadmin.for_event;
 
-public class EventsReference {
+import java.io.Serializable;
+
+public class EventsReference implements Serializable {
 
     private String eventTitle;
     private String eventDate;

@@ -1,6 +1,10 @@
 package com.example.concertixadmin.for_event;
 
+import static androidx.core.content.ContextCompat.startActivity;
+
 import android.content.Context;
+import android.content.Intent;
+import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -9,10 +13,14 @@ import android.widget.ImageView;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.FragmentTransaction;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.example.concertixadmin.R;
+import com.example.concertixadmin.for_account.UpdateDeleteUser;
+import com.example.concertixadmin.for_account.UserReference;
 
 import java.security.AccessControlContext;
 import java.util.ArrayList;
@@ -47,20 +55,13 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
                 .into(holder.eventImage);
 
         holder.viewDetailsButton.setOnClickListener(v -> {
-            /*String eventTitle = event.getEventTitle();
+            String eventTitle = event.getEventTitle();
 
-            Detailspage detailspageFragment = new Detailspage();
-            FragmentTransaction transaction = ((AppCompatActivity) context).getSupportFragmentManager().beginTransaction();
-            transaction.replace(R.id.container, detailspageFragment);  // Replace with your container ID
-            transaction.addToBackStack(null);  // Add fragment to back stack for navigation
+            EventsReference eventReference = eventsModels.get(holder.getAdapterPosition());
+            Intent intent = new Intent(context, UpdateEvent.class);
+            intent.putExtra("users", eventReference);
+            context.startActivity(intent);
 
-
-            Bundle bundle = new Bundle();
-            bundle.putString("eventTitle", eventTitle);
-            detailspageFragment.setArguments(bundle);
-
-            transaction.commit();
-            */
         });
     }
 
@@ -87,7 +88,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
             eventTitle = itemView.findViewById(R.id.event_title);
             eventDate = itemView.findViewById(R.id.event_date);
             eventArtist = itemView.findViewById(R.id.event_artist);
-            viewDetailsButton = itemView.findViewById(R.id.view_details_button);
+            viewDetailsButton = itemView.findViewById(R.id.update_button);
         }
     }
 }

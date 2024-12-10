@@ -15,6 +15,9 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
         <activity
+            android:name=".for_event.UpdateEvent"
+            android:exported="false" />
+        <activity
             android:name=".for_event.AddEvent"
             android:exported="false" />
         <activity
