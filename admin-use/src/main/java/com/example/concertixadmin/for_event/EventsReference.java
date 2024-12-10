@@ -1,8 +1,13 @@
 package com.example.concertixadmin.for_event;
 
+import com.google.firebase.firestore.Exclude;
+
 import java.io.Serializable;
 
 public class EventsReference implements Serializable {
+
+    @Exclude
+    private String id;
 
     private String eventTitle;
     private String eventDate;
@@ -124,5 +129,16 @@ public class EventsReference implements Serializable {
         eventVipCount++;
     }
 
+    @Exclude
+    public String getId() {
+        return id;
+    }
 
+    @Exclude
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public void remove(int adapterPosition) {
+    }
 }

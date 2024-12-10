@@ -1,37 +1,33 @@
 package com.example.concertixadmin.for_event;
 
-import static androidx.core.content.ContextCompat.startActivity;
-
 import android.content.Context;
 import android.content.Intent;
-import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.fragment.app.FragmentTransaction;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.example.concertixadmin.R;
-import com.example.concertixadmin.for_account.UpdateDeleteUser;
-import com.example.concertixadmin.for_account.UserReference;
+import com.google.firebase.firestore.FirebaseFirestore;
 
-import java.security.AccessControlContext;
 import java.util.ArrayList;
 
 public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder> {
     Context context;
     ArrayList<EventsReference> eventsModels;
+    private FirebaseFirestore db;
 
     public EventAdapter(Context context, ArrayList<EventsReference> eventsModels) {
         this.context = context;
         this.eventsModels = eventsModels;
+        this.db = FirebaseFirestore.getInstance();
     }
 
     @NonNull
@@ -54,15 +50,37 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
                 .load(event.getEventImg())
                 .into(holder.eventImage);
 
-        holder.viewDetailsButton.setOnClickListener(v -> {
-            String eventTitle = event.getEventTitle();
-
+        // update activity
+        holder.update_button.setOnClickListener(v -> {
             EventsReference eventReference = eventsModels.get(holder.getAdapterPosition());
             Intent intent = new Intent(context, UpdateEvent.class);
-            intent.putExtra("users", eventReference);
+            intent.putExtra("events", eventReference);
             context.startActivity(intent);
 
         });
+
+        // delete activity
+        holder.delete_button.setOnClickListener(v -> {
+
+            EventsReference eventsReference = eventsModels.get(holder.getAdapterPosition());
+            deleteEvent(eventsReference, holder.getAdapterPosition());
+
+        });
+    }
+
+    private void deleteEvent(EventsReference eventsModels, int adapterPosition) {
+        db.collection("events").document(eventsModels.getId()).delete()
+
+                .addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        Toast.makeText(context, "Event deleted successfully", Toast.LENGTH_SHORT).show();
+                        eventsModels.remove(adapterPosition);
+                        notifyItemRemoved(adapterPosition);
+
+                    }else{
+                        Toast.makeText(context, "Error deleting event", Toast.LENGTH_SHORT).show();
+                    }
+                });
     }
 
     @Override
@@ -70,16 +88,12 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
         return eventsModels.size();
     }
 
-    public void setFilteredSearch(ArrayList<EventsReference> eventsModels) {
-        this.eventsModels = eventsModels;
-        notifyDataSetChanged();
-    }
-
     public static class MyViewHolder extends RecyclerView.ViewHolder {
 
         ImageView eventImage;
         TextView eventTitle, eventDate, eventArtist;
-        Button viewDetailsButton;
+        Button update_button;
+        Button delete_button;
 
         public MyViewHolder(@NonNull View itemView) {
             super(itemView);
@@ -88,7 +102,8 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
             eventTitle = itemView.findViewById(R.id.event_title);
             eventDate = itemView.findViewById(R.id.event_date);
             eventArtist = itemView.findViewById(R.id.event_artist);
-            viewDetailsButton = itemView.findViewById(R.id.update_button);
+            update_button = itemView.findViewById(R.id.update_button);
+            delete_button = itemView.findViewById(R.id.delete_button);
         }
     }
 }
