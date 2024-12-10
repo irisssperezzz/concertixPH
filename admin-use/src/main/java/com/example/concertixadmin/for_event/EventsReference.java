@@ -12,21 +12,22 @@ public class EventsReference implements Serializable {
     }
 
     // reference for ID from the FireStore collection for updating input fields
+
     public void setId(String id) {
         this.id = id;
     }
 
     @Exclude
     private String id;
+
     // everything
     String eventArtist, eventDate, eventDescription, eventImg, eventReserveDate, eventTime, eventTitle;
-    int eventGenCount, eventGenMaxLim, eventVipCount, eventVipMaxLim;
-    double eventGenPrice, eventVipPrice;
+    double eventGenPrice, eventVipPrice, eventGenCount, eventGenMaxLim, eventVipCount, eventVipMaxLim;;
 
     public EventsReference() {
     }
 
-    public EventsReference(String eventArtist, String eventDate, String eventDescription, int eventGenCount, int eventGenMaxLim, double eventGenPrice, String eventImg, String eventReserveDate, String eventTime, String eventTitle, int eventVipCount, int eventVipMaxLim, double eventVipPrice) {
+    public EventsReference(String eventArtist, String eventDate, String eventDescription, double eventGenCount, double eventGenMaxLim, double eventGenPrice, String eventImg, String eventReserveDate, String eventTime, String eventTitle, double eventVipCount, double eventVipMaxLim, double eventVipPrice) {
         this.eventArtist = eventArtist;
         this.eventDate = eventDate;
         this.eventDescription = eventDescription;
@@ -98,38 +99,6 @@ public class EventsReference implements Serializable {
         this.eventTitle = eventTitle;
     }
 
-    public int getEventGenCount() {
-        return eventGenCount;
-    }
-
-    public void setEventGenCount(int eventGenCount) {
-        this.eventGenCount = eventGenCount;
-    }
-
-    public int getEventGenMaxLim() {
-        return eventGenMaxLim;
-    }
-
-    public void setEventGenMaxLim(int eventGenMaxLim) {
-        this.eventGenMaxLim = eventGenMaxLim;
-    }
-
-    public int getEventVipCount() {
-        return eventVipCount;
-    }
-
-    public void setEventVipCount(int eventVipCount) {
-        this.eventVipCount = eventVipCount;
-    }
-
-    public int getEventVipMaxLim() {
-        return eventVipMaxLim;
-    }
-
-    public void setEventVipMaxLim(int eventVipMaxLim) {
-        this.eventVipMaxLim = eventVipMaxLim;
-    }
-
     public double getEventGenPrice() {
         return eventGenPrice;
     }
@@ -144,5 +113,37 @@ public class EventsReference implements Serializable {
 
     public void setEventVipPrice(double eventVipPrice) {
         this.eventVipPrice = eventVipPrice;
+    }
+
+    public double getEventGenCount() {
+        return eventGenCount;
+    }
+
+    public void setEventGenCount(double eventGenCount) {
+        this.eventGenCount = eventGenCount;
+    }
+
+    public double getEventGenMaxLim() {
+        return eventGenMaxLim;
+    }
+
+    public void setEventGenMaxLim(double eventGenMaxLim) {
+        this.eventGenMaxLim = eventGenMaxLim;
+    }
+
+    public double getEventVipCount() {
+        return eventVipCount;
+    }
+
+    public void setEventVipCount(double eventVipCount) {
+        this.eventVipCount = eventVipCount;
+    }
+
+    public double getEventVipMaxLim() {
+        return eventVipMaxLim;
+    }
+
+    public void setEventVipMaxLim(double eventVipMaxLim) {
+        this.eventVipMaxLim = eventVipMaxLim;
     }
 }

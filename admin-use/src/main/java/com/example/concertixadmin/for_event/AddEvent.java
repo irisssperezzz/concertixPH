@@ -21,7 +21,6 @@ public class AddEvent extends AppCompatActivity {
     private FirebaseFirestore data;
     private EditText edttitle, edtartist, edtdate, edttime, edtimg, edtdesc, edtreserve, edtvip_price, edtgen_price, edtgen_max, edtvip_max, edtgencount, edtvipcount;
     private String eventArtist, eventDate, eventDescription, eventImg, eventReserveDate, eventTime, eventTitle;
-
     private int eventGenCount, eventGenMaxLim, eventVipCount, eventVipMaxLim;
     private double eventGenPrice, eventVipPrice;
 
@@ -110,14 +109,11 @@ public class AddEvent extends AppCompatActivity {
         EventsReference eveRef = new EventsReference(eventArtist, eventDate, eventDescription, eventGenCount, eventGenMaxLim, eventGenPrice, eventImg, eventReserveDate, eventTime, eventTitle, eventVipCount, eventVipMaxLim, eventVipPrice);
 
         dbEvents.add(eveRef).addOnSuccessListener(documentReference -> {
-
                     Toast.makeText(AddEvent.this, "Event added", Toast.LENGTH_SHORT).show();
                     Intent intent = new Intent(AddEvent.this, MainDashboard.class);
                     startActivity(intent);
                     finish();
-                })
-                .addOnFailureListener(e -> Toast.makeText(AddEvent.this, "Failed to add an event", Toast.LENGTH_SHORT).show());
-
+                }).
+                addOnFailureListener(e -> Toast.makeText(AddEvent.this, "Failed to add an event", Toast.LENGTH_SHORT).show());
     }
-
 }
