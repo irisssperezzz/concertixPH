@@ -47,7 +47,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="20dp"
                 android:fontFamily="@font/daysone_regular"
-                android:text="Stray Kids World Tour <dominATE BULACAN>"
+                android:text="Stray Kids World Tour dominATE BULACAN"
                 android:textColor="@color/brown"
                 android:textSize="30sp"
                 app:layout_constraintStart_toStartOf="parent"
