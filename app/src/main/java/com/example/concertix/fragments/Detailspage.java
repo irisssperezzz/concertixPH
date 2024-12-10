@@ -1,66 +1,91 @@
 package com.example.concertix.fragments;
 
 import android.os.Bundle;
-
-import androidx.fragment.app.Fragment;
-
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
 
+import androidx.fragment.app.Fragment;
+
+import com.bumptech.glide.Glide;
 import com.example.concertix.R;
+import com.google.firebase.firestore.FirebaseFirestore;
+import com.google.firebase.firestore.QueryDocumentSnapshot;
+import com.google.firebase.firestore.QuerySnapshot;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link Detailspage#newInstance} factory method to
- * create an instance of this fragment.
- */
 public class Detailspage extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
+    private static final String TAG = "Detailspage";
+    private TextView eventTitle, eventDate, eventTime, eventPlace, aboutArtist, descArtist, titleArtist;
+    private ImageView eventImage;
+    private FirebaseFirestore db;
 
-    // TODO: Rename and change types of parameters
-    private String mParam1;
-    private String mParam2;
-
-    public Detailspage() {
-        // Required empty public constructor
-    }
-
-    /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment Detailspage.
-     */
-    // TODO: Rename and change types and number of parameters
-    public static Detailspage newInstance(String param1, String param2) {
-        Detailspage fragment = new Detailspage();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
-    }
+    private String eventTitleFromIntent;
 
     @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_detailspage, container, false);
+
+        // Initialize views
+        eventTitle = view.findViewById(R.id.event_title);
+        eventImage = view.findViewById(R.id.event_image);
+        eventDate = view.findViewById(R.id.event_date);
+        eventTime = view.findViewById(R.id.event_time);
+        eventPlace = view.findViewById(R.id.event_place);
+        aboutArtist = view.findViewById(R.id.about_artist);
+        descArtist = view.findViewById(R.id.desc_artist);
+        titleArtist = view.findViewById(R.id.about_artist);
+
+        // Initialize Firestore
+        db = FirebaseFirestore.getInstance();
+
+        // Retrieve eventTitle from Intent
         if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
+            eventTitleFromIntent = getArguments().getString("eventTitle");
         }
+
+        // Fetch event data based on eventTitle
+        getEventDetails();
+
+        return view;
     }
 
-    @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_detailspage, container, false);
+    private void getEventDetails() {
+        // Query Firestore to get the event details by eventTitle
+        db.collection("events")
+                .whereEqualTo("eventTitle", eventTitleFromIntent)  // Use the eventTitle or other unique identifier
+                .get()
+                .addOnCompleteListener(task -> {
+                    if (task.isSuccessful() && task.getResult() != null) {
+                        QuerySnapshot querySnapshot = task.getResult();
+                        if (!querySnapshot.isEmpty()) {
+                            // Assuming there is only one document with the same eventTitle
+                            QueryDocumentSnapshot document = (QueryDocumentSnapshot) querySnapshot.getDocuments().get(0);
+                            updateUI(document);
+                        } else {
+                            Log.d(TAG, "No event found with the title: " + eventTitleFromIntent);
+                        }
+                    } else {
+                        Log.d(TAG, "Error fetching event details: ", task.getException());
+                    }
+                });
+    }
+
+    private void updateUI(QueryDocumentSnapshot document) {
+        eventTitle.setText(document.getString("eventTitle"));
+        eventDate.setText("Date: " + document.getString("eventDate"));
+        eventTime.setText("Time: " + document.getString("eventTime"));
+        eventPlace.setText("Venue: " + document.getString("eventPlace"));
+        aboutArtist.setText(document.getString("aboutArtist"));
+        descArtist.setText(document.getString("eventDescription"));
+        aboutArtist.setText("About " + document.getString("eventArtist"));
+
+        String imageUrl = document.getString("eventImg");
+        if (imageUrl != null) {
+            Glide.with(this).load(imageUrl).into(eventImage);
+        }
     }
 }

@@ -10,27 +10,32 @@ public class EventsModel {
     private String eventTime;
     private String eventImg;
 
-    private final int eventGenMaxLim = 100;
-    private double eventGenPrice;
+    private final int eventGenMaxLim = 100;  // Maximum limit for general tickets
+    private double eventGenPrice;  // General price as double (Firestore stores this as a number)
 
-    private final int eventVipMaxLim = 50;
-    private double eventVipPrice;
+    private final int eventVipMaxLim = 50;  // Maximum limit for VIP tickets
+    private double eventVipPrice;  // VIP price as double (Firestore stores this as a number)
 
-    private int eventGenCount;
+    private int eventGenCount;  // Number of general tickets sold (Firestore stores this as a number)
+    private int eventVipCount;  // Number of VIP tickets sold (Firestore stores this as a number)
 
-    private int eventVipCount;
-
+    // Default constructor
     public EventsModel() {}
 
-    public EventsModel(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
+    // Constructor with parameters to initialize all fields
+    public EventsModel(String eventTitle, String eventDate, String eventArtist, String eventImg,
+                       int eventGenCount, int eventVipCount, double eventGenPrice, double eventVipPrice) {
         this.eventTitle = eventTitle;
         this.eventDate = eventDate;
         this.eventArtist = eventArtist;
         this.eventImg = eventImg;
-        this.eventGenCount = 0;
-        this.eventVipCount = 0;
+        this.eventGenCount = eventGenCount;
+        this.eventVipCount = eventVipCount;
+        this.eventGenPrice = eventGenPrice;
+        this.eventVipPrice = eventVipPrice;
     }
 
+    // Getters and setters
     public String getEventTitle() {
         return eventTitle;
     }
@@ -46,6 +51,7 @@ public class EventsModel {
     public void setEventDate(String eventDate) {
         this.eventDate = eventDate;
     }
+
     public String getEventArtist() {
         return eventArtist;
     }
@@ -94,6 +100,10 @@ public class EventsModel {
         return eventGenPrice;
     }
 
+    public void setEventGenPrice(double eventGenPrice) {
+        this.eventGenPrice = eventGenPrice;
+    }
+
     public int getEventVipMaxLim() {
         return eventVipMaxLim;
     }
@@ -102,25 +112,41 @@ public class EventsModel {
         return eventVipPrice;
     }
 
-    public boolean checkGenMaxLimit(){
-        if(eventGenCount > eventGenMaxLim){
-            return false;
-        }
-        return true;
-    }
-    public boolean checkVipMaxLimit(){
-        if(eventVipCount > eventVipMaxLim){
-            return false;
-        }
-        return true;
+    public void setEventVipPrice(double eventVipPrice) {
+        this.eventVipPrice = eventVipPrice;
     }
 
-    public void addCountGen(){
+    // Methods to check limits
+    public boolean checkGenMaxLimit() {
+        return eventGenCount <= eventGenMaxLim;
+    }
+
+    public boolean checkVipMaxLimit() {
+        return eventVipCount <= eventVipMaxLim;
+    }
+
+    // Methods to increment counts
+    public void addCountGen() {
         eventGenCount++;
     }
-    public void addCountVip(){
+
+    public void addCountVip() {
         eventVipCount++;
     }
 
+    public int getEventGenCount() {
+        return eventGenCount;
+    }
 
+    public void setEventGenCount(int eventGenCount) {
+        this.eventGenCount = eventGenCount;
+    }
+
+    public int getEventVipCount() {
+        return eventVipCount;
+    }
+
+    public void setEventVipCount(int eventVipCount) {
+        this.eventVipCount = eventVipCount;
+    }
 }
