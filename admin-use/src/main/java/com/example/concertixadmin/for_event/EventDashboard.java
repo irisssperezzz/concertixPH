@@ -57,7 +57,7 @@ public class EventDashboard extends AppCompatActivity {
      * Fetches the list of events from Firestore and updates the RecyclerView.
      */
     private void fetchEventsFromFirestore() {
-        db.collection("events")
+        db.collection("eventstest")
                 .get()
                 .addOnCompleteListener(new OnCompleteListener<QuerySnapshot>() {
                     @Override

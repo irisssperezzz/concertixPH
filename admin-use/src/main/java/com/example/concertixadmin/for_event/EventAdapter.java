@@ -14,6 +14,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
+import com.example.concertixadmin.MainDashboard;
 import com.example.concertixadmin.R;
 import com.google.firebase.firestore.FirebaseFirestore;
 
@@ -22,12 +23,11 @@ import java.util.ArrayList;
 public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder> {
     Context context;
     ArrayList<EventsReference> eventsModels;
-    private FirebaseFirestore db;
+    private FirebaseFirestore db = FirebaseFirestore.getInstance();
 
     public EventAdapter(Context context, ArrayList<EventsReference> eventsModels) {
         this.context = context;
         this.eventsModels = eventsModels;
-        this.db = FirebaseFirestore.getInstance();
     }
 
     @NonNull
@@ -61,22 +61,20 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
 
         // delete activity
         holder.delete_button.setOnClickListener(v -> {
-
-            EventsReference eventsReference = eventsModels.get(holder.getAdapterPosition());
-            deleteEvent(eventsReference, holder.getAdapterPosition());
-
+            EventsReference eve = eventsModels.get(position);
+            deleteEvent(eve);
         });
     }
 
-    private void deleteEvent(EventsReference eventsModels, int adapterPosition) {
-        db.collection("events").document(eventsModels.getId()).delete()
+    private void deleteEvent(EventsReference event) {
+
+        db.collection("eventstest").document(event.getId()).delete()
 
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         Toast.makeText(context, "Event deleted successfully", Toast.LENGTH_SHORT).show();
-                        eventsModels.remove(adapterPosition);
-                        notifyItemRemoved(adapterPosition);
-
+                        Intent intent = new Intent(context, MainDashboard.class);
+                        context.startActivity(intent);
                     }else{
                         Toast.makeText(context, "Error deleting event", Toast.LENGTH_SHORT).show();
                     }
