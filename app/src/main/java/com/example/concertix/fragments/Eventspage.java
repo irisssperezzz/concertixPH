@@ -36,11 +36,14 @@ public class Eventspage extends Fragment {
 
     // Firestore instance for database operations
     private FirebaseFirestore db;
+    private Button viewDetails;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         // Inflate the layout for this fragment
         View view = inflater.inflate(R.layout.fragment_eventspage, container, false);
+
+        viewDetails = view.findViewById(R.id.view_details_button);
 
         // Initialize Firestore instance
         db = FirebaseFirestore.getInstance();
@@ -55,8 +58,6 @@ public class Eventspage extends Fragment {
         // Initialize the adapter and attach it to the RecyclerView
         eventsAdapter = new EventsAdapter(getContext(), eventsModels);
         recyclerView.setAdapter(eventsAdapter);
-
-
 
         return view;
     }

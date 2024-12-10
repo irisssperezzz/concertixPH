@@ -48,8 +48,9 @@ dependencies {
     implementation ("com.google.firebase:firebase-auth:22.1.1")
     implementation ("com.google.firebase:firebase-firestore:25.1.1")
 
+    // Import the BoM for the Firebase platform
     implementation ("com.google.firebase:firebase-bom:33.7.0")
-
+    //Glide for url images
     implementation ("com.github.bumptech.glide:glide:4.16.0")
     implementation(libs.firebase.firestore)
     implementation(libs.navigation.ui)

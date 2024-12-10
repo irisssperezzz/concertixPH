@@ -19,7 +19,7 @@ import com.google.firebase.firestore.QuerySnapshot;
 public class Detailspage extends Fragment {
 
     private static final String TAG = "Detailspage";
-    private TextView eventTitle, eventDate, eventTime, eventPlace, aboutArtist, descArtist, titleArtist;
+    private TextView eventTitle, eventDate, eventTime, aboutArtist, descArtist;
     private ImageView eventImage;
     private FirebaseFirestore db;
 
@@ -34,10 +34,8 @@ public class Detailspage extends Fragment {
         eventImage = view.findViewById(R.id.event_image);
         eventDate = view.findViewById(R.id.event_date);
         eventTime = view.findViewById(R.id.event_time);
-        eventPlace = view.findViewById(R.id.event_place);
         aboutArtist = view.findViewById(R.id.about_artist);
         descArtist = view.findViewById(R.id.desc_artist);
-        titleArtist = view.findViewById(R.id.about_artist);
 
         // Initialize Firestore
         db = FirebaseFirestore.getInstance();
@@ -47,7 +45,6 @@ public class Detailspage extends Fragment {
             eventTitleFromIntent = getArguments().getString("eventTitle");
         }
 
-        // Fetch event data based on eventTitle
         getEventDetails();
 
         return view;
@@ -78,7 +75,6 @@ public class Detailspage extends Fragment {
         eventTitle.setText(document.getString("eventTitle"));
         eventDate.setText("Date: " + document.getString("eventDate"));
         eventTime.setText("Time: " + document.getString("eventTime"));
-        eventPlace.setText("Venue: " + document.getString("eventPlace"));
         aboutArtist.setText(document.getString("aboutArtist"));
         descArtist.setText(document.getString("eventDescription"));
         aboutArtist.setText("About " + document.getString("eventArtist"));
