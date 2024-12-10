@@ -19,7 +19,7 @@ import com.google.firebase.firestore.QuerySnapshot;
 public class Detailspage extends Fragment {
 
     private static final String TAG = "Detailspage";
-    private TextView eventTitle, eventDate, eventTime, eventPlace, aboutArtist, descArtist, titleArtist;
+    private TextView eventTitle, eventDate, eventTime, eventPlace, aboutArtist, descArtist;
     private ImageView eventImage;
     private FirebaseFirestore db;
 
@@ -37,7 +37,6 @@ public class Detailspage extends Fragment {
         eventPlace = view.findViewById(R.id.event_place);
         aboutArtist = view.findViewById(R.id.about_artist);
         descArtist = view.findViewById(R.id.desc_artist);
-        titleArtist = view.findViewById(R.id.about_artist);
 
         // Initialize Firestore
         db = FirebaseFirestore.getInstance();
