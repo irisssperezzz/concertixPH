@@ -5,6 +5,7 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
@@ -35,11 +36,14 @@ public class Eventspage extends Fragment {
 
     // Firestore instance for database operations
     private FirebaseFirestore db;
+    private Button viewDetails;
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         // Inflate the layout for this fragment
         View view = inflater.inflate(R.layout.fragment_eventspage, container, false);
+
+        viewDetails = view.findViewById(R.id.view_details_button);
 
         // Initialize Firestore instance
         db = FirebaseFirestore.getInstance();
