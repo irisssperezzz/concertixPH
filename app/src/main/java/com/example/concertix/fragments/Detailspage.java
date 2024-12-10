@@ -45,7 +45,6 @@ public class Detailspage extends Fragment {
             eventTitleFromIntent = getArguments().getString("eventTitle");
         }
 
-        // Fetch event data based on eventTitle
         getEventDetails();
 
         return view;
