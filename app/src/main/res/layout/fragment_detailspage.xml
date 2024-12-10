@@ -47,12 +47,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="20dp"
                 android:fontFamily="@font/daysone_regular"
-                android:text="Stray Kids World Tour dominATE BULACAN"
-                android:textAlignment="center"
+                android:text="Stray Kids World Tour <dominATE BULACAN>"
                 android:textColor="@color/brown"
                 android:textSize="30sp"
-                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
 
             <!-- Event Image -->
@@ -102,7 +101,7 @@
                 android:fontFamily="@font/daysone_regular"
                 android:text="Bulacan | Philippine Arena"
                 android:textColor="@color/brown"
-                android:textSize="15sp"
+                android:textSize="13sp"
                 app:layout_constraintStart_toStartOf="@id/event_time"
                 app:layout_constraintTop_toBottomOf="@id/event_time" />
 
@@ -128,7 +127,7 @@
                 android:fontFamily="@font/actor_regular"
                 android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit..."
                 android:textColor="@color/brown"
-                android:textSize="15sp"
+                android:textSize="13sp"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/about_artist" />
