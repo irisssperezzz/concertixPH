@@ -58,7 +58,7 @@ public class EventDashboard extends AppCompatActivity {
      */
     private void fetchEventsFromFirestore() {
 
-        db.collection("event").get()
+        db.collection("events").get()
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         for (QueryDocumentSnapshot document : task.getResult()) {

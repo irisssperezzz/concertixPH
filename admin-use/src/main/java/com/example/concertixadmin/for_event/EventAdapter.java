@@ -68,7 +68,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
 
     private void deleteEvent(EventsReference event) {
 
-        db.collection("event").document(event.getId()).delete()
+        db.collection("events").document(event.getId()).delete()
 
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
