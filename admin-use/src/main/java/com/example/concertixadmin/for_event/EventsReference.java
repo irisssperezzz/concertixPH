@@ -27,7 +27,31 @@ public class EventsReference implements Serializable {
 
     private int eventVipCount;
 
+
+
     public EventsReference() {}
+
+    // Constructor for adding an event (without eventGenCount and eventVipCount)
+    public EventsReference(String title, String artist, String img, String eventDate, String reserveDate, String time, String description) {
+        this.eventTitle = title;
+        this.eventArtist = artist;
+        this.eventImg = img;
+        this.eventDate = eventDate;
+        this.eventReserveDate = reserveDate;
+        this.eventTime = time;
+        this.eventDescription = description;
+    }
+
+    public EventsReference(String id,String title, String artist, String img, String eventDate, String reserveDate, String time, String description) {
+        this.id = id;
+        this.eventTitle = title;
+        this.eventArtist = artist;
+        this.eventImg = img;
+        this.eventDate = eventDate;
+        this.eventReserveDate = reserveDate;
+        this.eventTime = time;
+        this.eventDescription = description;
+    }
 
     public EventsReference(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
         this.eventTitle = eventTitle;
@@ -38,15 +62,7 @@ public class EventsReference implements Serializable {
         this.eventVipCount = 0;
     }
 
-    public EventsReference(String title, String artist, String img, String date, String reserveDate, String time, String description) {
-        this.eventTitle = title;
-        this.eventArtist = artist;
-        this.eventImg = img;
-        this.eventDate = date;
-        this.eventReserveDate = reserveDate;
-        this.eventTime = time;
-        this.eventDescription = description;
-    }
+
 
     public String getEventTitle() {
         return eventTitle;
