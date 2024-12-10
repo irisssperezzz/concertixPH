@@ -68,11 +68,13 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
 
     private void deleteEvent(EventsReference event) {
 
-        db.collection("eventstest").document(event.getId()).delete()
+        db.collection("event").document(event.getId()).delete()
 
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         Toast.makeText(context, "Event deleted successfully", Toast.LENGTH_SHORT).show();
+                        eventsModels.remove(event);
+                        notifyDataSetChanged();
                         Intent intent = new Intent(context, MainDashboard.class);
                         context.startActivity(intent);
                     }else{

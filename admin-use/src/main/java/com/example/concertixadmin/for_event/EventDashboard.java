@@ -57,31 +57,16 @@ public class EventDashboard extends AppCompatActivity {
      * Fetches the list of events from Firestore and updates the RecyclerView.
      */
     private void fetchEventsFromFirestore() {
-        db.collection("eventstest")
-                .get()
-                .addOnCompleteListener(new OnCompleteListener<QuerySnapshot>() {
-                    @Override
-                    public void onComplete(@NonNull Task<QuerySnapshot> task) {
-                        if (task.isSuccessful()) {
 
-                            // clear list
-                            event_ref.clear();
-
-                            // Iterate through each document in the query result
-                            for (QueryDocumentSnapshot document : task.getResult()) {
-                                // Convert document data to an EventsModel object
-                                EventsReference event = document.toObject(EventsReference.class);
-
-                                // Add the event to the list
-                                event_ref.add(event);
-                            }
-
-                            // Notify the adapter that data has changed
-                            eventsAdapter.notifyDataSetChanged();
-                        } else {
-                            // Log an error message if the query fails
-                            Log.w(TAG, "Error getting documents.", task.getException());
+        db.collection("event").get()
+                .addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        for (QueryDocumentSnapshot document : task.getResult()) {
+                            EventsReference event = document.toObject(EventsReference.class);
+                            event.setId(document.getId());
+                            event_ref.add(event);
                         }
+                        eventsAdapter.notifyDataSetChanged();
                     }
                 });
     }
