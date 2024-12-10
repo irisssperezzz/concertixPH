@@ -29,13 +29,29 @@ public class EventsReference implements Serializable {
 
     public EventsReference() {}
 
-    public EventsReference(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
+    public EventsReference(String eventTitle, String eventDate, String eventArtist, String eventImg,String eventTime, String eventDescription, int eventGenCount, int eventVipCount) {
         this.eventTitle = eventTitle;
         this.eventDate = eventDate;
         this.eventArtist = eventArtist;
         this.eventImg = eventImg;
+        this.eventTime = eventTime;
+        this.eventDescription = eventDescription;
+
         this.eventGenCount = 0;
         this.eventVipCount = 0;
+    }
+
+    public EventsReference(String eventTitle, String eventImg, String eventDate, String eventTime, String eventArtist, String eventDescription){
+        this.eventTitle = eventTitle;
+        this.eventImg = eventImg;
+        this.eventDate = eventDate;
+        this.eventTime = eventTime;
+        this.eventArtist = eventArtist;
+        this.eventDescription = eventDescription;
+
+
+
+
     }
 
     public String getEventTitle() {
