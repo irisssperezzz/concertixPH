@@ -11,20 +11,6 @@
     android:foregroundTint="#FFFFFF"
     tools:context=".for_event.EventDashboard">
 
-    <androidx.appcompat.widget.SearchView
-        android:id="@+id/search_for_events"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:layout_margin="20dp"
-        android:layout_marginTop="10dp"
-        android:background="@drawable/search_design"
-        app:iconifiedByDefault="false"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.4"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/view_top"
-        app:queryHint="search events" />
-
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycle_events_viewer"
@@ -33,7 +19,6 @@
         android:layout_alignParentStart="true"
         android:layout_alignParentTop="true"
         android:layout_alignParentEnd="true"
-        android:layout_marginTop="24dp"
         android:layout_marginBottom="12dp"
         android:paddingStart="10dp"
         android:paddingEnd="10dp"
@@ -41,8 +26,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.484"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/search_for_events"
-        app:layout_constraintVertical_bias="0.035" />
+        app:layout_constraintTop_toBottomOf="@+id/view_top" />
 
     <View
         android:id="@+id/view_top"

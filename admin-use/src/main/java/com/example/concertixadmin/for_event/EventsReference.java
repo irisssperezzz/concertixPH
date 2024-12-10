@@ -1,0 +1,126 @@
+package com.example.concertixadmin.for_event;
+
+public class EventsReference {
+
+    private String eventTitle;
+    private String eventDate;
+    private String eventArtist;
+    private String eventReserveDate;
+    private String eventDescription;
+    private String eventTime;
+    private String eventImg;
+
+    private final int eventGenMaxLim = 100;
+    private String eventGenPrice;
+
+    private final int eventVipMaxLim = 50;
+    private String eventVipPrice;
+
+    private int eventGenCount;
+
+    private int eventVipCount;
+
+    public EventsReference() {}
+
+    public EventsReference(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
+        this.eventTitle = eventTitle;
+        this.eventDate = eventDate;
+        this.eventArtist = eventArtist;
+        this.eventImg = eventImg;
+        this.eventGenCount = 0;
+        this.eventVipCount = 0;
+    }
+
+    public String getEventTitle() {
+        return eventTitle;
+    }
+
+    public void setEventTitle(String eventTitle) {
+        this.eventTitle = eventTitle;
+    }
+
+    public String getEventDate() {
+        return eventDate;
+    }
+
+    public void setEventDate(String eventDate) {
+        this.eventDate = eventDate;
+    }
+    public String getEventArtist() {
+        return eventArtist;
+    }
+
+    public void setEventArtist(String eventArtist) {
+        this.eventArtist = eventArtist;
+    }
+
+    public String getEventReserveDate() {
+        return eventReserveDate;
+    }
+
+    public void setEventReserveDate(String eventReserveDate) {
+        this.eventReserveDate = eventReserveDate;
+    }
+
+    public String getEventDescription() {
+        return eventDescription;
+    }
+
+    public void setEventDescription(String eventDescription) {
+        this.eventDescription = eventDescription;
+    }
+
+    public String getEventTime() {
+        return eventTime;
+    }
+
+    public void setEventTime(String eventTime) {
+        this.eventTime = eventTime;
+    }
+
+    public String getEventImg() {
+        return eventImg;
+    }
+
+    public void setEventImg(String eventImg) {
+        this.eventImg = eventImg;
+    }
+
+    public int getEventGenMaxLim() {
+        return eventGenMaxLim;
+    }
+
+    public String getEventGenPrice() {
+        return eventGenPrice;
+    }
+
+    public int getEventVipMaxLim() {
+        return eventVipMaxLim;
+    }
+
+    public String getEventVipPrice() {
+        return eventVipPrice;
+    }
+
+    public boolean checkGenMaxLimit(){
+        if(eventGenCount > eventGenMaxLim){
+            return false;
+        }
+        return true;
+    }
+    public boolean checkVipMaxLimit(){
+        if(eventVipCount > eventVipMaxLim){
+            return false;
+        }
+        return true;
+    }
+
+    public void addCountGen(){
+        eventGenCount++;
+    }
+    public void addCountVip(){
+        eventVipCount++;
+    }
+
+
+}
