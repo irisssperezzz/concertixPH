@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="black_hint">#80000000</color>
+    <color name="light_fields">#80D9D9D9</color>
+    <color name="red">#FFFF2929</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_hint">#80FFFFFF</color>
+    <string name="acc">Account Management</string>
+    <string name="app_name">Concertix Admin</string>
+    <string name="dash">Concertix Admin\nDashboard</string>
+    <string name="eve">Event Management</string>
+    <string name="firebase_database_url" translatable="false">https://concertix-ph-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">70616186600</string>
+    <string name="google_api_key" translatable="false">AIzaSyAzyGjxd-7oFCbf1vxysZtBbmDczskUaSE</string>
+    <string name="google_app_id" translatable="false">1:70616186600:android:bcdcdb910a63b13c39135d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAzyGjxd-7oFCbf1vxysZtBbmDczskUaSE</string>
+    <string name="google_storage_bucket" translatable="false">concertix-ph.firebasestorage.app</string>
+    <string name="image_acc_man">Account\nManagement</string>
+    <string name="image_eve_man">Event\nManagement</string>
+    <string name="login">LOG IN</string>
+    <string name="logout">LOGOUT</string>
+    <string name="pass">password</string>
+    <string name="placeholder">First Name Last Name</string>
+    <string name="preview">Review</string>
+    <string name="project_id" translatable="false">concertix-ph</string>
+    <string name="title">ADMIN\nCONCERTIX PH</string>
+    <string name="user">username/email</string>
+    <style name="Base.Theme.ConcertixAdmin" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+
+        
+        <item name="android:fontFamily">
+            @font/daysone_regular
+        </item>>
+
+    </style>
+    <style name="Theme.ConcertixAdmin" parent="Base.Theme.ConcertixAdmin"/>
+</resources>

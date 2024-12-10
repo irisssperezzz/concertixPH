@@ -15,11 +15,6 @@ import com.example.concertix.R;
 import com.example.concertix.activities.SignupActivity;
 import com.google.firebase.auth.FirebaseAuth;
 
-/**
- * francie@admin.com
- * admin123
- */
-
 public class LoginActivity extends AppCompatActivity {
 
     FirebaseAuth mAuth;
