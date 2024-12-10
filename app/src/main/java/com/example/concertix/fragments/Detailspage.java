@@ -7,60 +7,37 @@ import androidx.fragment.app.Fragment;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.ScrollView;
+import android.widget.TextView;
 
 import com.example.concertix.R;
+import com.google.firebase.firestore.FirebaseFirestore;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link Detailspage#newInstance} factory method to
- * create an instance of this fragment.
- */
 public class Detailspage extends Fragment {
 
-    // TODO: Rename parameter arguments, choose names that match
-    // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
-
-    // TODO: Rename and change types of parameters
-    private String mParam1;
-    private String mParam2;
-
-    public Detailspage() {
-        // Required empty public constructor
-    }
-
-    /**
-     * Use this factory method to create a new instance of
-     * this fragment using the provided parameters.
-     *
-     * @param param1 Parameter 1.
-     * @param param2 Parameter 2.
-     * @return A new instance of fragment Detailspage.
-     */
-    // TODO: Rename and change types and number of parameters
-    public static Detailspage newInstance(String param1, String param2) {
-        Detailspage fragment = new Detailspage();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
-    }
+    private static final String TAG = "Detailspage";
+    private TextView eventTitle, eventDate, eventTime, eventPlace, aboutArtist, descArtist, ticketsTitle;
+    private ImageView eventImage;
+    private ScrollView scrollView;
+    private FirebaseFirestore db;
 
     @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
-        }
-    }
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 
-    @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_detailspage, container, false);
+        View view = inflater.inflate(R.layout.fragment_detailspage, container, false);
+
+        eventTitle = view.findViewById(R.id.event_title);
+        eventImage = view.findViewById(R.id.event_image);
+        eventDate = view.findViewById(R.id.event_date);
+        eventTime = view.findViewById(R.id.event_time);
+        eventPlace = view.findViewById(R.id.event_place);
+        aboutArtist = view.findViewById(R.id.about_artist);
+        descArtist = view.findViewById(R.id.desc_artist);
+        ticketsTitle = view.findViewById(R.id.tickets_title);
+        scrollView = view.findViewById(R.id.scrollView);
+        db = FirebaseFirestore.getInstance();
+
+        return view;
     }
 }
