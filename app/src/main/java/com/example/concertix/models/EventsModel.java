@@ -11,10 +11,10 @@ public class EventsModel {
     private String eventImg;
 
     private final int eventGenMaxLim = 100;  // Maximum limit for general tickets
-    private double eventGenPrice;  // General price as double (Firestore stores this as a number)
+    private String eventGenPrice;  // General price as double (Firestore stores this as a number)
 
     private final int eventVipMaxLim = 50;  // Maximum limit for VIP tickets
-    private double eventVipPrice;  // VIP price as double (Firestore stores this as a number)
+    private String eventVipPrice;  // VIP price as double (Firestore stores this as a number)
 
     private int eventGenCount;  // Number of general tickets sold (Firestore stores this as a number)
     private int eventVipCount;  // Number of VIP tickets sold (Firestore stores this as a number)
@@ -24,7 +24,7 @@ public class EventsModel {
 
     // Constructor with parameters to initialize all fields
     public EventsModel(String eventTitle, String eventDate, String eventArtist, String eventImg,
-                       int eventGenCount, int eventVipCount, double eventGenPrice, double eventVipPrice) {
+                       int eventGenCount, int eventVipCount, String eventGenPrice, String eventVipPrice) {
         this.eventTitle = eventTitle;
         this.eventDate = eventDate;
         this.eventArtist = eventArtist;
@@ -96,11 +96,11 @@ public class EventsModel {
         return eventGenMaxLim;
     }
 
-    public double getEventGenPrice() {
+    public String getEventGenPrice() {
         return eventGenPrice;
     }
 
-    public void setEventGenPrice(double eventGenPrice) {
+    public void setEventGenPrice(String eventGenPrice) {
         this.eventGenPrice = eventGenPrice;
     }
 
@@ -108,11 +108,11 @@ public class EventsModel {
         return eventVipMaxLim;
     }
 
-    public double getEventVipPrice() {
+    public String getEventVipPrice() {
         return eventVipPrice;
     }
 
-    public void setEventVipPrice(double eventVipPrice) {
+    public void setEventVipPrice(String eventVipPrice) {
         this.eventVipPrice = eventVipPrice;
     }
 
