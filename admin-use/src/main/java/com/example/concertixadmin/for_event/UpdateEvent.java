@@ -23,7 +23,7 @@ public class UpdateEvent extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_update_event);
 
-        // Retrieve the event reference passed from the previous activity
+        //Retrieve the event reference passed from the previous activity
         EventsReference eventsReference = (EventsReference) getIntent().getSerializableExtra("events");
 
         if (eventsReference == null || eventsReference.getId() == null) {
@@ -32,7 +32,6 @@ public class UpdateEvent extends AppCompatActivity {
             return;
         }
 
-        // Initialize EditText fields
         titleEdit = findViewById(R.id.update_title);
         artistEdit = findViewById(R.id.update_artist);
         imageEdit = findViewById(R.id.update_img);
@@ -41,7 +40,6 @@ public class UpdateEvent extends AppCompatActivity {
         editTime = findViewById(R.id.update_time);
         descriptionEdit = findViewById(R.id.update_description);
 
-        // Set data to fields
         titleEdit.setText(eventsReference.getEventTitle());
         artistEdit.setText(eventsReference.getEventArtist());
         imageEdit.setText(eventsReference.getEventImg());
@@ -50,7 +48,7 @@ public class UpdateEvent extends AppCompatActivity {
         editTime.setText(eventsReference.getEventTime());
         descriptionEdit.setText(eventsReference.getEventDescription());
 
-        // Button listener to save the updated event details
+
         Button updateEventbtn = findViewById(R.id.save_update_button);
         updateEventbtn.setOnClickListener(v -> {
             String title = titleEdit.getText().toString();
@@ -68,7 +66,7 @@ public class UpdateEvent extends AppCompatActivity {
                 return;
             }
 
-            // Update fields in eventsReference
+            //Update fields in eventsReference
             eventsReference.setEventTitle(title);
             eventsReference.setEventArtist(artist);
             eventsReference.setEventImg(img);
@@ -87,7 +85,7 @@ public class UpdateEvent extends AppCompatActivity {
             return;
         }
 
-        // Use the constructor for updateEvent (with the ID)
+        //use constructor for updateEvent (with the ID)
         EventsReference updatedEvent = new EventsReference(
                 eventsReference.getId(),
                 eventsReference.getEventTitle(),
@@ -99,7 +97,6 @@ public class UpdateEvent extends AppCompatActivity {
                 eventsReference.getEventDescription()
         );
 
-        // Update event details in Firestore database
         db.collection("events").document(updatedEvent.getId())
                 .set(updatedEvent)
                 .addOnSuccessListener(unused -> {
