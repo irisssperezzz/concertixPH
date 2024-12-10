@@ -38,6 +38,16 @@ public class EventsReference implements Serializable {
         this.eventVipCount = 0;
     }
 
+    public EventsReference(String title, String artist, String img, String date, String reserveDate, String time, String description) {
+        this.eventTitle = title;
+        this.eventArtist = artist;
+        this.eventImg = img;
+        this.eventDate = date;
+        this.eventReserveDate = reserveDate;
+        this.eventTime = time;
+        this.eventDescription = description;
+    }
+
     public String getEventTitle() {
         return eventTitle;
     }
