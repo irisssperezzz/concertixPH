@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\activity_add_event.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\activity_add_event.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-mergeDebugResources-55:/layout/activity_update_event.xml",
+        "source": "com.example.concertixadmin.admin-use-main-58:/layout/activity_update_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\cardview_events.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\cardview_events.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\account_dashboard.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\account_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\activity_update_event.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\activity_update_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\event_dashboard.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\event_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\activity_update_delete_user.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\activity_update_delete_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\admin_login.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\admin_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\cardview_users.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\cardview_users.xml"
+    },
+    {
+        "merged": "com.example.concertixadmin.admin-use-mergeDebugResources-55:/layout/activity_add_event.xml",
+        "source": "com.example.concertixadmin.admin-use-main-58:/layout/activity_add_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\main_dashboard.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\main_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-mergeDebugResources-55:\\layout\\item_concert.xml",
+        "source": "C:\\Users\\franc\\.gradle\\daemon\\8.9\\com.example.concertixadmin.admin-use-main-58:\\layout\\item_concert.xml"
+    }
+]
