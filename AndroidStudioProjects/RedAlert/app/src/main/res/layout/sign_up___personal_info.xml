@@ -1,0 +1,1008 @@
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent" android:layout_height="wrap_content" >
+	<!-- 
+	/*
+	 *	This content is generated from the API File Info.
+	 *	(Alt+Shift+Ctrl+I).
+	 *
+	 *	@desc 		
+	 *	@file 		sign_up___personal_info
+	 *	@date 		Friday 29th of November 2024 07:28:57 AM
+	 *	@title 		Page 1
+	 *	@author 	
+	 *	@keywords 	
+	 *	@generator 	Export Kit v1.3.figma
+	 *
+	 */
+	-->
+	<ScrollView android:id="@+id/sign_up___personal_info" 
+		android:layout_width="wrap_content" 
+		android:layout_height="match_parent" >
+
+		<RelativeLayout android:id="@+id/content_container" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content" >
+
+			<View   android:id="@+id/_bg__sign_up___personal_info"
+				android:background="@drawable/_bg__sign_up___personal_info_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="917dp" />
+
+			<View   android:id="@+id/rectangle_1"
+				android:background="@drawable/rectangle_1_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="153dp" />
+
+			<TextView android:id="@+id/redalert"
+				android:fontFamily="@font/robotoslab_black"
+				android:textSize="30sp"
+				android:textColor="@color/_bg__sign_up___personal_info_color"
+				android:layout_marginLeft="32dp"
+				android:layout_marginTop="28dp"
+				android:layout_width="241dp"
+				android:layout_height="46.56dp"
+				android:text="@string/redalert_string"
+				 />
+
+			<ImageView android:id="@+id/rb_8923_1"
+				android:src="@drawable/rb_8923_1"
+				android:contentDescription="rb_8923_1"
+				 android:layout_marginStart="216dp"
+				android:layout_marginTop="-15dp"
+				android:layout_width="200dp"
+				android:layout_height="133.3dp" />
+
+			<View   android:id="@+id/rectangle_22"
+				android:background="@drawable/rectangle_22_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="114dp"
+				android:layout_width="412dp"
+				android:layout_height="824dp" />
+
+			<TextView android:id="@+id/personal_information"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="30sp"
+				android:textColor="@color/personal_information_color"
+				android:layout_marginLeft="21dp"
+				android:layout_marginTop="149dp"
+				android:layout_width="381dp"
+				android:layout_height="63dp"
+				android:text="@string/personal_information_string"
+				 />
+
+			<ImageView android:id="@+id/flat_ambulance_1"
+				android:src="@drawable/flat_ambulance_1"
+				android:contentDescription="flat_ambulance_1"
+				 android:layout_marginStart="22dp"
+				android:layout_marginTop="54dp"
+				android:layout_width="120dp"
+				android:layout_height="120dp" />
+
+
+			<RelativeLayout android:id="@+id/group_28"
+				android:layout_marginTop="379dp"
+				android:layout_marginStart="29dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<TextView android:id="@+id/medical_conditions"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/medical_conditions_string"
+					 />
+
+				<TextView android:id="@+id/medical_conditions_ek1"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/medical_conditions_ek1_string"
+					 />
+
+
+				<RelativeLayout android:id="@+id/group_27"
+					android:layout_marginTop="27dp"
+					android:layout_marginStart="0dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<TextView android:id="@+id/select_or_enter_medical_conditons"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_or_enter_medical_conditons_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_email_outline"
+						android:layout_marginTop="11dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector"
+							android:src="@drawable/vector"
+							android:contentDescription="vector"
+							 android:layout_marginStart="1.92dp"
+							android:layout_marginTop="3.84dp"
+							android:layout_width="19.22dp"
+							android:layout_height="15.37dp" />
+
+					</RelativeLayout>
+
+					<View   android:id="@+id/rectangle_23"
+						android:background="@drawable/rectangle_23_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+
+					<RelativeLayout android:id="@+id/gridicons_dropdown"
+						android:layout_marginTop="4dp"
+						android:layout_marginStart="318dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek1"
+							android:src="@drawable/vector_ek1"
+							android:contentDescription="vector_ek1"
+							 android:layout_marginStart="8.13dp"
+							android:layout_marginTop="15.21dp"
+							android:layout_width="11.61dp"
+							android:layout_height="7.61dp" />
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/select_or_enter_medical_conditons_ek1"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_or_enter_medical_conditons_ek1_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_email_outline_ek1"
+						android:layout_marginTop="11dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek2"
+							android:src="@drawable/vector_ek2"
+							android:contentDescription="vector_ek2"
+							 android:layout_marginStart="1.92dp"
+							android:layout_marginTop="3.84dp"
+							android:layout_width="19.22dp"
+							android:layout_height="15.37dp" />
+
+					</RelativeLayout>
+
+				</RelativeLayout>
+
+				<TextView android:id="@+id/medications"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="0dp"
+					android:layout_marginTop="78dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/medications_string"
+					 />
+
+
+				<RelativeLayout android:id="@+id/group_26"
+					android:layout_marginTop="105dp"
+					android:layout_marginStart="0dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<View   android:id="@+id/rectangle_24"
+						android:background="@drawable/rectangle_24_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+
+					<RelativeLayout android:id="@+id/cuida_medicine_outline"
+						android:layout_marginTop="10dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+
+						<RelativeLayout android:id="@+id/group"
+							android:layout_marginTop="2.75dp"
+							android:layout_marginStart="2.29dp"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							>
+
+
+							<RelativeLayout android:id="@+id/group_ek1"
+								android:layout_marginTop="0dp"
+								android:layout_marginStart="0dp"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								>
+
+								<ImageView android:id="@+id/vector_ek3"
+									android:src="@drawable/vector_ek3"
+									android:contentDescription="vector_ek3"
+									 android:layout_marginStart="0dp"
+									android:layout_marginTop="0dp"
+									android:layout_width="20.1dp"
+									android:layout_height="20.06dp" />
+
+								<ImageView android:id="@+id/vector_ek4"
+									android:src="@drawable/vector_ek4"
+									android:contentDescription="vector_ek4"
+									 android:layout_marginStart="6dp"
+									android:layout_marginTop="6dp"
+									android:layout_width="8.37dp"
+									android:layout_height="8.37dp" />
+
+							</RelativeLayout>
+
+						</RelativeLayout>
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/select_or_enter_medical_conditons_ek2"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_or_enter_medical_conditons_ek2_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/gridicons_dropdown_ek1"
+						android:layout_marginTop="4dp"
+						android:layout_marginStart="318dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek5"
+							android:src="@drawable/vector_ek5"
+							android:contentDescription="vector_ek5"
+							 android:layout_marginStart="8.13dp"
+							android:layout_marginTop="15.21dp"
+							android:layout_width="11.61dp"
+							android:layout_height="7.61dp" />
+
+					</RelativeLayout>
+
+				</RelativeLayout>
+
+				<TextView android:id="@+id/allergies"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="1dp"
+					android:layout_marginTop="156dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/allergies_string"
+					 />
+
+
+				<RelativeLayout android:id="@+id/group_25"
+					android:layout_marginTop="183dp"
+					android:layout_marginStart="1dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<View   android:id="@+id/rectangle_26"
+						android:background="@drawable/rectangle_26_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+					<TextView android:id="@+id/select_or_enter_allergies"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="30.686274528503dp"
+						android:text="@string/select_or_enter_allergies_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_email_outline_ek2"
+						android:layout_marginTop="11dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+
+						<RelativeLayout android:id="@+id/mdi_email_outline_ek3"
+							android:layout_marginTop="0dp"
+							android:layout_marginStart="0dp"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							>
+
+
+							<RelativeLayout android:id="@+id/mdi_food_allergy_outline"
+								android:layout_marginTop="0dp"
+								android:layout_marginStart="0dp"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								>
+
+								<ImageView android:id="@+id/vector_ek6"
+									android:src="@drawable/vector_ek6"
+									android:contentDescription="vector_ek6"
+									 android:layout_marginStart="5.26dp"
+									android:layout_marginTop="0.91dp"
+									android:layout_width="12.49dp"
+									android:layout_height="21.18dp" />
+
+							</RelativeLayout>
+
+						</RelativeLayout>
+
+					</RelativeLayout>
+
+
+					<RelativeLayout android:id="@+id/gridicons_dropdown_ek2"
+						android:layout_marginTop="4dp"
+						android:layout_marginStart="318dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek7"
+							android:src="@drawable/vector_ek7"
+							android:contentDescription="vector_ek7"
+							 android:layout_marginStart="8.13dp"
+							android:layout_marginTop="15.21dp"
+							android:layout_width="11.61dp"
+							android:layout_height="7.61dp" />
+
+					</RelativeLayout>
+
+				</RelativeLayout>
+
+				<TextView android:id="@+id/blood_type"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="1dp"
+					android:layout_marginTop="233dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/blood_type_string"
+					 />
+
+				<TextView android:id="@+id/blood_type_ek1"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="1dp"
+					android:layout_marginTop="233dp"
+					android:layout_width="185.01705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/blood_type_ek1_string"
+					 />
+
+				<TextView android:id="@+id/emergency_notes__optional_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="17.29sp"
+					android:textColor="@color/personal_information_color"
+					android:layout_marginLeft="1dp"
+					android:layout_marginTop="314dp"
+					android:layout_width="294.54705848694dp"
+					android:layout_height="51.997058486938dp"
+					android:text="@string/emergency_notes__optional__string"
+					 />
+
+
+				<RelativeLayout android:id="@+id/group_23"
+					android:layout_marginTop="341dp"
+					android:layout_marginStart="1dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<View   android:id="@+id/rectangle_32"
+						android:background="@drawable/rectangle_32_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+					<TextView android:id="@+id/select_or_enter_medical_conditons_ek3"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_or_enter_medical_conditons_ek3_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_email_outline_ek4"
+						android:layout_marginTop="11dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek8"
+							android:src="@drawable/vector_ek8"
+							android:contentDescription="vector_ek8"
+							 android:layout_marginStart="1.92dp"
+							android:layout_marginTop="3.84dp"
+							android:layout_width="19.22dp"
+							android:layout_height="15.37dp" />
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/select_bloodtype"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_bloodtype_string"
+						 />
+
+					<View   android:id="@+id/rectangle_34"
+						android:background="@drawable/rectangle_34_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+					<TextView android:id="@+id/enter_any_additional_information"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/enter_any_additional_information_string"
+						 />
+
+				</RelativeLayout>
+
+
+				<RelativeLayout android:id="@+id/group_24"
+					android:layout_marginTop="260dp"
+					android:layout_marginStart="1dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<TextView android:id="@+id/select_or_enter_medical_conditons_ek4"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_or_enter_medical_conditons_ek4_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/mdi_email_outline_ek5"
+						android:layout_marginTop="11dp"
+						android:layout_marginStart="12dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek9"
+							android:src="@drawable/vector_ek9"
+							android:contentDescription="vector_ek9"
+							 android:layout_marginStart="1.92dp"
+							android:layout_marginTop="3.84dp"
+							android:layout_width="19.22dp"
+							android:layout_height="15.37dp" />
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/select_bloodtype_ek1"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_bloodtype_ek1_string"
+						 />
+
+					<View   android:id="@+id/rectangle_30"
+						android:background="@drawable/rectangle_30_shape"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="352.61dp"
+						android:layout_height="44.2dp" />
+
+					<TextView android:id="@+id/select_bloodtype_ek2"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="15.37sp"
+						android:textColor="@color/select_or_enter_medical_conditons_color"
+						android:layout_marginLeft="42dp"
+						android:layout_marginTop="11dp"
+						android:layout_width="303.1562745285dp"
+						android:layout_height="51.036274528503dp"
+						android:text="@string/select_bloodtype_ek2_string"
+						 />
+
+
+					<RelativeLayout android:id="@+id/gridicons_dropdown_ek3"
+						android:layout_marginTop="4dp"
+						android:layout_marginStart="317dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek10"
+							android:src="@drawable/vector_ek10"
+							android:contentDescription="vector_ek10"
+							 android:layout_marginStart="8.13dp"
+							android:layout_marginTop="15.21dp"
+							android:layout_width="11.61dp"
+							android:layout_height="7.61dp" />
+
+					</RelativeLayout>
+
+				</RelativeLayout>
+
+
+				<RelativeLayout android:id="@+id/ci_note"
+					android:layout_marginTop="352dp"
+					android:layout_marginStart="13dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek11"
+						android:src="@drawable/vector_ek11"
+						android:contentDescription="vector_ek11"
+						 android:layout_marginStart="3.84dp"
+						android:layout_marginTop="3.84dp"
+						android:layout_width="15.37dp"
+						android:layout_height="15.37dp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/contact_number"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="15.06sp"
+				android:textColor="@color/personal_information_color"
+				android:layout_marginLeft="219.51dp"
+				android:layout_marginTop="290.28dp"
+				android:layout_width="151.00763938904dp"
+				android:layout_height="45.657639389038dp"
+				android:text="@string/contact_number_string"
+				 />
+
+			<TextView android:id="@+id/gender"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="15.06sp"
+				android:textColor="@color/personal_information_color"
+				android:layout_marginLeft="220.35dp"
+				android:layout_marginTop="215dp"
+				android:layout_width="151.00763938904dp"
+				android:layout_height="45.657639389038dp"
+				android:text="@string/gender_string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/group_10"
+				android:layout_marginTop="312.61dp"
+				android:layout_marginStart="219.51dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_19"
+					android:background="@drawable/rectangle_19_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="157.52dp"
+					android:layout_height="38.66dp" />
+
+
+				<RelativeLayout android:id="@+id/line_md_phone"
+					android:layout_marginTop="10dp"
+					android:layout_marginStart="11dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek12"
+						android:src="@drawable/vector_ek12"
+						android:contentDescription="vector_ek12"
+						 android:layout_marginStart="3.03dp"
+						android:layout_marginTop="2.51dp"
+						android:layout_width="14.53dp"
+						android:layout_height="14.53dp" />
+
+				</RelativeLayout>
+
+				<TextView android:id="@+id/__63"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="13.38sp"
+					android:textColor="@color/select_or_enter_medical_conditons_color"
+					android:layout_marginLeft="38dp"
+					android:layout_marginTop="10dp"
+					android:layout_width="119.06123506546dp"
+					android:layout_height="44.82123506546dp"
+					android:text="@string/__63_string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_30"
+				android:layout_marginTop="237.58dp"
+				android:layout_marginStart="220.41dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_19_ek1"
+					android:background="@drawable/rectangle_19_ek1_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="157.59dp"
+					android:layout_height="38.47dp" />
+
+				<TextView android:id="@+id/select_gender"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="13.38sp"
+					android:textColor="@color/select_or_enter_medical_conditons_color"
+					android:layout_marginLeft="40dp"
+					android:layout_marginTop="10dp"
+					android:layout_width="126.75123506546dp"
+					android:layout_height="44.82123506546dp"
+					android:text="@string/select_gender_string"
+					 />
+
+
+				<RelativeLayout android:id="@+id/gridicons_dropdown_ek4"
+					android:layout_marginTop="1dp"
+					android:layout_marginStart="129dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek13"
+						android:src="@drawable/vector_ek13"
+						android:contentDescription="vector_ek13"
+						 android:layout_marginStart="8.13dp"
+						android:layout_marginTop="15.21dp"
+						android:layout_width="11.61dp"
+						android:layout_height="7.61dp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/date_of_birth"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="15.06sp"
+				android:textColor="@color/personal_information_color"
+				android:layout_marginLeft="33dp"
+				android:layout_marginTop="290.28dp"
+				android:layout_width="130.93763938904dp"
+				android:layout_height="45.657639389038dp"
+				android:text="@string/date_of_birth_string"
+				 />
+
+			<TextView android:id="@+id/full_name"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="15.06sp"
+				android:textColor="@color/personal_information_color"
+				android:layout_marginLeft="33.84dp"
+				android:layout_marginTop="215dp"
+				android:layout_width="130.93763938904dp"
+				android:layout_height="45.657639389038dp"
+				android:text="@string/full_name_string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/group_11"
+				android:layout_marginTop="312.86dp"
+				android:layout_marginStart="33dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_18"
+					android:background="@drawable/rectangle_18_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="171.04dp"
+					android:layout_height="38.47dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_31"
+				android:layout_marginTop="237.58dp"
+				android:layout_marginStart="33.98dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_18_ek1"
+					android:background="@drawable/rectangle_18_ek1_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="171.04dp"
+					android:layout_height="38.47dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/mdi_calendar_outline"
+				android:layout_marginTop="322.06dp"
+				android:layout_marginStart="42.2dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/vector_ek14"
+					android:src="@drawable/vector_ek14"
+					android:contentDescription="vector_ek14"
+					 android:layout_marginStart="2.72dp"
+					android:layout_marginTop="0.91dp"
+					android:layout_width="16.31dp"
+					android:layout_height="18.12dp" />
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/mm_dd_yyyy"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="13.38sp"
+				android:textColor="@color/select_or_enter_medical_conditons_color"
+				android:layout_marginLeft="72.31dp"
+				android:layout_marginTop="322.06dp"
+				android:layout_width="264.59123506546dp"
+				android:layout_height="44.82123506546dp"
+				android:text="@string/mm_dd_yyyy_string"
+				 />
+
+			<TextView android:id="@+id/enter_name"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:textSize="13.38sp"
+				android:textColor="@color/select_or_enter_medical_conditons_color"
+				android:layout_marginLeft="70dp"
+				android:layout_marginTop="249dp"
+				android:layout_width="264.59123506546dp"
+				android:layout_height="44.82123506546dp"
+				android:text="@string/enter_name_string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/group_6"
+				android:layout_marginTop="826dp"
+				android:layout_marginStart="23dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_16"
+					android:background="@drawable/rectangle_16_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="367dp"
+					android:layout_height="46dp" />
+
+				<TextView android:id="@+id/create_account"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:layout_gravity="center_horizontal|center"
+					android:gravity="center"
+					android:textSize="16sp"
+					android:textColor="@color/_bg__sign_up___personal_info_color"
+					android:layout_marginLeft="34dp"
+					android:layout_marginTop="12dp"
+					android:layout_width="307dp"
+					android:layout_height="53dp"
+					android:text="@string/create_account_string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_29"
+				android:layout_marginTop="792dp"
+				android:layout_marginStart="50dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+
+				<RelativeLayout android:id="@+id/group_12"
+					android:layout_marginTop="0dp"
+					android:layout_marginStart="0dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+
+					<RelativeLayout android:id="@+id/bx_checkbox"
+						android:layout_marginTop="0dp"
+						android:layout_marginStart="0dp"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						>
+
+						<ImageView android:id="@+id/vector_ek15"
+							android:src="@drawable/vector_ek15"
+							android:contentDescription="vector_ek15"
+							 android:layout_marginStart="5dp"
+							android:layout_marginTop="5dp"
+							android:layout_width="14dp"
+							android:layout_height="14dp" />
+
+					</RelativeLayout>
+
+					<TextView android:id="@+id/i_have_read_and_and_agree_to_the"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="11sp"
+						android:textColor="@color/i_have_read_and_and_agree_to_the_color"
+						android:layout_marginLeft="24dp"
+						android:layout_marginTop="4dp"
+						android:layout_width="305.5dp"
+						android:layout_height="33.5dp"
+						android:text="@string/i_have_read_and_and_agree_to_the_string"
+						 />
+
+					<TextView android:id="@+id/terms_and_conditions"
+						android:fontFamily="@font/robotoslab_black"
+						android:textStyle="bold"
+						android:textSize="11sp"
+						android:textColor="@color/terms_and_conditions_color"
+						android:layout_marginLeft="194dp"
+						android:layout_marginTop="4dp"
+						android:layout_width="135.5dp"
+						android:layout_height="33.5dp"
+						android:text="@string/terms_and_conditions_string"
+						 />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/mdi_blood_outline"
+				android:layout_marginTop="647.06dp"
+				android:layout_marginStart="39.57dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/vector_ek16"
+					android:src="@drawable/vector_ek16"
+					android:contentDescription="vector_ek16"
+					 android:layout_marginStart="6.97dp"
+					android:layout_marginTop="4.38dp"
+					android:layout_width="13.93dp"
+					android:layout_height="19.11dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/ph_gender_male_bold"
+				android:layout_marginTop="245.14dp"
+				android:layout_marginStart="228.65dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/vector_ek17"
+					android:src="@drawable/vector_ek17"
+					android:contentDescription="vector_ek17"
+					 android:layout_marginStart="1.78dp"
+					android:layout_marginTop="2.5dp"
+					android:layout_width="18.55dp"
+					android:layout_height="18.55dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/material_symbols_light_person"
+				android:layout_marginTop="242dp"
+				android:layout_marginStart="37dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/vector_ek18"
+					android:src="@drawable/vector_ek18"
+					android:contentDescription="vector_ek18"
+					 android:layout_marginStart="6.46dp"
+					android:layout_marginTop="6.96dp"
+					android:layout_width="18.08dp"
+					android:layout_height="17.09dp" />
+
+			</RelativeLayout>
+
+		</RelativeLayout>
+
+	</ScrollView>
+</HorizontalScrollView>

@@ -1,0 +1,5 @@
+com.example.concertixadmin.test.admin-use-core-1.6.1-0 C:\Users\franc\.gradle\caches\8.9\transforms\462d525d1ae6f6b3fd210643244a83f1\transformed\core-1.6.1\res
+com.example.concertixadmin.test.admin-use-androidTest-1 C:\Users\franc\Downloads\ConcertixPH\admin-use\build\generated\res\resValues\androidTest\debug
+com.example.concertixadmin.test.admin-use-mergeDebugAndroidTestResources-2 C:\Users\franc\Downloads\ConcertixPH\admin-use\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.concertixadmin.test.admin-use-mergeDebugAndroidTestResources-3 C:\Users\franc\Downloads\ConcertixPH\admin-use\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.concertixadmin.test.admin-use-debugAndroidTest-4 C:\Users\franc\Downloads\ConcertixPH\admin-use\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
