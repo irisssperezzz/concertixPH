@@ -99,11 +99,24 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
 
         // for delete function
         holder.delete.setOnClickListener(v -> {
-            if (onDeleteClickListener != null) {
-                onDeleteClickListener.onDeleteClick(reservations.get(0));
-            }
+            deleteReservation(position);
         });
 
+    }
+
+    public void deleteReservation(int position) {
+        String title = (String) reservationsByTitle.keySet().toArray()[position];
+        ArrayList<ReservationsModel> reservations = reservationsByTitle.get(title);
+
+        if (reservations != null && !reservations.isEmpty()) {
+            ReservationsModel reservationToDelete = reservations.get(0);
+            reservations.remove(reservationToDelete);
+
+            if (reservations.isEmpty()) {
+                reservationsByTitle.remove(title);
+            }
+            notifyItemRemoved(position);
+        }
     }
 
 
