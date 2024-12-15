@@ -75,18 +75,28 @@ public class UserReservation extends AppCompatActivity {
     }
 
     private void deleteReservation(ReservationsModel reservationsModel) {
-        String reservationId = reservationsModel.getTicketEventId(); // Assuming you have an ID for each reservation
+        String reservationId = reservationsModel.getTicketEventId();
+        String userId = reservationsModel.getTicketUserId();
 
-        if (reservationId == null || reservationId.isEmpty()) {
-            Toast.makeText(this, "Invalid Reservation ID", Toast.LENGTH_SHORT).show();
-            return; // Exit if ID is invalid
+        if (reservationId == null || reservationId.isEmpty() || userId == null || userId.isEmpty()) {
+            Toast.makeText(this, "Invalid Reservation ID or User ID", Toast.LENGTH_SHORT).show();
+            return;
         }
 
         db.collection("reservations").document(reservationId).delete()
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
-                        Toast.makeText(UserReservation.this, "Reservation deleted successfully.", Toast.LENGTH_SHORT).show();
-                        fetchEventsFromFirestore(reservationsModel.getTicketUserId()); // Refresh reservations after deletion
+                        db.collection("users").document(userId)
+                                .collection("reservations").document(reservationId).delete()
+                                .addOnCompleteListener(deleteTask -> {
+                                    if (deleteTask.isSuccessful()) {
+                                        Toast.makeText(UserReservation.this, "Reservation deleted successfully.", Toast.LENGTH_SHORT).show();
+                                        fetchEventsFromFirestore(reservationsModel.getTicketUserId()); // Refresh reservations after deletion
+                                    } else {
+                                        Log.e(TAG, "Failed to delete user reservation.", deleteTask.getException());
+                                    }
+                                });
+
                     } else {
                         Toast.makeText(UserReservation.this, "Failed to delete reservation.", Toast.LENGTH_SHORT).show();
                     }
@@ -113,8 +123,10 @@ public class UserReservation extends AppCompatActivity {
                         reservationModel.clear();
                         for (QueryDocumentSnapshot document : queryDocumentSnapshots) {
                             ReservationsModel reservation = document.toObject(ReservationsModel.class);
-                            reservationModel.add(reservation);
+                            if (reservation != null && reservation.getTicketEventId() != null){
+                                reservationModel.add(reservation);
                         }
+                    }
                         groupReservationsByEventTitle(reservationModel);
                         reservationAdapter.updateReservations(filteredReservations);
                     }
