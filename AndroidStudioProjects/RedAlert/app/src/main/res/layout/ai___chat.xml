@@ -1,0 +1,425 @@
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent" android:layout_height="wrap_content" >
+	<!-- 
+	/*
+	 *	This content is generated from the API File Info.
+	 *	(Alt+Shift+Ctrl+I).
+	 *
+	 *	@desc 		
+	 *	@file 		ai___chat
+	 *	@date 		Friday 29th of November 2024 12:45:50 PM
+	 *	@title 		Page 1
+	 *	@author 	
+	 *	@keywords 	
+	 *	@generator 	Export Kit v1.3.figma
+	 *
+	 */
+	-->
+	<ScrollView android:id="@+id/ai___chat" 
+		android:layout_width="wrap_content" 
+		android:layout_height="match_parent" >
+
+		<RelativeLayout android:id="@+id/content_container" 
+			android:layout_width="wrap_content" 
+			android:layout_height="wrap_content" >
+
+			<View   android:id="@+id/_bg__ai___chat"
+				android:background="@drawable/_bg__ai___chat_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="917dp" />
+
+			<View   android:id="@+id/rectangle_1"
+				android:background="@drawable/rectangle_1_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="0dp"
+				android:layout_width="412dp"
+				android:layout_height="153dp" />
+
+			<View   android:id="@+id/rectangle_22"
+				android:background="@drawable/rectangle_22_shape"
+				 android:layout_marginStart="0dp"
+				android:layout_marginTop="96dp"
+				android:layout_width="412dp"
+				android:layout_height="842dp" />
+
+
+			<RelativeLayout android:id="@+id/mingcute_user_4_fill"
+				android:layout_marginTop="32dp"
+				android:layout_marginStart="351dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+
+				<RelativeLayout android:id="@+id/group"
+					android:layout_marginTop="3.33dp"
+					android:layout_marginStart="3.33dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector"
+						android:src="@drawable/vector"
+						android:contentDescription="vector"
+						 android:layout_marginStart="17dp"
+						android:layout_marginTop="35dp"
+						android:layout_width="1.39dp"
+						android:layout_height="1.12dp" />
+
+					<ImageView android:id="@+id/vector_ek1"
+						android:src="@drawable/vector_ek1"
+						android:contentDescription="vector_ek1"
+						 android:layout_marginStart="0dp"
+						android:layout_marginTop="0dp"
+						android:layout_width="33.33dp"
+						android:layout_height="33.33dp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_67"
+				android:layout_marginTop="294dp"
+				android:layout_marginStart="11dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/ellipse_23"
+					android:background="@drawable/ellipse_23_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="45dp"
+					android:layout_height="45dp" />
+
+
+				<RelativeLayout android:id="@+id/fluent_bot_24_filled"
+					android:layout_marginTop="0dp"
+					android:layout_marginStart="0dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek2"
+						android:src="@drawable/vector_ek2"
+						android:contentDescription="vector_ek2"
+						 android:layout_marginStart="7.51dp"
+						android:layout_marginTop="3.75dp"
+						android:layout_width="30dp"
+						android:layout_height="37.5dp" />
+
+				</RelativeLayout>
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/text"
+				android:layout_marginTop="153dp"
+				android:layout_marginStart="64dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_20"
+					android:background="@drawable/rectangle_20_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="271dp"
+					android:layout_height="184dp" />
+
+				<TextView android:id="@+id/_1_43_pm"
+					android:fontFamily="@font/robotoslab_black"
+					android:textColor="@color/_1_43_pm_color"
+					android:layout_marginLeft="218dp"
+					android:layout_marginTop="165dp"
+					android:layout_width="67.72dp"
+					android:layout_height="20.9dp"
+					android:text="@string/_1_43_pm_string"
+					 />
+
+				<TextView android:id="@+id/i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:textSize="15sp"
+					android:textColor="@color/i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today__color"
+					android:layout_marginLeft="18dp"
+					android:layout_marginTop="8dp"
+					android:layout_width="260.81dp"
+					android:layout_height="171.5dp"
+					android:text="@string/i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today__string"
+					 />
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/mon_1_43_pm"
+				android:fontFamily="@font/robotoslab_black"
+				android:textColor="@color/_1_43_pm_color"
+				android:layout_marginLeft="183dp"
+				android:layout_marginTop="130dp"
+				android:layout_width="80dp"
+				android:layout_height="21dp"
+				android:text="@string/mon_1_43_pm_string"
+				 />
+
+			<TextView android:id="@+id/frequently_asked_questions_"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:alpha="0.6"
+				 android:textSize="14sp"
+				android:textColor="@color/i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today__color"
+				android:layout_marginLeft="139dp"
+				android:layout_marginTop="575dp"
+				android:layout_width="215dp"
+				android:layout_height="28dp"
+				android:text="@string/frequently_asked_questions__string"
+				 />
+
+
+			<RelativeLayout android:id="@+id/text_ek1"
+				android:layout_marginTop="602dp"
+				android:layout_marginStart="147dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_20_ek1"
+					android:background="@drawable/rectangle_20_ek1_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="247.43dp"
+					android:layout_height="43dp" />
+
+				<TextView android:id="@+id/what_is_red_alert__and_how_does_it_work_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:alpha="0.8"
+					 android:textSize="13sp"
+					android:textColor="@color/what_is_red_alert__and_how_does_it_work__color"
+					android:layout_marginLeft="21dp"
+					android:layout_marginTop="5dp"
+					android:layout_width="221.5dp"
+					android:layout_height="43.5dp"
+					android:text="@string/what_is_red_alert__and_how_does_it_work__string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/text_ek2"
+				android:layout_marginTop="654dp"
+				android:layout_marginStart="146dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_20_ek2"
+					android:background="@drawable/rectangle_20_ek2_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="247.43dp"
+					android:layout_height="43dp" />
+
+				<TextView android:id="@+id/how_does_the_app_determine_my_location_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:alpha="0.8"
+					 android:textSize="13sp"
+					android:textColor="@color/what_is_red_alert__and_how_does_it_work__color"
+					android:layout_marginLeft="23dp"
+					android:layout_marginTop="5dp"
+					android:layout_width="228.5dp"
+					android:layout_height="43.5dp"
+					android:text="@string/how_does_the_app_determine_my_location__string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/text_ek3"
+				android:layout_marginTop="706dp"
+				android:layout_marginStart="147dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_20_ek3"
+					android:background="@drawable/rectangle_20_ek3_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="247.43dp"
+					android:layout_height="43dp" />
+
+				<TextView android:id="@+id/is_my_personal_information_safe_with_red_alert_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:alpha="0.8"
+					 android:textSize="13sp"
+					android:textColor="@color/what_is_red_alert__and_how_does_it_work__color"
+					android:layout_marginLeft="21dp"
+					android:layout_marginTop="8dp"
+					android:layout_width="229.5dp"
+					android:layout_height="43.5dp"
+					android:text="@string/is_my_personal_information_safe_with_red_alert__string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/text_ek4"
+				android:layout_marginTop="758dp"
+				android:layout_marginStart="147dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<View   android:id="@+id/rectangle_20_ek4"
+					android:background="@drawable/rectangle_20_ek4_shape"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="0dp"
+					android:layout_width="247.43dp"
+					android:layout_height="43dp" />
+
+				<TextView android:id="@+id/can_i_use_red_alert_if_i_don_t_have_internet_access_"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:alpha="0.8"
+					 android:textSize="13sp"
+					android:textColor="@color/what_is_red_alert__and_how_does_it_work__color"
+					android:layout_marginLeft="22dp"
+					android:layout_marginTop="5dp"
+					android:layout_width="228.5dp"
+					android:layout_height="43.5dp"
+					android:text="@string/can_i_use_red_alert_if_i_don_t_have_internet_access__string"
+					 />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/iconamoon_arrow_up_2_bold"
+				android:layout_marginTop="32dp"
+				android:layout_marginStart="21dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/vector_ek3"
+					android:src="@drawable/vector_ek3"
+					android:contentDescription="vector_ek3"
+					 android:layout_marginStart="11.67dp"
+					android:layout_marginTop="15dp"
+					android:layout_width="16.67dp"
+					android:layout_height="8.33dp" />
+
+			</RelativeLayout>
+
+
+			<RelativeLayout android:id="@+id/group_71"
+				android:layout_marginTop="858dp"
+				android:layout_marginStart="0dp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				>
+
+				<ImageView android:id="@+id/rectangle_4__navigation_"
+					android:src="@drawable/rectangle_4__navigation_"
+					android:contentDescription="rectangle_4__navigation_"
+					 android:layout_marginStart="0dp"
+					android:layout_marginTop="-59dp"
+					android:layout_width="412dp"
+					android:layout_height="59dp" />
+
+				<ImageView android:id="@+id/rectangle_17"
+					android:src="@drawable/rectangle_17"
+					android:contentDescription="rectangle_17"
+					 android:layout_marginStart="13dp"
+					android:layout_marginTop="13dp"
+					android:layout_width="358dp"
+					android:layout_height="33dp" />
+
+
+				<RelativeLayout android:id="@+id/mdi_microphone"
+					android:layout_marginTop="19dp"
+					android:layout_marginStart="340dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek4"
+						android:src="@drawable/vector_ek4"
+						android:contentDescription="vector_ek4"
+						 android:layout_marginStart="4.38dp"
+						android:layout_marginTop="1.83dp"
+						android:layout_width="12.25dp"
+						android:layout_height="17.42dp" />
+
+				</RelativeLayout>
+
+
+				<RelativeLayout android:id="@+id/fluent_send_32_filled"
+					android:layout_marginTop="17dp"
+					android:layout_marginStart="379dp"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					>
+
+					<ImageView android:id="@+id/vector_ek5"
+						android:src="@drawable/vector_ek5"
+						android:contentDescription="vector_ek5"
+						 android:layout_marginStart="1.5dp"
+						android:layout_marginTop="1.5dp"
+						android:layout_width="21dp"
+						android:layout_height="21dp" />
+
+				</RelativeLayout>
+
+				<TextView android:id="@+id/message"
+					android:fontFamily="@font/robotoslab_black"
+					android:textStyle="bold"
+					android:alpha="0.8"
+					 android:textSize="15sp"
+					android:textColor="@color/what_is_red_alert__and_how_does_it_work__color"
+					android:layout_marginLeft="29dp"
+					android:layout_marginTop="20dp"
+					android:layout_width="214.5dp"
+					android:layout_height="30.5dp"
+					android:text="@string/message_string"
+					 />
+
+			</RelativeLayout>
+
+			<TextView android:id="@+id/redalert"
+				android:fontFamily="@font/robotoslab_black"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="30sp"
+				android:textColor="@color/_bg__ai___chat_color"
+				android:layout_marginLeft="97dp"
+				android:layout_marginTop="20dp"
+				android:layout_width="226dp"
+				android:layout_height="46.56dp"
+				android:text="@string/redalert_string"
+				 />
+
+			<TextView android:id="@+id/ai_chatbot"
+				android:fontFamily="@font/robotoslab_black"
+				android:textStyle="bold"
+				android:layout_gravity="center_horizontal|center"
+				android:gravity="center"
+				android:textSize="15sp"
+				android:textColor="@color/_bg__ai___chat_color"
+				android:layout_marginLeft="107dp"
+				android:layout_marginTop="55dp"
+				android:layout_width="203dp"
+				android:layout_height="48.5dp"
+				android:text="@string/ai_chatbot_string"
+				 />
+
+		</RelativeLayout>
+
+	</ScrollView>
+</HorizontalScrollView>

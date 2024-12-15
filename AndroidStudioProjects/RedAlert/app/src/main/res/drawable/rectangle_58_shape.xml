@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- rectangle_58 from your XD file. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle" >
+	<solid android:color="@color/rectangle_58_color" />
+	<gradient android:angle="270" android:type="linear" android:startColor="#ffc92b29" android:endColor="#fffc7b78" />
+</shape>
+

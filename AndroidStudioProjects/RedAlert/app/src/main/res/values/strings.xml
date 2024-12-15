@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- get_started strings -->
+	<string name="app_name">Page 1</string>
+	<string name="ek_img_content">ExportKit Image</string>
+	<string name="redalert_string">REDALERT</string>
+	<string name="fast__smart__and_reliable_emergency_assistance_at_your_fingertips__string">Fast, smart, and reliable emergency assistance at your fingertips.</string>
+	<string name="sign_up_string">Sign Up</string>
+	<string name="log_in_string">Log in</string>
+
+	<!--  log_in strings  -->
+	<string name="already_have_an_account__string">Already have an account?</string>
+	<string name="sign_in_string">Sign in</string>
+	<string name="create_a_password_string">Create a Password</string>
+	<string name="create_an_account_string">Create an account</string>
+	<string name="email_string">Email</string>
+	<string name="create_user_name_string">Create User Name</string>
+	<string name="confirm_password_string">Confirm Password</string>
+	<string name="enter_password_string">Enter Password</string>
+	<string name="enter_email_string">Enter email</string>
+	<string name="enter_email_ek1_string">Enter Email</string>
+	<string name="or_sign_up_using_string">Or Sign Up Using</string>
+	<string name="enter_username_string">Enter Username</string>
+	<string name="welcome_to_our_app__string">Welcome to our app!</string>
+
+	<!--  sign_up___personal_info strings  -->
+	<string name="personal_information_string">Personal Information</string>
+	<string name="medical_conditions_string">Medical Conditions</string>
+	<string name="medical_conditions_ek1_string">Medical Conditions</string>
+	<string name="select_or_enter_medical_conditons_string">Select or Enter Medical Conditons</string>
+	<string name="select_or_enter_medical_conditons_ek1_string">Select or Enter Medical Conditons</string>
+	<string name="medications_string">Medications</string>
+	<string name="select_or_enter_medical_conditons_ek2_string">Select or Enter Medical Conditons</string>
+	<string name="allergies_string">Allergies</string>
+	<string name="select_or_enter_allergies_string">Select or Enter Allergies</string>
+	<string name="blood_type_string">Blood Type</string>
+	<string name="blood_type_ek1_string">Blood Type</string>
+	<string name="emergency_notes__optional__string">Emergency Notes (Optional)</string>
+	<string name="select_or_enter_medical_conditons_ek3_string">Select or Enter Medical Conditons</string>
+	<string name="select_bloodtype_string">Select Bloodtype</string>
+	<string name="enter_any_additional_information_string">Enter Any Additional Information</string>
+	<string name="select_or_enter_medical_conditons_ek4_string">Select or Enter Medical Conditons</string>
+	<string name="select_bloodtype_ek1_string">Select Bloodtype</string>
+	<string name="select_bloodtype_ek2_string">Select Bloodtype</string>
+	<string name="contact_number_string">Contact Number</string>
+	<string name="gender_string">Gender</string>
+	<string name="__63_string">+63</string>
+	<string name="select_gender_string">Select Gender</string>
+	<string name="date_of_birth_string">Date of Birth</string>
+	<string name="full_name_string">Full Name</string>
+	<string name="mm_dd_yyyy_string">mm/dd/yyyy</string>
+	<string name="enter_name_string">Enter name</string>
+	<string name="create_account_string">Create Account</string>
+	<string name="i_have_read_and_and_agree_to_the_string">I have read and and agree to the </string>
+	<string name="terms_and_conditions_string">Terms and Conditions</string>
+
+	<!--  ai strings  -->
+	<string name="menu_string">Menu</string>
+	<string name="geolocation_string">Geolocation</string>
+	<string name="emergency_string">Emergency</string>
+	<string name="hello__john_doe_string">Hello, John Doe</string>
+	<string name="how_can_i_assist_you_today__string">How can I assist you today?</string>
+	<string name="recent_conversations_string">Recent Conversations</string>
+	<string name="more_information_on_redbot_string">More Information on RedBot</string>
+	<string name="talk_with_redbot_string">Talk with RedBot</string>
+	<string name="chat_with_redbot_string">Chat with RedBot</string>
+	<string name="what_are_the_steps_for_performing____string">What are the steps for performing...</string>
+	<string name="first_aid_tips_for_burns__string">First aid tips for burns.</string>
+	<string name="what_to_do_in_case_of_an_earthquake__string">What to do in case of an earthquake?</string>
+	<string name="how_to_call_for_help_during_a_fire__string">How to call for help during a fire?</string>
+	<string name="how_to_report_an_accident__string">How to report an accident?</string>
+	<string name="ai_chatbot_string">AI Chatbot</string>
+
+	<!--  ai___chat strings  -->
+	<string name="_1_43_pm_string">1:43 PM</string>
+	<string name="i_m_redbot__your_virtual_assistant__i_m_here_to_help_you_set_up_your_profile__guide_you_through_the_app__and_answer_any_questions_you_may_have__how_can_i_assist_you_today__string">Im RedBot, your virtual assistant. Im here to help you set up your profile, guide you through the app, and answer any questions you may have.How can I assist you today?</string>
+	<string name="mon_1_43_pm_string">MON 1:43 PM</string>
+	<string name="frequently_asked_questions__string">Frequently Asked Questions:</string>
+	<string name="what_is_red_alert__and_how_does_it_work__string">What is Red Alert, and how does it work?</string>
+	<string name="how_does_the_app_determine_my_location__string">How does the app determine my location?</string>
+	<string name="is_my_personal_information_safe_with_red_alert__string">Is my personal information safe with Red Alert?</string>
+	<string name="can_i_use_red_alert_if_i_don_t_have_internet_access__string">Can I use Red Alert if I dont have internet access?</string>
+	<string name="message_string">Message</string>
+
+	<!--  ai___voice_chat strings  -->
+	<string name="__how_do_i_call_for_help_during_an_emergency__string">How do I call for help during an emergency?</string>
+
+	<!--  emergency strings  -->
+	<string name="emergency_ek1_string">Emergency</string>
+	<string name="emergency_help_needed__string">Emergency help needed?</string>
+	<string name="press_the_button_to_call_emergency_services_string">Press the button to call emergency services</string>
+	<string name="please_note_that_your_personal_and_medical_information_will_be_accessed_by_the_emergency_services_string">Please note that your personal and medical information will be accessed by the emergency services</string>
+	<string name="sos_string">SOS</string>
+
+	<!--  geolocation strings  -->
+	<string name="geolocation_ek1_string">Geolocation</string>
+</resources>
