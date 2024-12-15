@@ -2,6 +2,7 @@ package com.example.concertixadmin.for_event;
 
 import android.content.Context;
 import android.content.Intent;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -17,8 +18,10 @@ import com.bumptech.glide.Glide;
 import com.example.concertixadmin.MainDashboard;
 import com.example.concertixadmin.R;
 import com.google.firebase.firestore.FirebaseFirestore;
+import com.google.firebase.firestore.QueryDocumentSnapshot;
 
 import java.util.ArrayList;
+import java.util.Map;
 
 public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder> {
     Context context;
@@ -46,9 +49,12 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
         holder.eventDate.setText(event.getEventDate());
         holder.eventArtist.setText(event.getEventArtist());
 
+        participants(event.getId(), holder);
+
         Glide.with(context)
                 .load(event.getEventImg())
                 .into(holder.eventImage);
+
 
         // update activity
         holder.update_button.setOnClickListener(v -> {
@@ -66,6 +72,25 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
         });
     }
 
+    private void participants(String ticket_title, MyViewHolder holder) {
+
+        db.collection("reservations")
+                .get()
+                .addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        int participants = 0;
+                        for (QueryDocumentSnapshot doc :
+                                task.getResult()) {
+                            String title = doc.getString("ticketEventId");
+                            if (title != null && title.equals(ticket_title)) {
+                                participants++;
+                            }
+                        }
+                        holder.eventParticipants.setText("Total Participants: " + participants);
+                    }
+                });
+    }
+
     private void deleteEvent(EventsReference event) {
 
         db.collection("events").document(event.getId()).delete()
@@ -77,7 +102,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
                         notifyDataSetChanged();
                         Intent intent = new Intent(context, MainDashboard.class);
                         context.startActivity(intent);
-                    }else{
+                    } else {
                         Toast.makeText(context, "Error deleting event", Toast.LENGTH_SHORT).show();
                     }
                 });
@@ -91,7 +116,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
     public static class MyViewHolder extends RecyclerView.ViewHolder {
 
         ImageView eventImage;
-        TextView eventTitle, eventDate, eventArtist;
+        TextView eventTitle, eventDate, eventArtist, eventParticipants;
         Button update_button;
         Button delete_button;
 
@@ -104,6 +129,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.MyViewHolder
             eventArtist = itemView.findViewById(R.id.event_artist);
             update_button = itemView.findViewById(R.id.update_button);
             delete_button = itemView.findViewById(R.id.delete_button);
+            eventParticipants = itemView.findViewById(R.id.event_participants);
         }
     }
 }

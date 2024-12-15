@@ -18,6 +18,11 @@
             android:background="@color/white"
             android:padding="15dp">
 
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"></LinearLayout>
+
             <ImageView
                 android:id="@+id/event_image"
                 android:layout_width="match_parent"
@@ -60,6 +65,16 @@
                 android:fontFamily="@font/daysone_regular"/>
 
             <!-- Event Button -->
+            <TextView
+                android:id="@+id/event_participants"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/daysone_regular"
+                android:text="Total Participants: Gen + Vip"
+                android:textColor="@color/black_hint"
+                android:textSize="14sp" />
+
             <Button
                 android:id="@+id/update_button"
                 android:layout_width="match_parent"

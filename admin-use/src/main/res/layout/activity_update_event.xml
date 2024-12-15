@@ -109,16 +109,6 @@
                 android:layout_marginBottom="20dp"/>
 
             <EditText
-                android:id="@+id/update_reserveDate"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:ems="10"
-                android:inputType="text"
-                android:hint="Reserve Date"
-                android:text=""
-                android:layout_marginBottom="20dp"/>
-
-            <EditText
                 android:id="@+id/update_time"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

@@ -20,5 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Concertix"
-include(":app")
 include(":admin-use")
