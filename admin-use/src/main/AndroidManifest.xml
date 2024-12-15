@@ -15,7 +15,7 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
         <activity
-            android:name=".for_account.UserReservation"
+            android:name=".for_reservation.UserReservation"
             android:exported="false"
             android:windowSoftInputMode="adjustPan"/>
         <activity
