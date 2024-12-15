@@ -129,6 +129,26 @@
                 android:inputType="textMultiLine"
                 android:layout_marginBottom="20dp"/>
 
+            <EditText
+                android:id="@+id/update_limit_gen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="number"
+                android:hint="Gen Limit Participants"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/update_limit_vip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:inputType="number"
+                android:hint="Vip Limit Participants"
+                android:text=""
+                android:layout_marginBottom="20dp"/>
+
             <Button
                 android:id="@+id/save_update_button"
                 android:layout_width="match_parent"

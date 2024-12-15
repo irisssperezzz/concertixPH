@@ -15,7 +15,7 @@ import com.example.concertixadmin.R;
 import com.google.firebase.firestore.FirebaseFirestore;
 
 public class UpdateEvent extends AppCompatActivity {
-    private EditText titleEdit, imageEdit, editDate, edt_reserve_date, editTime, descriptionEdit, artistEdit;
+    private EditText titleEdit, imageEdit, editDate, edt_reserve_date, editTime, descriptionEdit, artistEdit, editlimitGenEdit, editlimitVipEdit;
     private FirebaseFirestore db = FirebaseFirestore.getInstance();
 
     @Override
@@ -39,6 +39,8 @@ public class UpdateEvent extends AppCompatActivity {
         edt_reserve_date = findViewById(R.id.update_date_reserve);
         editTime = findViewById(R.id.update_time);
         descriptionEdit = findViewById(R.id.update_description);
+        editlimitGenEdit = findViewById(R.id.update_limit_gen);
+        editlimitVipEdit = findViewById(R.id.update_limit_vip);
 
         titleEdit.setText(eventsReference.getEventTitle());
         artistEdit.setText(eventsReference.getEventArtist());
@@ -47,6 +49,8 @@ public class UpdateEvent extends AppCompatActivity {
         edt_reserve_date.setText(eventsReference.getEventReserveDate());
         editTime.setText(eventsReference.getEventTime());
         descriptionEdit.setText(eventsReference.getEventDescription());
+        editlimitGenEdit.setText(eventsReference.getEventGenMaxLim());
+        editlimitVipEdit.setText(eventsReference.getEventVipMaxLim());
 
 
         Button updateEventbtn = findViewById(R.id.save_update_button);
@@ -58,10 +62,12 @@ public class UpdateEvent extends AppCompatActivity {
             String reserve_date = edt_reserve_date.getText().toString();
             String time = editTime.getText().toString();
             String description = descriptionEdit.getText().toString();
+            String gen = editlimitGenEdit.getText().toString();
+            String vip = editlimitVipEdit.getText().toString();
 
             if (TextUtils.isEmpty(title) || TextUtils.isEmpty(img) || TextUtils.isEmpty(date) ||
                     TextUtils.isEmpty(reserve_date) || TextUtils.isEmpty(time) || TextUtils.isEmpty(artist) ||
-                    TextUtils.isEmpty(description)) {
+                    TextUtils.isEmpty(description) || TextUtils.isEmpty(gen) || TextUtils.isEmpty(vip)) {
                 Toast.makeText(this, "All fields must be filled.", Toast.LENGTH_SHORT).show();
                 return;
             }
@@ -74,6 +80,8 @@ public class UpdateEvent extends AppCompatActivity {
             eventsReference.setEventReserveDate(reserve_date);
             eventsReference.setEventTime(time);
             eventsReference.setEventDescription(description);
+            eventsReference.setEventGenMaxLim(Integer.parseInt(gen));
+            eventsReference.setEventVipMaxLim(Integer.parseInt(vip));
 
             updateEventDetails(eventsReference);
         });
@@ -94,7 +102,9 @@ public class UpdateEvent extends AppCompatActivity {
                 eventsReference.getEventDate(),
                 eventsReference.getEventReserveDate(),
                 eventsReference.getEventTime(),
-                eventsReference.getEventDescription()
+                eventsReference.getEventDescription(),
+                eventsReference.getEventGenMaxLim(),
+                eventsReference.getEventVipMaxLim()
         );
 
         db.collection("events").document(updatedEvent.getId())

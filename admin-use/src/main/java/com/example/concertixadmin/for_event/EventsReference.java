@@ -17,51 +17,42 @@ public class EventsReference implements Serializable {
     private String eventTime;
     private String eventImg;
 
-    private final int eventGenMaxLim = 100;
+    private int eventGenMaxLim = 100;
     private String eventGenPrice;
 
-    private final int eventVipMaxLim = 50;
+    private int eventVipMaxLim = 50;
     private String eventVipPrice;
 
     private int eventGenCount;
 
     private int eventVipCount;
 
-
-
     public EventsReference() {}
 
-    // Constructor for adding an event (without eventGenCount and eventVipCount)
-    public EventsReference(String title, String artist, String img, String eventDate, String reserveDate, String time, String description) {
-        this.eventTitle = title;
-        this.eventArtist = artist;
-        this.eventImg = img;
-        this.eventDate = eventDate;
-        this.eventReserveDate = reserveDate;
-        this.eventTime = time;
-        this.eventDescription = description;
-    }
-
-    public EventsReference(String id,String title, String artist, String img, String eventDate, String reserveDate, String time, String description) {
+    public EventsReference(String id, String eventTitle, String eventArtist, String eventImg, String eventDate, String eventReserveDate, String eventTime, String eventDescription, int eventGenMaxLim, int eventVipMaxLim) {
         this.id = id;
-        this.eventTitle = title;
-        this.eventArtist = artist;
-        this.eventImg = img;
-        this.eventDate = eventDate;
-        this.eventReserveDate = reserveDate;
-        this.eventTime = time;
-        this.eventDescription = description;
-    }
-
-    public EventsReference(String eventTitle, String eventDate, String eventArtist, String eventImg, int eventGenCount, int eventVipCount) {
         this.eventTitle = eventTitle;
-        this.eventDate = eventDate;
         this.eventArtist = eventArtist;
         this.eventImg = eventImg;
-        this.eventGenCount = 0;
-        this.eventVipCount = 0;
+        this.eventDate = eventDate;
+        this.eventReserveDate = eventReserveDate;
+        this.eventTime = eventTime;
+        this.eventDescription = eventDescription;
+        this.eventGenMaxLim = eventGenMaxLim;
+        this.eventVipMaxLim = eventVipMaxLim;
     }
 
+    public EventsReference(String title, String artist, String img, String date, String reserveDate, String time, String description, int gen, int vip) {
+        this.eventTitle = title;
+        this.eventArtist = artist;
+        this.eventImg = img;
+        this.eventDate = date;
+        this.eventReserveDate = reserveDate;
+        this.eventTime = time;
+        this.eventDescription = description;
+        this.eventGenMaxLim = gen;
+        this.eventVipMaxLim = vip;
+    }
 
 
     public String getEventTitle() {
@@ -165,4 +156,11 @@ public class EventsReference implements Serializable {
         this.id = id;
     }
 
+    public void setEventGenMaxLim(int eventGenMaxLim) {
+        this.eventGenMaxLim = eventGenMaxLim;
+    }
+
+    public void setEventVipMaxLim(int eventVipMaxLim) {
+        this.eventVipMaxLim = eventVipMaxLim;
+    }
 }
