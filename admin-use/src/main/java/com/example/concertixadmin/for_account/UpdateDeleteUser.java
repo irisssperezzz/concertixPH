@@ -17,6 +17,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.example.concertixadmin.MainDashboard;
 import com.example.concertixadmin.R;
+import com.example.concertixadmin.UserReservation;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.OnFailureListener;
 import com.google.android.gms.tasks.OnSuccessListener;
@@ -45,6 +46,7 @@ public class UpdateDeleteUser extends AppCompatActivity {
         email_edit = findViewById(R.id.input_email);
         pass_edit = findViewById(R.id.input_pass);
 
+        Button confirmation = findViewById(R.id.button_check_reservations);
         Button update = findViewById(R.id.button_update);
         Button delete = findViewById(R.id.button_delete);
 
@@ -52,6 +54,12 @@ public class UpdateDeleteUser extends AppCompatActivity {
         lastname_edit.setText(users.getLastName());
         email_edit.setText(users.getEmail());
         pass_edit.setText(users.getPassword());
+
+        confirmation.setOnClickListener(view -> {
+            Intent intent = new Intent(UpdateDeleteUser.this, UserReservation.class);
+            intent.putExtra("users", users);
+            startActivity(intent);
+        });
 
         update.setOnClickListener(v -> {
             firstname = firstname_edit.getText().toString();

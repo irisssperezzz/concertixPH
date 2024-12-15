@@ -15,13 +15,17 @@
         android:theme="@style/Theme.ConcertixAdmin"
         tools:targetApi="34">
         <activity
-            android:name=".for_event.AddEvent"
+            android:name=".UserReservation"
             android:exported="false"
             android:windowSoftInputMode="adjustPan"/>
         <activity
+            android:name=".for_event.AddEvent"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
             android:name=".for_event.UpdateEvent"
             android:exported="false"
-            android:windowSoftInputMode="adjustPan"/>
+            android:windowSoftInputMode="adjustPan" />
         <activity
             android:name=".for_account.UpdateDeleteUser"
             android:exported="false"
