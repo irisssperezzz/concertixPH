@@ -2,14 +2,7 @@ package com.example.concertix.fragments;
 
 import static android.content.ContentValues.TAG;
 
-import static androidx.core.content.ContextCompat.getSystemService;
-
 import android.app.AlertDialog;
-import android.app.Dialog;
-import android.content.ClipData;
-import android.content.ClipboardManager;
-import android.content.Context;
-import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -24,7 +17,6 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.example.concertix.R;
-import com.example.concertix.models.EventsModel;
 import com.example.concertix.models.ReservationsModel;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
@@ -184,25 +176,25 @@ public class ReservePage extends Fragment {
 
     private void showConfirmationDialog() {
         // Inflate the custom layout
-        View dialogView = getLayoutInflater().inflate(R.layout.popup_confirmreservation, null);
+        View confirmationDialogue = getLayoutInflater().inflate(R.layout.dialogue_confirmation, null);
 
         // Initialize the dialog builder
         AlertDialog.Builder builder = new AlertDialog.Builder(getContext());
-        builder.setView(dialogView);
+        builder.setView(confirmationDialogue);
 
         // Create the dialog
         AlertDialog dialog = builder.create();
 
         // Set up button click actions
-        Button btnConfirm = dialogView.findViewById(R.id.btn_confirm);
-        Button btnCancel = dialogView.findViewById(R.id.btn_cancel);
-        TextView reservationList_EventTitle = dialogView.findViewById(R.id.reservationList_EventTitle);
-        TextView reservationList_EventDate = dialogView.findViewById(R.id.reservationList_EventDate);
-        TextView reservationList_VipCount = dialogView.findViewById(R.id.reservationList_VipCount);
-        TextView reservationList_VipPrice = dialogView.findViewById(R.id.reservationList_VipPrice);
-        TextView reservationList_GenCount = dialogView.findViewById(R.id.reservationList_GenCount);
-        TextView reservationList_GeneralPrice = dialogView.findViewById(R.id.reservationList_GeneralPrice);
-        TextView reservationList_TotalPrice = dialogView.findViewById(R.id.reservationList_TotalPrice);
+        Button btnConfirm = confirmationDialogue.findViewById(R.id.btn_confirm);
+        Button btnCancel = confirmationDialogue.findViewById(R.id.btn_cancel);
+        TextView reservationList_EventTitle = confirmationDialogue.findViewById(R.id.reservationList_EventTitle);
+        TextView reservationList_EventDate = confirmationDialogue.findViewById(R.id.reservationList_EventDate);
+        TextView reservationList_VipCount = confirmationDialogue.findViewById(R.id.reservationList_VipCount);
+        TextView reservationList_VipPrice = confirmationDialogue.findViewById(R.id.reservationList_VipPrice);
+        TextView reservationList_GenCount = confirmationDialogue.findViewById(R.id.reservationList_GenCount);
+        TextView reservationList_GeneralPrice = confirmationDialogue.findViewById(R.id.reservationList_GeneralPrice);
+        TextView reservationList_TotalPrice = confirmationDialogue.findViewById(R.id.reservationList_TotalPrice);
 
         reservationList_EventTitle.setText(ticketEventTitle);
         reservationList_EventDate.setText(ticketEventDate);
