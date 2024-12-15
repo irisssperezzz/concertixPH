@@ -110,12 +110,11 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
 
         if (reservations != null && !reservations.isEmpty()) {
             ReservationsModel reservationToDelete = reservations.get(0);
-            reservations.remove(reservationToDelete);
 
-            if (reservations.isEmpty()) {
-                reservationsByTitle.remove(title);
+            if (onDeleteClickListener != null){
+                onDeleteClickListener.onDeleteClick(reservationToDelete);
             }
-            notifyItemRemoved(position);
+
         }
     }
 

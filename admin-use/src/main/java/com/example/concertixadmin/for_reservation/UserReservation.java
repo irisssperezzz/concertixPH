@@ -68,9 +68,8 @@ public class UserReservation extends AppCompatActivity {
             confirm.setEnabled(false);
             confirm.setText("Reservation Confirmed");
             confirm.setBackgroundTintList(ColorStateList.valueOf(Color.GRAY));
-            Intent intent = new Intent(UserReservation.this, AccountDashboard.class);
-            startActivity(intent);
-            finish();
+
+            Toast.makeText(this, "User Reservation Updated", Toast.LENGTH_SHORT).show();
         });
     }
 
@@ -83,24 +82,42 @@ public class UserReservation extends AppCompatActivity {
             return;
         }
 
+        // Delete the reservation from the reservations collection
         db.collection("reservations").document(reservationId).delete()
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
+                        // If the reservation deletion is successful, delete it from the user's collection
                         db.collection("users").document(userId)
                                 .collection("reservations").document(reservationId).delete()
                                 .addOnCompleteListener(deleteTask -> {
                                     if (deleteTask.isSuccessful()) {
                                         Toast.makeText(UserReservation.this, "Reservation deleted successfully.", Toast.LENGTH_SHORT).show();
-                                        fetchEventsFromFirestore(reservationsModel.getTicketUserId()); // Refresh reservations after deletion
+                                        removeFromLocalData(reservationsModel);
+                                        // Refresh reservations for the specific user after deletion
+                                        reservationAdapter.updateReservations(filteredReservations);
                                     } else {
                                         Log.e(TAG, "Failed to delete user reservation.", deleteTask.getException());
+                                        Toast.makeText(UserReservation.this, "Failed to delete user reservation.", Toast.LENGTH_SHORT).show();
                                     }
                                 });
-
                     } else {
                         Toast.makeText(UserReservation.this, "Failed to delete reservation.", Toast.LENGTH_SHORT).show();
                     }
                 });
+    }
+
+    private void removeFromLocalData(ReservationsModel reservationsModel) {
+        String eventTitle = reservationsModel.getTicketEventTitle();
+
+        ArrayList<ReservationsModel> reservations = filteredReservations.get(eventTitle);
+        if (reservations != null) {
+            reservations.remove(reservationsModel);
+            if (reservations.isEmpty()) {
+                filteredReservations.remove(eventTitle);
+            }
+        }
+
+        reservationModel.remove(reservationsModel);
     }
 
     private void fetchEventsFromFirestore(String userId) {
