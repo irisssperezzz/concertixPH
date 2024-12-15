@@ -70,11 +70,9 @@ public class Reservationspage extends Fragment {
 
                             FirebaseAuth mAuth = FirebaseAuth.getInstance();
                             FirebaseUser currentUser = mAuth.getCurrentUser();
-                            FirebaseFirestore db = FirebaseFirestore.getInstance();
 
                             if (currentUser != null) {
-
-                                String currentUserId = "testid";
+                                String currentUserId = currentUser.getUid(); // Retrieve the UID of the current user
 
                                 // Process each reservation document
                                 for (QueryDocumentSnapshot document : task.getResult()) {
@@ -95,14 +93,15 @@ public class Reservationspage extends Fragment {
                                 reservationAdapter.notifyDataSetChanged();
                                 Log.d(TAG, "User Reservations: " + userReservations.size());
                             } else {
-                                Log.w(TAG, "Error getting documents.", task.getException());
+                                Log.w(TAG, "No current user signed in.");
                             }
+                        } else {
+                            Log.w(TAG, "Error getting documents.", task.getException());
                         }
                     }
                 });
-
-
     }
+
 
     private void groupReservationsByEventTitle(ArrayList<ReservationsModel> reservations) {
         for (ReservationsModel reservation : reservations) {

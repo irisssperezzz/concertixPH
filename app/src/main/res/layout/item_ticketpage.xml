@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Red Rectangle -->
+    <View
+        android:id="@+id/profile_redRect"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/red" />
+
+    <!-- Black Rectangle -->
+    <View
+        android:id="@+id/profile_blackRect"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/black" />
+
+    <!-- Page Title -->
+    <TextView
+        android:fontFamily="@font/daysone_regular"
+        android:layout_marginTop="20dp"
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reserve Your Tickets"
+        android:layout_marginBottom="20dp"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+    <!-- VIP Tickets Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VIP Tickets"
+        android:layout_marginHorizontal="30dp"
+        android:fontFamily="@font/daysone_regular"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/vip_availability"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:fontFamily="@font/daysone_regular"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:text="Available;"
+        android:paddingBottom="8dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_vip_decrease"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:textColor="@color/white"
+            android:text="-"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:padding="0dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center" />
+
+
+        <TextView
+            android:id="@+id/tv_vip_count"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <Button
+            android:id="@+id/btn_vip_increase"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:padding="0dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="+"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10000"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            android:id="@+id/tv_vip_price"/>
+
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+    <!-- Gen Ad Tickets Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gen Tickets"
+        android:fontFamily="@font/daysone_regular"
+        android:layout_marginHorizontal="30dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gen_availability"
+            android:text="Available:"
+            android:layout_marginHorizontal="30dp"
+            android:fontFamily="@font/daysone_regular"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="30dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_genad_decrease"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:textColor="@color/white"
+            android:text="-"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:padding="0dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/tv_genad_count"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <Button
+            android:id="@+id/btn_genad_increase"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:textColor="@color/white"
+            android:text="+"
+            android:textSize="30sp"
+            android:padding="0dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/tv_genad_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="500"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+
+    </LinearLayout>
+    <!-- Confirm Button -->
+    <Button
+        android:id="@+id/btn_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit Reservation"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/red"
+        android:layout_margin="30dp"
+        android:textColor="@android:color/white"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Price Breakdown"
+        android:fontFamily="@font/daysone_regular"
+        android:layout_marginHorizontal="30dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp"
+        />
+
+    <!-- Vip Price Breakdown -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VIP"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+
+        <!-- Spacer to push the second TextView to the end -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/vip_PriceBreakdown"
+            android:text="0"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+    </LinearLayout>
+
+    <!-- General Price Breakdown -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="General Admission"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+
+        <!-- Spacer to push the second TextView to the end -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gen_PriceBreakdown"
+            android:text="0"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+    </LinearLayout>
+
+
+    <!-- Total Price -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Price"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+
+        <!-- Spacer to push the second TextView to the end -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/total_PriceBreakdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:fontFamily="@font/daysone_regular"
+            android:layout_marginHorizontal="30dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            />
+    </LinearLayout>
+
+
+
+</LinearLayout>
