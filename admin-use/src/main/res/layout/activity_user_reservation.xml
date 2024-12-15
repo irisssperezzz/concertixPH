@@ -9,7 +9,7 @@
     android:backgroundTint="#390C0C"
     android:backgroundTintMode="multiply"
     android:foregroundTint="#FFFFFF"
-    tools:context=".UserReservation">
+    tools:context=".for_account.UserReservation">
 
     <View
         android:id="@+id/view_top"
