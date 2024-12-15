@@ -4,6 +4,7 @@ import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
@@ -18,10 +19,16 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
 
     private Context context;
     private HashMap<String, ArrayList<ReservationsModel>> reservationsByTitle;
+    private OnDeleteClickListener onDeleteClickListener;
 
-    public ReservationAdapter(Context context, HashMap<String, ArrayList<ReservationsModel>> reservationsByTitle) {
+    public interface OnDeleteClickListener {
+        void onDeleteClick(ReservationsModel reserved);
+    }
+
+    public ReservationAdapter(Context context, HashMap<String, ArrayList<ReservationsModel>> reservationsByTitle, OnDeleteClickListener listener) {
         this.context = context;
         this.reservationsByTitle = reservationsByTitle;
+        this.onDeleteClickListener = listener;
     }
 
     @NonNull
@@ -38,6 +45,8 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
             // Handle empty reservation list for this section
             return;
         }
+
+        ReservationsModel current = reservations.get(0);
 
         int vipCount = 0, genCount = 0;
         int vipPrice = 0, genPrice = 0;
@@ -87,6 +96,14 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
         holder.reservationTotalPrice.setText(totalPriceString);
         holder.reservationGenCount.setText(breakdownGen);
         holder.reservationVipCount.setText(breakdownVip);
+
+        // for delete function
+        holder.delete.setOnClickListener(v -> {
+            if (onDeleteClickListener != null) {
+                onDeleteClickListener.onDeleteClick(reservations.get(0));
+            }
+        });
+
     }
 
 
@@ -101,6 +118,7 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
     }
 
     public static class MyViewHolder extends RecyclerView.ViewHolder {
+        Button delete;
         TextView reservationTitle, reservationDate, reservationVipPrice, reservationGenPrice,
                 reservationTotalPrice, reservationGenCount, reservationVipCount;
 
@@ -113,6 +131,7 @@ public class ReservationAdapter extends RecyclerView.Adapter<ReservationAdapter.
             reservationTotalPrice = itemView.findViewById(R.id.reservationList_TotalPrice);
             reservationGenCount = itemView.findViewById(R.id.reservationList_GenCount);
             reservationVipCount = itemView.findViewById(R.id.reservationList_VipCount);
+            delete = itemView.findViewById(R.id.button_delete_reservation);
         }
     }
 

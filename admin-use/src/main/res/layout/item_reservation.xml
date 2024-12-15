@@ -36,6 +36,14 @@
                 <TextView android:id="@+id/reservationList_TotalPrice" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="P 14,000" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" android:gravity="end"/>
             </LinearLayout>
 
+            <Button
+                android:id="@+id/button_delete_reservation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/red"
+                android:text="Delete Reservation" />
+
         </LinearLayout>
 
     </androidx.cardview.widget.CardView>
