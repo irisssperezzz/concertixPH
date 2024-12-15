@@ -38,7 +38,7 @@ public class UserReservation extends AppCompatActivity {
     private FirebaseFirestore db;
     private HashMap<String, ArrayList<ReservationsModel>> filteredReservations;
 
-    private Button confirm, delete;
+    private Button confirm;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -64,7 +64,7 @@ public class UserReservation extends AppCompatActivity {
 
         confirm = findViewById(R.id.button_confirm_reservations);
 
-        confirm.setOnClickListener((View.OnClickListener) v -> {
+        confirm.setOnClickListener(v -> {
             confirm.setEnabled(false);
             confirm.setText("Reservation Confirmed");
             confirm.setBackgroundTintList(ColorStateList.valueOf(Color.GRAY));
@@ -86,7 +86,7 @@ public class UserReservation extends AppCompatActivity {
                 .addOnCompleteListener(task -> {
                     if (task.isSuccessful()) {
                         Toast.makeText(UserReservation.this, "Reservation deleted successfully.", Toast.LENGTH_SHORT).show();
-                        fetchEventsFromFirestore(getIntent().getStringExtra("userId")); // Refresh reservations after deletion
+                        fetchEventsFromFirestore(reservationsModel.getTicketUserId()); // Refresh reservations after deletion
                     } else {
                         Toast.makeText(UserReservation.this, "Failed to delete reservation.", Toast.LENGTH_SHORT).show();
                     }
@@ -102,28 +102,21 @@ public class UserReservation extends AppCompatActivity {
 
         // Query Firestore for reservations belonging to the current user
         db.collection("reservations")
-                .whereEqualTo("ticketUserId", userId) // Filter by user ID
-                .get()
-                .addOnCompleteListener(task -> {
-                    if (task.isSuccessful()) {
+                .whereEqualTo("ticketUserId", userId)
+                .addSnapshotListener((queryDocumentSnapshots, e) -> {
+                    if (e != null) {
+                        Log.w(TAG, "Listen failed.", e);
+                        return;
+                    }
+
+                    if (queryDocumentSnapshots != null) {
                         reservationModel.clear();
-                        userReservations.clear();
-                        filteredReservations.clear(); // Clear previous filtered reservations
-
-                        for (QueryDocumentSnapshot document : task.getResult()) {
+                        for (QueryDocumentSnapshot document : queryDocumentSnapshots) {
                             ReservationsModel reservation = document.toObject(ReservationsModel.class);
-                            userReservations.add(reservation); // Add only user-specific reservations
+                            reservationModel.add(reservation);
                         }
-
-                        // Group all reservations by event title
-                        groupReservationsByEventTitle(userReservations);
-
-                        // Notify the adapter to refresh data
-                        reservationAdapter.notifyDataSetChanged();
-                        Log.d(TAG, "User Reservations: " + userReservations.size());
-                    } else {
-                        Log.w(TAG, "Error getting documents.", task.getException());
-                        Toast.makeText(this, "Failed to load reservations.", Toast.LENGTH_SHORT).show();
+                        groupReservationsByEventTitle(reservationModel);
+                        reservationAdapter.updateReservations(filteredReservations);
                     }
                 });
     }
