@@ -49,12 +49,13 @@
         app:layout_constraintTop_toTopOf="@+id/view_top" />
 
     <Button
-        android:id="@+id/button_check_reservations2"
+        android:id="@+id/button_confirm_reservations"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:backgroundTint="@color/red"
         android:text="Confirm User Reservation"
         android:textColor="@color/white"
+        android:enabled="true"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
