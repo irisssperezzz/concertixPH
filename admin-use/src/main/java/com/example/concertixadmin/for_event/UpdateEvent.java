@@ -49,8 +49,8 @@ public class UpdateEvent extends AppCompatActivity {
         edt_reserve_date.setText(eventsReference.getEventReserveDate());
         editTime.setText(eventsReference.getEventTime());
         descriptionEdit.setText(eventsReference.getEventDescription());
-        editlimitGenEdit.setText(eventsReference.getEventGenMaxLim());
-        editlimitVipEdit.setText(eventsReference.getEventVipMaxLim());
+        editlimitGenEdit.setText(String.valueOf(eventsReference.getEventGenMaxLim()));
+        editlimitVipEdit.setText(String.valueOf(eventsReference.getEventVipMaxLim()));
 
 
         Button updateEventbtn = findViewById(R.id.save_update_button);

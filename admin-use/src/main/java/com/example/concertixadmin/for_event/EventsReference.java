@@ -29,6 +29,18 @@ public class EventsReference implements Serializable {
 
     public EventsReference() {}
 
+    public EventsReference(String title, String artist, String img, String date, String reserveDate, String time, String description, int gen, int vip) {
+        this.eventTitle = title;
+        this.eventArtist = artist;
+        this.eventImg = img;
+        this.eventDate = date;
+        this.eventReserveDate = reserveDate;
+        this.eventTime = time;
+        this.eventDescription = description;
+        this.eventGenMaxLim = gen;
+        this.eventVipMaxLim = vip;
+    }
+
     public EventsReference(String id, String eventTitle, String eventArtist, String eventImg, String eventDate, String eventReserveDate, String eventTime, String eventDescription, int eventGenMaxLim, int eventVipMaxLim) {
         this.id = id;
         this.eventTitle = eventTitle;
@@ -40,18 +52,6 @@ public class EventsReference implements Serializable {
         this.eventDescription = eventDescription;
         this.eventGenMaxLim = eventGenMaxLim;
         this.eventVipMaxLim = eventVipMaxLim;
-    }
-
-    public EventsReference(String title, String artist, String img, String date, String reserveDate, String time, String description, int gen, int vip) {
-        this.eventTitle = title;
-        this.eventArtist = artist;
-        this.eventImg = img;
-        this.eventDate = date;
-        this.eventReserveDate = reserveDate;
-        this.eventTime = time;
-        this.eventDescription = description;
-        this.eventGenMaxLim = gen;
-        this.eventVipMaxLim = vip;
     }
 
 
