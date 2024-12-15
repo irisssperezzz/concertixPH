@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
 import android.widget.Button;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
@@ -52,7 +53,11 @@ public class UserReservation extends AppCompatActivity {
         reservationAdapter = new ReservationAdapter(this, filteredReservations); // Use 'this' for context
         recyclerView.setAdapter(reservationAdapter);
 
-        fetchEventsFromFirestore(); // Fetch data from Firestore
+        String userId = getIntent()
+                .getStringExtra("userId"); // Retrieve the user ID from the intent
+        if (userId != null) {
+            fetchEventsFromFirestore(userId); // Fetch data from Firestore
+        }
 
         confirm = findViewById(R.id.button_confirm_reservations);
 
@@ -63,49 +68,41 @@ public class UserReservation extends AppCompatActivity {
         });
     }
 
-    private void fetchEventsFromFirestore() {
+    private void fetchEventsFromFirestore(String userId) {
+        if (userId == null || userId.isEmpty()) {
+            Log.w(TAG, "Invalid user ID: " + userId);
+            Toast.makeText(this, "Invalid user ID", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
+        // Query Firestore for reservations belonging to the current user
         db.collection("reservations")
+                .whereEqualTo("ticketUserId", userId) // Filter by user ID
                 .get()
-                .addOnCompleteListener(new OnCompleteListener<QuerySnapshot>() {
-                    @Override
-                    public void onComplete(@NonNull Task<QuerySnapshot> task) {
-                        if (task.isSuccessful()) {
-                            reservationModel.clear();
-                            userReservations.clear();
+                .addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        reservationModel.clear();
+                        userReservations.clear();
+                        filteredReservations.clear(); // Clear previous filtered reservations
 
-                            FirebaseAuth mAuth = FirebaseAuth.getInstance();
-                            FirebaseUser currentUser = mAuth.getCurrentUser();
-
-                            if (currentUser != null) {
-                                String currentUserId = currentUser.getUid(); // Retrieve the UID of the current user
-
-                                // Process each reservation document
-                                for (QueryDocumentSnapshot document : task.getResult()) {
-                                    ReservationsModel reservation = document.toObject(ReservationsModel.class);
-
-                                    // Check if the reservation belongs to the current user
-                                    if (reservation.getTicketUserId() != null && reservation.getTicketUserId().equals(currentUserId)) {
-                                        userReservations.add(reservation);
-                                    }
-
-                                    reservationModel.add(reservation); // Add to the list of all reservations
-                                }
-
-                                // Group all reservations by event title
-                                groupReservationsByEventTitle(userReservations);
-
-                                // Notify the adapter to refresh data
-                                reservationAdapter.notifyDataSetChanged();
-                                Log.d(TAG, "User Reservations: " + userReservations.size());
-                            } else {
-                                Log.w(TAG, "No current user signed in.");
-                            }
-                        } else {
-                            Log.w(TAG, "Error getting documents.", task.getException());
+                        for (QueryDocumentSnapshot document : task.getResult()) {
+                            ReservationsModel reservation = document.toObject(ReservationsModel.class);
+                            userReservations.add(reservation); // Add only user-specific reservations
                         }
+
+                        // Group all reservations by event title
+                        groupReservationsByEventTitle(userReservations);
+
+                        // Notify the adapter to refresh data
+                        reservationAdapter.notifyDataSetChanged();
+                        Log.d(TAG, "User Reservations: " + userReservations.size());
+                    } else {
+                        Log.w(TAG, "Error getting documents.", task.getException());
+                        Toast.makeText(this, "Failed to load reservations.", Toast.LENGTH_SHORT).show();
                     }
                 });
     }
+
 
     private void groupReservationsByEventTitle(ArrayList<ReservationsModel> reservations) {
         for (ReservationsModel reservation : reservations) {

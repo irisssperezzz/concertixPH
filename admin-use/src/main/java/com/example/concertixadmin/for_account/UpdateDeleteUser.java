@@ -51,6 +51,7 @@ public class UpdateDeleteUser extends AppCompatActivity {
         confirmation.setOnClickListener(view -> {
             Intent intent = new Intent(UpdateDeleteUser.this, UserReservation.class);
             intent.putExtra("users", users);
+            intent.putExtra("userId", users.getId());
             startActivity(intent);
         });
 
